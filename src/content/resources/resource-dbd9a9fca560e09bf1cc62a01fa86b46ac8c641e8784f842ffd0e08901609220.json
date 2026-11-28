@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "可观测性与运行健康排查",
+      "Observability and health triage"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-dbd9a9fca560e09bf1cc62a01fa86b46ac8c641e8784f842ffd0e08901609220",
+  "identity": "github-skill:1135891523:.github/plugins/azure-observability/skills/assess-observability-health/SKILL.md",
+  "name": "assess-observability-health",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-observability/skills/assess-observability-health/SKILL.md",
+  "sourcePath": ".github/plugins/azure-observability/skills/assess-observability-health/SKILL.md",
+  "sourceSignature": "2ff5c29f0e729a89c1ae503f90e91f7d6caee20a35eedfb8460d9f7db7bb0428",
+  "summary": [
+    "微软的这项技能用于评估 Azure 应用和资源或 Foundry 智能体的运行健康状况。先提供请求失败、运行时或工具错误、延迟等证据，技能会按优先级列出发现并指出证据缺口。使用已有证据无需访问 Azure，也无需 Python。实时遥测需要获授权的工具，评估仅执行只读操作。",
+    "Microsoft’s skill assesses the operational health of Azure applications and resources or Foundry agents. Start by supplying evidence such as failed requests, runtime or tool errors, or latency. The skill ranks findings and identifies evidence gaps. Supplied evidence requires no Azure access or Python. Live telemetry requires authorized tools, and the assessment is read-only."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-observability/skills/assess-observability-health/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
