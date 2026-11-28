@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "依赖升级",
+      "Dependency upgrades"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-ed582dfdc7f982d18d8d14157c013291aca09432f647307cf4ac74fb372ee234",
+  "identity": "github-skill:1137388347:skills/remotion-upgrade/SKILL.md",
+  "name": "remotion-upgrade",
+  "repository": "https://github.com/remotion-dev/skills",
+  "repositoryId": "1137388347",
+  "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-upgrade/SKILL.md",
+  "sourcePath": "skills/remotion-upgrade/SKILL.md",
+  "sourceSignature": "2e123266fdd65495b7d22ddef9996c0b648fe5f754bb0e1b586b02473a12c046",
+  "summary": [
+    "remotion-upgrade 技能指导你在现有项目中升级 Remotion 及相关软件包。它从检查项目清单和锁文件入手，以识别包管理器和工作区，并保留无关改动。文档中的 `npx remotion upgrade` 步骤要求本地已有 `@remotion/cli`。",
+    "The remotion-upgrade skill guides you through updating Remotion and related packages in an existing project. It starts with the manifests and lockfile so you can account for the package manager and workspaces while preserving unrelated changes. The documented `npx remotion upgrade` step requires a local `@remotion/cli`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/remotion-dev/skills/blob/main/skills/remotion-upgrade/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
