@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "图数据分析",
+      "Graph Data Analysis"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-da122e6709366c86531f97847ffad95d782d73cfaa006bc772e37a2174caec12",
+  "identity": "github-skill:1135891523:.github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph/SKILL.md",
+  "name": "azure-kusto-graph",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph/SKILL.md",
+  "sourcePath": ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph/SKILL.md",
+  "sourceSignature": "0a2321e2a3497e77656d52735f6ac7d3dde2b145b4ebaad3aa554aecfad35264",
+  "summary": [
+    "微软的这项技能可将针对表格数据的自然语言问题转换为 Kusto 查询语言（KQL）图查询。先确定哪些数据行定义关系、哪些表提供节点信息，再生成用于模式匹配、最短路径查找或连通分量分析的查询。运行查询需要支持相关图运算符的 Kusto 环境。",
+    "Microsoft’s skill turns natural-language questions about tabular data into Kusto Query Language (KQL) graph queries. Start by identifying which rows define relationships and which tables supply node details. The skill can draft queries for pattern matching, shortest paths, or connected components. Running the queries requires a Kusto environment that supports the relevant graph operators."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
