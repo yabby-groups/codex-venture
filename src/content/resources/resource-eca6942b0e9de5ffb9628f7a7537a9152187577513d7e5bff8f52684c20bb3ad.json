@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "AI 项目管理",
+      "AI project management"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-eca6942b0e9de5ffb9628f7a7537a9152187577513d7e5bff8f52684c20bb3ad",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet/SKILL.md",
+  "name": "azure-ai-projects-dotnet",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet/SKILL.md",
+  "sourceSignature": "308dbf2ce4e5f915a8fbd2497caed4697741b5f48eb711ba31a795d4bf05d53f",
+  "summary": [
+    "微软的指南面向 .NET 开发者，介绍如何通过 AIProjectClient 在同一个项目客户端中管理 Azure AI Foundry 的智能体、数据集、部署和评估。该配置适用于 .NET，指南列出了两个需用 `dotnet add package` 添加的 NuGet 包，即 Azure.AI.Projects 和 Azure.Identity。",
+    "Microsoft’s guide shows .NET developers how to start using AIProjectClient to manage Azure AI Foundry agents, datasets, deployments, and evaluations through one project client. The setup is for .NET and lists two NuGet packages to add with `dotnet add package`: Azure.AI.Projects and Azure.Identity."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
