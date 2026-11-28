@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "开发工作量评估",
+      "Engineering effort estimation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-e341891ab3978579af51d73d2fe0ba916d5e19c4cff7d5bb01de2539519fa642",
+  "identity": "github-skill:968197216:tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort/SKILL.md",
+  "name": "effort",
+  "repository": "https://github.com/google-gemini/gemini-cli",
+  "repositoryId": "968197216",
+  "site": "https://github.com/google-gemini/gemini-cli/blob/main/tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort/SKILL.md",
+  "sourcePath": "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort/SKILL.md",
+  "sourceSignature": "b896c92b73e3adb76a90239dacf551c5e1fa58bc7fb4e7e7dc36f339c98cbcdb",
+  "summary": [
+    "effort 技能接收问题标题、正文和代码探索结果，例如相关源文件、关联的界面组件及测试文件。它结合这些信息评估修复工作量，并在 JSON 的 effort_estimate 字段中给出 SMALL、MEDIUM 或 LARGE。使用时需在问题正文之外提供代码探索结果。",
+    "The effort skill takes an issue title and body plus code exploration findings, such as relevant source files, related UI components, and tests. It uses that context to rate the fix as SMALL, MEDIUM, or LARGE in the JSON field effort_estimate. It requires code exploration findings alongside the issue text."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/google-gemini/gemini-cli/blob/main/tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
