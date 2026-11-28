@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "Azure API 管理自动化",
+      "Azure API Management automation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-f77b1d52c03b802f049c153d0b74855d430d2dd443e2326a1c656b44f8a7317b",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet/SKILL.md",
+  "name": "azure-mgmt-apimanagement-dotnet",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet/SKILL.md",
+  "sourceSignature": "1e442e807cff2869cf6d731cd0e432d29dfb845308478b99c342f322cc1736db",
+  "summary": [
+    "微软的这项技能介绍如何用 .NET Azure Resource Manager SDK 自动配置 Azure API Management，包括 API、策略、产品和订阅。技能仅涵盖管理平面操作。入门步骤列出了需要添加的两个 NuGet 包，分别是 Azure.ResourceManager.ApiManagement 和 Azure.Identity。",
+    "Microsoft’s skill documents how to use the .NET Azure Resource Manager SDK to automate Azure API Management setup, including configuring APIs, policies, products, and subscriptions. Its scope is management-plane operations. To start, the skill lists two NuGet packages to add: Azure.ResourceManager.ApiManagement and Azure.Identity."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}

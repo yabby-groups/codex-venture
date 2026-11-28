@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "编辑器多模型聊天",
+      "Multi-model editor chat"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-b042bba758eae5a7e132f86786ea0e82ea9956b10c4613a84ae047ba37947bc0",
+  "identity": "openvsx:modelflare.modelflare-vscode",
+  "install": "https://open-vsx.org/extension/modelflare/modelflare-vscode",
+  "name": "Modelflare",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/modelflare/modelflare-vscode",
+  "sourceSignature": "527728bb0e3c0e66606de8535bdccd2ad9b4ba7a629e99f77b99c32f846286f7",
+  "summary": [
+    "据发布者介绍，此扩展让你用一把 Modelflare Smart API Key 在 VS Code 聊天中切换 GPT、Claude、Gemini 等模型。可用模型取决于该密钥的访问范围。可从 Open VSX 安装：https://open-vsx.org/extension/modelflare/modelflare-vscode",
+    "The publisher says this extension lets you switch among GPT, Claude, Gemini, and other models in VS Code chat using one Modelflare Smart API Key. The models you can use depend on what your key can access. Install it from Open VSX at https://open-vsx.org/extension/modelflare/modelflare-vscode"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=25&query=language+model&size=25",
+    "https://open-vsx.org/api/-/search?offset=425&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-11-29",
+  "version": "0.1.3"
+}
