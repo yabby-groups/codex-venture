@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-28",
+  "categories": [
+    [
+      ".NET 地理编码",
+      ".NET Geocoding"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-cd214b751cac0bc34e0a6a06c72f100570e14fef79666cf351509d3af05e2421",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet/SKILL.md",
+  "name": "azure-maps-search-dotnet",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet/SKILL.md",
+  "sourceSignature": "a93a573469447e27fe2a7b792edbb405f9ba0ce215ddbbfe076ba02906811757",
+  "summary": [
+    "微软的指南说明如何在 .NET 项目中使用同一个 Azure Maps SDK 包，将地址转换为坐标，或根据坐标反查地址。运行 `dotnet add package Azure.Maps.Search --prerelease` 即可开始。指南采用预发行版包，并要求使用 `Azure.Identity` 进行身份验证。",
+    "Microsoft’s guide shows how to add Azure Maps address-to-coordinate and coordinate-to-address lookups to a .NET project using the same SDK package. Start with `dotnet add package Azure.Maps.Search --prerelease`. The documented setup uses a prerelease package and requires `Azure.Identity` for authentication."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-28"
+}
