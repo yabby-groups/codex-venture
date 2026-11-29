@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "搜索应用开发",
+      "Search Application Development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-1e7cdfc19d0f01c25b23ad5e124fe1c6926a2a91374716f4f9fc863fabde26c2",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-search-documents-ts/SKILL.md",
+  "name": "azure-search-documents-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-search-documents-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-search-documents-ts/SKILL.md",
+  "sourceSignature": "79109d8e61ba768068f2110d872dc5c6d3ef59d8c73e2c50fa70dd58fa994656",
+  "summary": [
+    "微软的这项 TypeScript 技能面向已接入 Azure AI Search 的应用，涵盖索引管理，以及在一次查询中结合向量搜索和关键词搜索。文档给出的起步方式是用 npm 安装 `@azure/search-documents` 和 `@azure/identity`。",
+    "Microsoft’s TypeScript skill targets applications that already use Azure AI Search. It covers managing indexes and combining vector and keyword search in one query. The setup shown uses npm to install both `@azure/search-documents` and `@azure/identity`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-search-documents-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
