@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "数据湖文件与目录操作",
+      "Data lake file and directory operations"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-5745af9139f264397c8e2ad5bcd70b851aa7b3aad5cdd3f30e0e6e5d126796bf",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-storage-file-datalake-py/SKILL.md",
+  "name": "azure-storage-file-datalake-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-file-datalake-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-storage-file-datalake-py/SKILL.md",
+  "sourceSignature": "35243eda9876c307d6689c381e7c2640a597a6e2ba2b64cb99d20b774283ac30",
+  "summary": [
+    "微软的这项 Python SDK 技能介绍如何操作 Azure Data Lake Storage Gen2 中的文件和目录，并列出用于处理分层命名空间的 DataLakeServiceClient 和 FileSystemClient。安装说明列出了两个包：azure-storage-file-datalake 和 azure-identity。",
+    "Microsoft’s Python SDK skill covers file and directory operations in Azure Data Lake Storage Gen2. It points to DataLakeServiceClient and FileSystemClient for working with hierarchical namespaces. The installation instructions list two packages: azure-storage-file-datalake and azure-identity."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-file-datalake-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
