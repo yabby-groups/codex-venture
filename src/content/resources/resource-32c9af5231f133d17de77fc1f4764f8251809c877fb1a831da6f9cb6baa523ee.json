@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "文本转语音",
+      "Text-to-speech"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-32c9af5231f133d17de77fc1f4764f8251809c877fb1a831da6f9cb6baa523ee",
+  "identity": "hf:facebook/mms-tts-nld",
+  "name": "facebook/mms-tts-nld",
+  "site": "https://huggingface.co/facebook/mms-tts-nld",
+  "sourceSignature": "c8490d8f4b41e083fc59e3a5dfb90dd686add8bf54c1dbfaf7b529e872bccfaa",
+  "summary": [
+    "使用面向荷兰语的 MMS 模型将荷兰语文本转换为语音。模型卡指引用户通过 Hugging Face Transformers 4.33 或更高版本加载 `facebook/mms-tts-nld`，并注明采用 CC BY-NC 4.0 许可，仅限非商业用途。",
+    "Generate spoken Dutch from written Dutch using a language-specific MMS checkpoint. The model card directs users to load `facebook/mms-tts-nld` with Hugging Face Transformers 4.33 or later and lists a CC BY-NC 4.0 license, which limits use to noncommercial purposes."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzIzNDcsIl9pZCI6eyIkZ3QiOiI2YTM1MmU0NTZmYzcwM2EwM2VmNzhjYjMifX0seyJkb3dubG9hZHMiOnsiJGx0IjozMjM0N319LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTlg0d3dJYUNTRUFBQUFBd0piZlFCb09XZ3hxTlM1RmI4Y0RvRDczakxNaURsb01halV1UlcvSEE2QSs5NHl6In0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/facebook/mms-tts-nld/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
