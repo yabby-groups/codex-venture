@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "NoSQL 实体管理",
+      "NoSQL Entity Management"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-4e9003460641d05c84015f00b6e4fd16343fbcbb2c1d427343a10c381e0bed28",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-data-tables-py/SKILL.md",
+  "name": "azure-data-tables-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-data-tables-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-data-tables-py/SKILL.md",
+  "sourceSignature": "e09012bc10237a63ea1de6af43bbc3cff29c4ff3f3bbdffd9b2b6277a09d422c",
+  "summary": [
+    "微软发布的这项技能面向 Python 开发者，介绍如何用同一套 SDK 在 Azure Table Storage 或 Azure Cosmos DB for Table 中增删查改实体并执行批量操作。摘录中的安装步骤使用 `pip install azure-data-tables azure-identity` 安装两个依赖包。",
+    "Microsoft’s skill points Python developers to one SDK for creating, reading, updating, deleting, and batching entities in Azure Table Storage or Azure Cosmos DB for Table. The setup documented in the excerpt installs both packages with `pip install azure-data-tables azure-identity`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-data-tables-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
