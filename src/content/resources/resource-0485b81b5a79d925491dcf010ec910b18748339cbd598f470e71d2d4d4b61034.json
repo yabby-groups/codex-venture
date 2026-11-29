@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "数据库连接",
+      "Database connectivity"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-0485b81b5a79d925491dcf010ec910b18748339cbd598f470e71d2d4d4b61034",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-postgres-ts/SKILL.md",
+  "name": "azure-postgres-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-postgres-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-postgres-ts/SKILL.md",
+  "sourceSignature": "b7c8b4d34f8ab059eb62348e3eaf018d587310e7882179d48a8e9d5cc6fdd860",
+  "summary": [
+    "微软的指南介绍如何从 Node.js 或 TypeScript 应用连接 Azure Database for PostgreSQL 灵活服务器，并使用连接池、事务和 Microsoft Entra ID 无密码身份验证。先安装 `pg` 和 `@azure/identity`，使用 TypeScript 时再安装 `@types/pg`，然后配置主机、数据库和端口。指南要求使用 TLS 并启用服务器证书验证。",
+    "Microsoft’s guide shows how to connect a Node.js or TypeScript app to Azure Database for PostgreSQL Flexible Server, with support for connection pooling, transactions, and passwordless Microsoft Entra ID authentication. Start by installing `pg` and `@azure/identity`, add `@types/pg` for TypeScript, and set the host, database, and port. The guide requires TLS with server certificate verification enabled."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-postgres-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
