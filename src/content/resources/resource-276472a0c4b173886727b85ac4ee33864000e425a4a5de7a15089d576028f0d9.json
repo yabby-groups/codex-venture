@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "静态 Wiki 发布",
+      "Static Wiki Publishing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-276472a0c4b173886727b85ac4ee33864000e425a4a5de7a15089d576028f0d9",
+  "identity": "github-skill:1135891523:.github/plugins/deep-wiki/skills/wiki-vitepress/SKILL.md",
+  "name": "wiki-vitepress",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-vitepress/SKILL.md",
+  "sourcePath": ".github/plugins/deep-wiki/skills/wiki-vitepress/SKILL.md",
+  "sourceSignature": "bb0625f62691aa467c22c619baabf5934fbd60a8f1c4e68f9ce1881c92fd3d86",
+  "summary": [
+    "发布者的指南说明了如何把生成的 Wiki Markdown 打包成 VitePress 静态站点，根据 Wiki 目录配置导航栏和侧边栏，并让读者点击放大 Mermaid 图表。从 `config.mts` 入手，使用 `vitepress-plugin-mermaid`。文档中的配置仅提供深色模式。",
+    "The publisher’s guide shows how to turn generated wiki Markdown into a static VitePress site, with navigation and a sidebar based on the wiki’s table of contents and click-to-zoom Mermaid diagrams. Start with `config.mts` and use `vitepress-plugin-mermaid`. The documented setup is dark-only."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-vitepress/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}

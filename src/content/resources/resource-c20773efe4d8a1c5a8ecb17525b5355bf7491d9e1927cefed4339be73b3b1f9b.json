@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "Salesforce Marketing Cloud 开发",
+      "Salesforce Marketing Cloud Development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-c20773efe4d8a1c5a8ecb17525b5355bf7491d9e1927cefed4339be73b3b1f9b",
+  "identity": "openvsx:joernberkefeld.sfmc-language",
+  "install": "https://open-vsx.org/extension/joernberkefeld/sfmc-language",
+  "name": "SFMC Language Service",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/joernberkefeld/sfmc-language",
+  "sourceSignature": "b605e999c5e9558bb920ec1979f074740884034c562af52198f8e7c91e229841",
+  "summary": [
+    "发布者在 Open VSX 上列出了 3.9.0 版，用于编辑 AMPscript、SSJS 和 Handlebars，提供自动补全、诊断和格式化。条目还列出了针对 Marketing Cloud Next 的兼容性检查。可从 Open VSX 扩展页面入手。https://open-vsx.org/extension/joernberkefeld/sfmc-language",
+    "The publisher lists version 3.9.0 on Open VSX for editing AMPscript, SSJS, and Handlebars with completion, diagnostics, and formatting. The listing also describes compatibility checks for Marketing Cloud Next. Start at the Open VSX listing. https://open-vsx.org/extension/joernberkefeld/sfmc-language"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=25&query=language+model&size=25"
+  ],
+  "verifiedAt": "2026-11-29",
+  "version": "3.9.0"
+}
