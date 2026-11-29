@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "多模态内容提取",
+      "Multimodal content extraction"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-1566e5413e7c606ba1f61383ec12d6581aca4be3cd7c928c76bd83517f163917",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-ai-contentunderstanding-py/SKILL.md",
+  "name": "azure-ai-contentunderstanding-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-contentunderstanding-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-ai-contentunderstanding-py/SKILL.md",
+  "sourceSignature": "d63a1cc985f0f47c79e99014cdbd2e6f719b62ccebd226193225b46e6d100bf8",
+  "summary": [
+    "微软的 Python SDK 通过同一个客户端调用 Azure AI Content Understanding，从文档、图像、音频和视频中提取内容。用 pip 安装 `azure-ai-contentunderstanding` 后可使用 `ContentUnderstandingClient`。该 SDK 依赖 Azure 服务。",
+    "Microsoft’s Python SDK uses Azure AI Content Understanding to extract content from documents, images, audio, and video through one client. Install `azure-ai-contentunderstanding` with pip and use `ContentUnderstandingClient`. The SDK depends on the Azure service."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-contentunderstanding-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
