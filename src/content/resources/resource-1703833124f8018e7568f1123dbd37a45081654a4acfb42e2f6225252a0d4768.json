@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "智能体技能编写",
+      "Agent skill authoring"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-1703833124f8018e7568f1123dbd37a45081654a4acfb42e2f6225252a0d4768",
+  "identity": "github-skill:1135891523:.github/skills/skill-creator/SKILL.md",
+  "name": "skill-creator",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/skill-creator/SKILL.md",
+  "sourcePath": ".github/skills/skill-creator/SKILL.md",
+  "sourceSignature": "eb54185a600e42c173fba016600dcb6c99a1691b790fbeac96e6eae4cfb44fe7",
+  "summary": [
+    "按发布方的指南，将 Azure SDK 或 Microsoft Foundry 工作流程整理成可复用的编码智能体技能。编写 SDK 或 API 技能时，从包名、文档链接或仓库引用入手。指南说明如何在 SKILL.md 和参考资料之间分配内容，并要求 Python Azure SDK 技能专门说明身份验证和客户端生命周期。",
+    "Use the publisher’s guide to turn an Azure SDK or Microsoft Foundry workflow into a reusable coding-agent skill. For SDK or API skills, start with a package name, documentation URL, or repository reference. The guide helps you decide what belongs in SKILL.md and what to move into references, and requires a dedicated authentication and client lifecycle callout for Python Azure SDK skills."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/skill-creator/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
