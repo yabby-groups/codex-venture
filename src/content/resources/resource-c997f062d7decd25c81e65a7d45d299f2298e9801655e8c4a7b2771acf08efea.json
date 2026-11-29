@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "AI 用量监控",
+      "AI usage monitoring"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-c997f062d7decd25c81e65a7d45d299f2298e9801655e8c4a7b2771acf08efea",
+  "identity": "openvsx:shivakrishnakokkula.claude-usage-meter",
+  "install": "https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter",
+  "name": "Claude Usage Meter",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter",
+  "sourceSignature": "62ef141ef845432ac38fa90705596a964c8cee4120651e1a58fb229c1f319b03",
+  "summary": [
+    "从 Open VSX 安装这款非官方扩展后，可在编辑器状态栏查看 Claude 的会话用量、每周用量和各模型用量。发布者称，扩展从 Anthropic API 读取数据，并在数据过期时标明距上次读取的时间。扩展需要本机已有 Claude Code OAuth 令牌，仅登录编辑器自带的 AI 功能无法满足此要求。https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter",
+    "Install this unofficial extension from Open VSX to see Claude session, weekly, and per-model usage in the editor’s status bar. The publisher says it reads Anthropic’s API and labels stale readings with their age. It requires a Claude Code OAuth token on the machine. Signing in to the editor’s own AI feature is insufficient. https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-11-29",
+  "version": "0.4.44"
+}

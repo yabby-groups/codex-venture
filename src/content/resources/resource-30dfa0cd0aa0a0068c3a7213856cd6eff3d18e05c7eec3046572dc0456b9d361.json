@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "云端模型部署",
+      "Cloud model deployment"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-30dfa0cd0aa0a0068c3a7213856cd6eff3d18e05c7eec3046572dc0456b9d361",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/SKILL.md",
+  "name": "deploy-model",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/SKILL.md",
+  "sourceSignature": "d606d58c14b6dad8588f8891aba30d640749a86d5cd5d387d215e72cfc256d72",
+  "summary": [
+    "微软的这项技能可跨区域和项目查询 Azure OpenAI 模型容量，并通过 Azure CLI、MCP 或 Azure 门户创建部署。可先提出预设部署、自定义部署或容量查询请求。自定义部署可指定版本、SKU、容量和负责任 AI 策略，部署前需确认目标。该技能适用于临时部署或不由 azd 管理的 Foundry 项目。对于由 azd 管理的项目，微软指引用户在 azure.yaml 中声明部署，再运行 azd provision。",
+    "Microsoft’s skill checks Azure OpenAI model capacity across regions and projects and creates deployments through Azure CLI, MCP, or the Azure portal. Start by asking for a preset deployment, a custom deployment with version, SKU, capacity, and responsible AI policy settings, or a capacity check. Confirm the target before deploying. The skill is for ad hoc deployments or Foundry projects outside azd management. For azd-managed projects, Microsoft directs users to declare deployments in azure.yaml and run azd provision."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
