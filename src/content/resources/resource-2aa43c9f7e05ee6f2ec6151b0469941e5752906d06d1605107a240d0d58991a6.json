@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "云端密钥管理",
+      "Cloud key management"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-2aa43c9f7e05ee6f2ec6151b0469941e5752906d06d1605107a240d0d58991a6",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-rust/skills/azure-keyvault-keys-rust/SKILL.md",
+  "name": "azure-keyvault-keys-rust",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-keys-rust/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-rust/skills/azure-keyvault-keys-rust/SKILL.md",
+  "sourceSignature": "f345ff9f36babc57e7c67ab7d4c9a794dd4c40eefde61cb2903ea0c04b03a7e8",
+  "summary": [
+    "通过微软的 Azure Key Vault Keys 库，在 Rust 中创建和管理 RSA、EC 及受 HSM 保护的密钥，并用于签名和密钥封装等操作。微软的技能摘录提供了入门用的 Cargo 命令，用于添加 Key Vault 客户端、Azure Identity、Tokio 和 Futures。该库面向 Azure Key Vault 服务。",
+    "Use Microsoft’s Azure Key Vault Keys library from Rust to create and manage RSA, EC, and HSM-protected keys and use them for operations such as signing and key wrapping. To get started, Microsoft’s skill excerpt lists a Cargo command that adds the Key Vault client, Azure Identity, Tokio, and Futures. The library targets Azure Key Vault."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-keys-rust/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
