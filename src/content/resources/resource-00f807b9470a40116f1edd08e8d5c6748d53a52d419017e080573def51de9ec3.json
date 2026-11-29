@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "文本翻译集成",
+      "Text Translation Integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-00f807b9470a40116f1edd08e8d5c6748d53a52d419017e080573def51de9ec3",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-ai-translation-ts/SKILL.md",
+  "name": "azure-ai-translation-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-translation-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-ai-translation-ts/SKILL.md",
+  "sourceSignature": "a3608d1cadcfb113f8d8c53e71a2a4263bc056fafbc896c3d82dc498891ffca1",
+  "summary": [
+    "微软的 TypeScript 指南介绍如何在 JavaScript 中使用 Azure Translation SDK 翻译文本、检测语种和转换文字书写系统。按指南配置文本翻译时，需通过 npm 安装 @azure-rest/ai-translation-text 和 @azure/identity。",
+    "Microsoft’s TypeScript guide uses the Azure Translation SDK to translate text, detect its language, and transliterate it from JavaScript. For text translation, the guide’s npm setup installs both @azure-rest/ai-translation-text and @azure/identity."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-translation-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}

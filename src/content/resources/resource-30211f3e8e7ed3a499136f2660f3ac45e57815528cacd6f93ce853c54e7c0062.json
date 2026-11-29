@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "语音转写",
+      "Speech Transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-30211f3e8e7ed3a499136f2660f3ac45e57815528cacd6f93ce853c54e7c0062",
+  "identity": "hf:handy-computer/parakeet-tdt-0.6b-v3-gguf",
+  "name": "handy-computer/parakeet-tdt-0.6b-v3-gguf",
+  "site": "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf",
+  "sourceSignature": "4dd9ceed7d2873f28d849a5c9bcb5c2e387773b3aa749c2767117972ac533b6b",
+  "summary": [
+    "发布者提供 NVIDIA Parakeet TDT 0.6B v3 的量化 GGUF 版本，可通过 transcribe.cpp 将音频转写为文本。模型卡列出的语言包括保加利亚语、克罗地亚语和捷克语。按文档配置时，需要从源码构建 transcribe.cpp。",
+    "The publisher provides a quantized GGUF build of NVIDIA Parakeet TDT 0.6B v3 for transcribing audio with transcribe.cpp. The model card lists Bulgarian, Croatian, and Czech among its languages. The documented setup requires building transcribe.cpp from source."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
