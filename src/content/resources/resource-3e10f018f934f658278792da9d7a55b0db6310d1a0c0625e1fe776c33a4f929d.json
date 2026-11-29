@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "Azure AI Foundry 集成",
+      "Azure AI Foundry integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-3e10f018f934f658278792da9d7a55b0db6310d1a0c0625e1fe776c33a4f929d",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-ai-projects-ts/SKILL.md",
+  "name": "azure-ai-projects-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-projects-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-ai-projects-ts/SKILL.md",
+  "sourceSignature": "2050fd7361f330459da320306298c34bd397778009f5e6de0167ebbce488098b",
+  "summary": [
+    "微软的 TypeScript 技能介绍如何通过 Azure AI Projects SDK 操作 Foundry 项目中的部署和评估等资源，并通过项目 SDK 获取 OpenAI 客户端。入门配置需要用 npm 安装 `@azure/ai-projects` 和 `@azure/identity`。",
+    "Microsoft’s TypeScript skill covers using the Azure AI Projects SDK to work with Foundry project resources, including deployments and evaluations, and to obtain an OpenAI client through the project SDK. The setup uses npm to install both `@azure/ai-projects` and `@azure/identity`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-projects-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
