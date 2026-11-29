@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "浏览器可观测性",
+      "Browser observability"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-11adf6b93df449e3031da99909c4e73b8c33df9325cb86ac5a7e51a1a537853b",
+  "identity": "github-skill:1135891523:.github/skills/applicationinsights-web-ts/SKILL.md",
+  "name": "applicationinsights-web-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/applicationinsights-web-ts/SKILL.md",
+  "sourcePath": ".github/skills/applicationinsights-web-ts/SKILL.md",
+  "sourceSignature": "e222084b5c673e528cc2cfd4e30662a86d502442d8a6f5e4bd0dcdf40c2b5bf3",
+  "summary": [
+    "微软的 Application Insights 指南介绍如何通过 npm 安装 `@microsoft/applicationinsights-web`，为浏览器端 TypeScript 应用接入监测。指南涵盖采集页面浏览、请求遥测和异常，以及将浏览器端 AI 智能体的跨度与后端 OpenTelemetry 链路关联。智能体调用跨度需包含指南指定的 OpenTelemetry 属性。点击分析和框架集成使用单独的可选包。",
+    "Microsoft’s Application Insights guide shows how to start instrumenting a browser-based TypeScript app with npm and `@microsoft/applicationinsights-web`. It covers collecting page views, request telemetry, and exceptions, and correlating browser-side AI agent spans with backend OpenTelemetry traces. The guide specifies required OpenTelemetry attributes for agent invocation spans. Click Analytics and framework integrations use separate optional packages."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/applicationinsights-web-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
