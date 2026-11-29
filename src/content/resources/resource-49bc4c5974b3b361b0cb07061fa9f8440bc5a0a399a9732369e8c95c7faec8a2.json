@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "数据库集成",
+      "Database integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-49bc4c5974b3b361b0cb07061fa9f8440bc5a0a399a9732369e8c95c7faec8a2",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md",
+  "name": "azure-cosmos-db-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md",
+  "sourceSignature": "de3dd403c699cd09ef3863a77ea4d327d5b540b7d19f3fce2254b3e2e24c23a6",
+  "summary": [
+    "微软的这项技能可指导编程代理为 Python/FastAPI 服务接入 Azure Cosmos DB for NoSQL，涵盖增删改查、分区键、参数化查询和测试先行。先安装 `azure-cosmos` 和 `azure-identity` 依赖。指南在 Azure 环境中使用 `DefaultAzureCredential` 和基于角色的访问控制，并将密钥认证限定在本地模拟器。",
+    "Microsoft’s skill guides a coding agent through adding Azure Cosmos DB for NoSQL persistence to a Python/FastAPI service. It brings together CRUD, partition keys, parameterized queries, and test-first development. Install the `azure-cosmos` and `azure-identity` dependencies to start. The guide uses `DefaultAzureCredential` with role-based access in Azure and limits key-based authentication to the local emulator."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
