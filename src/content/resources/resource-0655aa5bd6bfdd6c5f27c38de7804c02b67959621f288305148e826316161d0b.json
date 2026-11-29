@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "文档数据提取",
+      "Document Data Extraction"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-0655aa5bd6bfdd6c5f27c38de7804c02b67959621f288305148e826316161d0b",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-ai-document-intelligence-ts/SKILL.md",
+  "name": "azure-ai-document-intelligence-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-document-intelligence-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-ai-document-intelligence-ts/SKILL.md",
+  "sourceSignature": "c50440836a41f59aa9ff0180f3d4e2dc38137b66b50f820ec043ef1962e7f204",
+  "summary": [
+    "微软的 TypeScript 指南介绍如何用 npm 安装 Azure Document Intelligence REST SDK 和 Azure Identity。可用该 SDK 从发票、收据和表单中提取文本、表格和结构化字段。文档分析依赖 Azure Document Intelligence 服务。",
+    "Microsoft’s TypeScript guide shows how to install the Azure Document Intelligence REST SDK and Azure Identity with npm. Use the SDK to extract text, tables, and structured fields from invoices, receipts, and forms. Document analysis relies on the Azure Document Intelligence service."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-document-intelligence-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
