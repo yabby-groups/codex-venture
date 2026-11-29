@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "云服务可靠性评估与整改",
+      "Cloud Reliability Assessment and Remediation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-12ae3cca65fba83414e17587fc22fa6cf418872f27d4c7b9a64a71b848938d50",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/azure-reliability/SKILL.md",
+  "name": "azure-reliability",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-reliability/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/azure-reliability/SKILL.md",
+  "sourceSignature": "7a509f92d3d0745ff490ea83aff17ba12fc227f4cec2d590ae67ca003e8045ee",
+  "summary": [
+    "可请求此技能评估已部署的 Azure Functions 或 Azure App Service 资源。微软称，该技能会把可用区冗余、区域冗余存储（ZRS）、健康探测和多区域故障转移的检查结果整理成清单，再提供通过 CLI 或基础设施即代码补丁分阶段整改的方案。执行前须由用户审阅拟议变更、费用影响及可能的破坏性操作，并确认。",
+    "Ask the skill to assess reliability for deployed Azure Functions or Azure App Service resources. Microsoft says it organizes findings on zone redundancy, zone-redundant storage, health probes, and multi-region failover into a checklist, then offers staged fixes through the CLI or infrastructure-as-code patches. Applying fixes requires user confirmation after reviewing the proposed changes, cost implications, and any destructive actions."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-reliability/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
