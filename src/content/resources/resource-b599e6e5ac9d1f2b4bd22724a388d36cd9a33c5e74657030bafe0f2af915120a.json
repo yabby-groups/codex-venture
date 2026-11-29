@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "编程助手会话复盘",
+      "Coding Agent Session Review"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-b599e6e5ac9d1f2b4bd22724a388d36cd9a33c5e74657030bafe0f2af915120a",
+  "identity": "openvsx:shivakrishnakokkula.claude-action-timeline",
+  "install": "https://open-vsx.org/extension/shivakrishnakokkula/claude-action-timeline",
+  "name": "Claude Action Timeline",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/shivakrishnakokkula/claude-action-timeline",
+  "sourceSignature": "32a47cb3a1c0ef8cd7d7ef2e09a71cee2bbabdd698ff79ef2fd50988bff0fe07",
+  "summary": [
+    "据发布者介绍，这款非官方 Open VSX 扩展读取 Claude Code 的本地会话记录，实时展示提示词、工具调用、回复及各步骤的耗时。可从 Open VSX 页面安装，用时间线定位最耗时的步骤。时间线依赖 Claude Code 已写入本地的会话记录。https://open-vsx.org/extension/shivakrishnakokkula/claude-action-timeline",
+    "The publisher says this unofficial Open VSX extension turns Claude Code’s local session transcripts into a live timeline of prompts, tool calls, replies, and durations. Install it from the Open VSX listing to see which step took the most time. The timeline depends on transcripts Claude Code has already written locally. https://open-vsx.org/extension/shivakrishnakokkula/claude-action-timeline"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-11-29",
+  "version": "0.13.2"
+}
