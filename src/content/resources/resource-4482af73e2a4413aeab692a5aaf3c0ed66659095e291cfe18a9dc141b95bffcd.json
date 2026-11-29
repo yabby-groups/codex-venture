@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "智能体身份与访问管理",
+      "Agent identity and access management"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-4482af73e2a4413aeab692a5aaf3c0ed66659095e291cfe18a9dc141b95bffcd",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/entra-agent-id/SKILL.md",
+  "name": "entra-agent-id",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/entra-agent-id/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/entra-agent-id/SKILL.md",
+  "sourceSignature": "86c6fced02d029121a6b68dabfccb71c77e92d707a67f8dc81d750e03eaa18b8",
+  "summary": [
+    "微软的这项技能介绍如何通过 PowerShell 进行交互式设置，并使用 Microsoft Graph 创建 Entra 智能体身份蓝图和实例身份。每个实例都有独立的审计记录，可分别授予自主运行所需的应用权限或代表用户操作所需的委托权限。设置时须具备所列 Entra 角色之一，例如 Agent Identity Developer，创建蓝图还需要 Graph 权限 `AgentIdentityBlueprint.Create`。",
+    "Microsoft’s skill walks you through interactive PowerShell setup and Microsoft Graph provisioning for Entra agent identity blueprints and per-instance identities. Each instance gets its own audit trail and permission grants for autonomous or delegated access. Setup requires one of the listed Entra roles, such as Agent Identity Developer, and blueprint creation requires the Graph permission `AgentIdentityBlueprint.Create`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/entra-agent-id/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
