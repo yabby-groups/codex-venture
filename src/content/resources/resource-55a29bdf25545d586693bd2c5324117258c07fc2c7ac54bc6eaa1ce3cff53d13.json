@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "自定义日志采集",
+      "Custom Log Ingestion"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-55a29bdf25545d586693bd2c5324117258c07fc2c7ac54bc6eaa1ce3cff53d13",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md",
+  "name": "azure-monitor-ingestion-java",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md",
+  "sourceSignature": "fe899a7da8869815b79c59fef9d878720f88184dd11bab9e2c6ef6d9379cc185",
+  "summary": [
+    "微软的这项 Java 技能演示如何定义自定义日志条目，并通过 `LogsIngestionClient` 将日志发送到 Azure Monitor。可从添加 Maven 依赖 `com.azure:azure-monitor-ingestion` 入手。文档中的配置使用 Azure 数据收集规则和数据收集终结点。",
+    "Microsoft’s Java skill shows how to model custom log entries and send them to Azure Monitor through `LogsIngestionClient`. Start with the Maven dependency `com.azure:azure-monitor-ingestion`. The documented setup uses an Azure Data Collection Rule and a Data Collection Endpoint."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
