@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "云容量规划",
+      "Cloud capacity planning"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-28c4bb96c2feb2459cadbdbb9e6295fd2f01c5187f2aa0e99d0130fa4658bcaa",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/capacity/SKILL.md",
+  "name": "capacity",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/capacity/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/capacity/SKILL.md",
+  "sourceSignature": "a7ad099a05adcc9c3b97c470549678dcc177efb92a01399559a140436e640232",
+  "summary": [
+    "微软的 Capacity Discovery 技能从目标 Azure OpenAI 模型和候选区域入手，使用 Azure CLI 查询你有权访问的订阅中的区域配额，并按该模型和 SKU 的可用容量对部署地点排序。实际部署需另行执行。",
+    "Microsoft’s Capacity Discovery skill starts with a target Azure OpenAI model and candidate regions. It uses Azure CLI to check regional quotas in subscriptions you can access and ranks deployment locations by available capacity for the model and SKU. Deployment is a separate step."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/capacity/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
