@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "Azure OpenAI 模型部署",
+      "Azure OpenAI model deployment"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-48fe65f66049a9f26e0ee273b015ec8ec5eacadefc01ca4871dbe6f68c748b5b",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/customize/SKILL.md",
+  "name": "customize",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/customize/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/customize/SKILL.md",
+  "sourceSignature": "de19adce8f359918ba084b61138c843adc7b148dac917f4f9a5acc6e4583a6c6",
+  "summary": [
+    "微软的 Customize 技能引导你部署 Azure OpenAI 模型，适合需要逐项指定模型版本、SKU、容量和内容筛选策略的场景。流程通过 Azure CLI 查询目标账户及其资源组的配额用量。容量规划受该账户可用配额限制。",
+    "Microsoft’s Customize skill guides you through deploying an Azure OpenAI model when you need to choose the model version, SKU, capacity, and content filter policy. The workflow uses Azure CLI to check quota usage for the target account and resource group. Capacity planning depends on the quota available to that account."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/customize/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
