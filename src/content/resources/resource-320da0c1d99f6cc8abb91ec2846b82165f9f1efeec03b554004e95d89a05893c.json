@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "文本转语音",
+      "Text-to-speech"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-320da0c1d99f6cc8abb91ec2846b82165f9f1efeec03b554004e95d89a05893c",
+  "identity": "hf:hoppouai/breeze-tts-2.cpp",
+  "name": "HoppouAI/Breeze-TTS-2.cpp",
+  "site": "https://huggingface.co/HoppouAI/Breeze-TTS-2.cpp",
+  "sourceSignature": "a2e7be60ccce90dc3ce3be99fa03e1c07911bd427012b68549f0e27ca3d4ba9f",
+  "summary": [
+    "使用 GGUF 格式的 Breeze-TTS-2 将中文或英文文本转换为语音。发布者的用法说明从递归克隆 Breeze-TTS-2.cpp 仓库开始。发布者注明，转换后的权重仍受 BreezeBlue 研究与非商业许可约束。",
+    "Use the GGUF conversion of Breeze-TTS-2 to synthesize speech from Chinese or English text. The publisher’s setup starts by recursively cloning the Breeze-TTS-2.cpp repository. The publisher says the converted weights remain subject to BreezeBlue’s research and non-commercial license."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/HoppouAI/Breeze-TTS-2.cpp/raw/main/README.md",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads"
+  ],
+  "verifiedAt": "2026-11-29"
+}
