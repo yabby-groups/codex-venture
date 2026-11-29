@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "语音转文字",
+      "Speech-to-text transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-4b4a08727d8068049f23f6d7f6d3f419be844c0ce5faeea7911ca08af52af4b7",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md",
+  "name": "azure-speech-to-text-rest-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md",
+  "sourceSignature": "2e102ec5fb3b68b14b2931094ab2407d53650e82a2766d7f57fdc6a85d5ed4cf",
+  "summary": [
+    "Microsoft 的 Python 技能示例演示如何通过 Azure Speech REST API 转录短音频，无需 Speech SDK。安装 `requests`，配置 Azure Speech 密钥和区域，即可用示例从 `DisplayText` 读取转录文本。文档推荐使用 16 kHz 单声道 PCM WAV。该接口仅接受最长 60 秒的音频，不支持流式或批量转录。",
+    "Microsoft’s Python skill shows how to transcribe a short audio file through Azure Speech’s REST API without the Speech SDK. Install `requests`, configure an Azure Speech key and region, and use the sample to read the transcript from `DisplayText`. The guide recommends 16 kHz mono PCM WAV. The endpoint accepts clips up to 60 seconds and excludes streaming and batch transcription."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
