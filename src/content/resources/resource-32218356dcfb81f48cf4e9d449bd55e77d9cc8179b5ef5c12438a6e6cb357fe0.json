@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "视觉问答",
+      "Visual Question Answering"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-32218356dcfb81f48cf4e9d449bd55e77d9cc8179b5ef5c12438a6e6cb357fe0",
+  "identity": "hf:qwen/qwen2-vl-7b-instruct",
+  "name": "Qwen/Qwen2-VL-7B-Instruct",
+  "site": "https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct",
+  "sourceSignature": "a94207f9899c4d2b46620f7a39c724d11d22ca6de94faff0fb300c0853c51b63",
+  "summary": [
+    "在 Hugging Face Transformers 中使用 Qwen2-VL-7B-Instruct，对图片或本地视频提问并获得文字回答。模型卡建议从源码安装 Transformers，并加载模型的 AutoProcessor。图片支持本地文件、网址或 Base64 数据，可通过处理器的像素上下限在图像细节、处理速度和内存占用之间取舍。视频仅支持本地文件，模型无法理解其中的音频。",
+    "Use Qwen2-VL-7B-Instruct in Hugging Face Transformers to ask questions about images or local video files and get text answers. The model card recommends installing Transformers from source and loading the model’s AutoProcessor. Images can be supplied as local files, URLs, or Base64 data, and the processor’s pixel bounds let you trade image detail for speed and lower memory use. Video input requires local files, and the model cannot interpret video audio."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTc1MTExLCJfaWQiOnsiJGd0IjoiNmE2N2RjYzgyMDcxODM5MzQ3MDQ0MDRmIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTc1MTExfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNMbjN5UUlhQ1NFQUFBQUFEbzBoUVJvT1dneHFaOXpJSUhHRGswY0VRRThpRGxvTWFtZmN5Q0J4ZzVOSEJFQlAifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads"
+  ],
+  "verifiedAt": "2026-11-29"
+}
