@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "云身份验证",
+      "Cloud Authentication"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-2349308a8729467060295b1af727d2caa25369e9bc16eb026527cbca4930a1b0",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-rust/skills/azure-identity-rust/SKILL.md",
+  "name": "azure-identity-rust",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-identity-rust/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-rust/skills/azure-identity-rust/SKILL.md",
+  "sourceSignature": "da244240a3992182319826bc7c0903598ab6009de4b459ca90c018cff5ccc020",
+  "summary": [
+    "微软的 Azure Identity 摘录介绍了如何为使用 Azure SDK 客户端的 Rust 项目接入 Microsoft Entra ID 身份验证，并列出 DeveloperToolsCredential 和托管标识两种凭据选项。文档中的 Cargo 安装命令会同时添加 azure_identity、azure_core 和 tokio。",
+    "Microsoft’s Azure Identity excerpt shows how to add Microsoft Entra ID authentication to a Rust project that uses Azure SDK clients. It names DeveloperToolsCredential and managed identity as credential options. The documented Cargo setup adds azure_core and tokio alongside azure_identity."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-identity-rust/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
