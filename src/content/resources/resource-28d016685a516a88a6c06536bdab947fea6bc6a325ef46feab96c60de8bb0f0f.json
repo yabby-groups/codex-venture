@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "机器人迁移",
+      "Bot migration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-28d016685a516a88a6c06536bdab947fea6bc6a325ef46feab96c60de8bb0f0f",
+  "identity": "github-skill:1135891523:.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/slack-to-teams/SKILL.md",
+  "name": "slack-to-teams",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/slack-to-teams/SKILL.md",
+  "sourcePath": ".github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/slack-to-teams/SKILL.md",
+  "sourceSignature": "886792a62b19e3e7365bd9688d02e3dd42860f3694002e8e3deee6aa1167275d",
+  "summary": [
+    "发布方的 Microsoft 365 Agents Toolkit 子技能为 Slack 机器人迁移到 Teams 时的具体任务提供专题指南，例如将 Block Kit 布局转换为 Adaptive Cards，以及衔接身份验证和 OAuth。先从父技能的 SKILL.md 配置 ATK CLI。子技能适用于涉及 Slack 的项目，独立的 Teams 项目由父技能处理。",
+    "The publisher’s Microsoft 365 Agents Toolkit sub-skill routes Slack-to-Teams migration tasks to guides for converting Block Kit layouts to Adaptive Cards and bridging identity and OAuth. Start with the parent skill’s SKILL.md for ATK CLI setup. The sub-skill covers projects that involve Slack and directs standalone Teams projects to the parent skill."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/slack-to-teams/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
