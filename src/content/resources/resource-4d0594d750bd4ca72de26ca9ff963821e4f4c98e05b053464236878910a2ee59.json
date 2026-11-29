@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "查询编写与调试",
+      "Query writing and debugging"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-4d0594d750bd4ca72de26ca9ff963821e4f4c98e05b053464236878910a2ee59",
+  "identity": "github-skill:1135891523:.github/skills/kql/SKILL.md",
+  "name": "kql",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/kql/SKILL.md",
+  "sourcePath": ".github/skills/kql/SKILL.md",
+  "sourceSignature": "5aa23e21b6877393dc07f0e94b9f4f219ef20d6bd1902e28b402e60a2034bf65",
+  "summary": [
+    "用这份 KQL 参考指南调试查询、排查常见错误，例如 `row_cumsum()` 会在输入行集未序列化时失败。据发布者说明，标有 ✅ 的示例可在公共 Kusto 帮助集群 https://help.kusto.windows.net 的 `Samples` 数据库运行，无需使用自己的数据即可练习。",
+    "Use this KQL reference to debug queries and review common pitfalls, such as why `row_cumsum()` fails without serialized input. The publisher says the examples marked ✅ can be run in the `Samples` database on the public Kusto help cluster at https://help.kusto.windows.net, so you can practice without using your own data."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/kql/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
