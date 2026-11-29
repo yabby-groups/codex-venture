@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "Microsoft 365 智能体开发",
+      "Microsoft 365 agent development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-4fbcad3cd33aeacfd24aa0da98eca7011190bbc1f2c7f2a526b5136fc0c90f3d",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/m365-agents-py/SKILL.md",
+  "name": "m365-agents-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/m365-agents-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/m365-agents-py/SKILL.md",
+  "sourceSignature": "abdc3d549b1437f7ffae0b1d3505413e492d755f463d2bbcf6c1edd0b2963264",
+  "summary": [
+    "微软的 Python SDK 指南展示了如何使用 aiohttp 托管和 AgentApplication 路由，为 Teams 和 Microsoft 365 构建智能体。流式响应示例展示了如何启用反馈并为回复添加 AI 生成标记。入门需安装 `microsoft-agents-hosting-core` 和 `microsoft-agents-hosting-aiohttp`，并通过环境变量提供 SDK 配置。",
+    "Microsoft’s Python SDK guide shows how to build agents for Teams and Microsoft 365 using aiohttp hosting and AgentApplication routing. The streaming example shows how to enable feedback and label responses as AI-generated. To start, install `microsoft-agents-hosting-core` and `microsoft-agents-hosting-aiohttp` and supply the SDK configuration through environment variables."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/m365-agents-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
