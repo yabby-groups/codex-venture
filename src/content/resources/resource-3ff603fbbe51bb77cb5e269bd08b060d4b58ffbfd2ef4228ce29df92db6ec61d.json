@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "技术文档检索",
+      "Technical documentation search"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-3ff603fbbe51bb77cb5e269bd08b060d4b58ffbfd2ef4228ce29df92db6ec61d",
+  "identity": "github-skill:1135891523:.github/skills/microsoft-docs/SKILL.md",
+  "name": "microsoft-docs",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/microsoft-docs/SKILL.md",
+  "sourcePath": ".github/skills/microsoft-docs/SKILL.md",
+  "sourceSignature": "f161b37cdb4072d59cd030162de1ce655d37e61e6f14d8ec0e8d1851d3693b14",
+  "summary": [
+    "在 Microsoft Learn 官方文档中查找配置选项和服务限制，例如 Azure Functions 的超时设置。据发布者说明，该技能主要通过 Microsoft Learn MCP 检索。如果 MCP 不可用，备用方式需要 npx，可运行 `npx @microsoft/learn-cli search \"azure functions timeout\"`。",
+    "Search official Microsoft Learn documentation for configuration settings and service limits, such as Azure Functions timeouts. The publisher lists Microsoft Learn MCP as the primary interface. If MCP is unavailable, the fallback requires npx. Try `npx @microsoft/learn-cli search \"azure functions timeout\"`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/microsoft-docs/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
