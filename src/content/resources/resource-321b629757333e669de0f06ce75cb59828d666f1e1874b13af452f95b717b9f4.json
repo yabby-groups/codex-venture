@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-29",
+  "categories": [
+    [
+      "多语言文本生成",
+      "Multilingual text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-321b629757333e669de0f06ce75cb59828d666f1e1874b13af452f95b717b9f4",
+  "identity": "hf:bigscience/bloomz-560m",
+  "name": "bigscience/bloomz-560m",
+  "site": "https://huggingface.co/bigscience/bloomz-560m",
+  "sourceSignature": "d1bc38612cc9441ff710601b5ebd8226e41eda84fd5e0b47dd85126b33ae6000",
+  "summary": [
+    "BLOOMZ-560M 的模型卡展示了如何用 Python 的 Transformers 库加载分词器，并演示如何用同一个模型完成法译英和用泰卢固语简短解释概念等任务。作者提醒，输出受提示词措辞影响。如果没有标清输入在哪里结束，模型可能会接着写原文，导致未能回答问题。",
+    "The BLOOMZ-560M model card shows how to load its tokenizer with Python’s Transformers library. It illustrates how to use one checkpoint for tasks such as French-to-English translation and short explanations in Telugu. The authors caution that output depends on prompt wording. If the input boundary is unclear, the model may continue the source text instead of answering."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTExNjYxNiwiX2lkIjp7IiRndCI6IjY5NmRjZWZhMzU3YTQwNzA3NTRiMDI3ZSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjExMTY2MTZ9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ1Bid3lRSWFDU0VBQUFBQXlBa3hRUm9PV2d4cGJjNzZOWHBBY0hWTEFuNGlEbG9NYVczTytqVjZRSEIxU3dKKyJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/bigscience/bloomz-560m/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-11-29"
+}
