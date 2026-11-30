@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "视频生成",
+      "Video generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-41e8996a33cbf0992eff36fc7cbe4f03494baceb2e7ea1362a5d0cd3de390c2a",
+  "identity": "hf:bennydaball/ltx-2.5-22b-distilled-nvfp4-comfy",
+  "name": "BennyDaBall/LTX-2.5-22b-distilled-nvfp4-comfy",
+  "site": "https://huggingface.co/BennyDaBall/LTX-2.5-22b-distilled-nvfp4-comfy",
+  "sourceSignature": "57a17372a4ed2d86bb6e850f1efa8226cd8db1447ca2e7fd675e6d9697f76ddf",
+  "summary": [
+    "发布者提供了预选量化版 LTX-2.5 模型的 ComfyUI 工作流 JSON。将模型放入 `ComfyUI/models/diffusion_models/`，载入工作流并提交文本提示词，即可生成视频。据发布者说明，工作流使用 ComfyUI 标准节点，还需从 LTX-2.5 官方仓库获取文本编码器、VAE 和潜空间放大器。",
+    "The publisher provides a ComfyUI workflow JSON with the quantized LTX-2.5 checkpoint already selected. Place the checkpoint in `ComfyUI/models/diffusion_models/`, load the workflow, and queue a text prompt to generate a video. The publisher says it runs with standard ComfyUI nodes and requires the text encoder, VAEs, and latent upscaler from the official LTX-2.5 repository."
+  ],
+  "tags": [
+    "text-to-video"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/BennyDaBall/LTX-2.5-22b-distilled-nvfp4-comfy/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTMwNiwiX2lkIjp7IiRndCI6IjY5ZTk2Y2Y1ZjgyZDU4OWQzMjYyMzhlYSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjUzMDZ9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0xidXdRSWFDU0VBQUFBQUFMcTBRQm9PV2d4cDZXejErQzFZblRKaU9Pb2lEbG9NYWVsczlmZ3RXSjB5WWpqcSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads"
+  ],
+  "verifiedAt": "2026-11-30"
+}

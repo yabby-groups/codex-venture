@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "智能体身份配置",
+      "Agent identity provisioning"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-74ccf49fc6d0e9bdc28ef2520f6850343bd806c0eeb99724ee12ed2f5e1ced47",
+  "identity": "github-skill:1135891523:.github/skills/entra-agent-id/SKILL.md",
+  "name": "entra-agent-id",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/entra-agent-id/SKILL.md",
+  "sourcePath": ".github/skills/entra-agent-id/SKILL.md",
+  "sourceSignature": "6feb9842264206d41fe8a55beeff9283304aa5bbbd35f35f7242c4cc3cba759f",
+  "summary": [
+    "发布者的指南介绍如何通过 Microsoft Graph Beta 为 AI 智能体配置 OAuth 2.0 身份，并列出创建身份蓝图时需核对的 Entra 角色和 Graph 权限。该功能仍处于预览阶段。采用委托权限时，需在 PowerShell 7 或更高版本中安装 Microsoft Graph Beta Applications 模块，并具备 Agent Identity Developer、Agent Identity Administrator 或 Application Administrator 角色之一。",
+    "The publisher's guide shows how to provision OAuth 2.0 identities for AI agents through Microsoft Graph beta, including which Entra roles and Graph permissions to check when creating an identity blueprint. The feature is in preview. The delegated setup starts with the Microsoft Graph Beta Applications module in PowerShell 7+ and requires the Agent Identity Developer, Agent Identity Administrator, or Application Administrator role."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/entra-agent-id/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
