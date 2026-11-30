@@ -478,7 +478,7 @@ def complete(db, row, owner, payload, result):
         queue.store(db, 'production', {**result, 'verified_at': time.time()})
         queue.store(db, 'published:' + payload['kind'], time.time())
         if payload['routes'] and payload['kind'] == 'growth-demand':
-            queue.enqueue(db, 'publisher', 'distribute', 'distribute:' + payload['publication_sha'],
+            queue.enqueue(db, 'publisher', 'distribute', 'distribute:' + result['publication_sha'],
                           {'routes': payload['routes']}, 10)
         if payload['routes']:
             queue.enqueue(db, 'publisher', 'search-notify', 'search-notify:' + payload['sha'],
