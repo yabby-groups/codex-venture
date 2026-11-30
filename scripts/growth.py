@@ -1,5 +1,6 @@
 """Private demand, refresh and distribution records for the VPS operator."""
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
+import json
 import re
 from urllib.parse import urlencode
 
@@ -21,7 +22,17 @@ def question_rows(parser, topic=None):
     return parse
 
 
+def stack_questions(body):
+    for row in json.loads(body)['items']:
+        summary = row.get('body')
+        if summary:
+            yield (row['title'], row['link'], datetime.fromtimestamp(row['creation_date'], timezone.utc).isoformat(),
+                   summary, {'demand_question': row['title'], 'discussion': row['link'],
+                             'source_license': row.get('content_license')})
+
+
 def sources():
+
     github = urlencode(dict(q='repo:openai/codex is:issue is:open comments:>1', sort='updated', per_page=20))
     hn = [
         dict(id=provider, kind='discovery', category=category, content_type='tutorials',
@@ -36,7 +47,16 @@ def sources():
             ('demand-hn-automation', 'AI automation', 'agents'),
         )
     ]
-    return hn + [
+    stack = [
+        dict(id=f'demand-stack-{site}-{query.lower()}', kind='discovery', category='models',
+             content_type='tutorials', interval_hours=24, parse=stack_questions,
+             url='https://api.stackexchange.com/2.3/search/advanced?' + urlencode({
+                 'site': site, 'title': query, 'sort': 'creation', 'order': 'desc',
+                 'pagesize': 12, 'filter': 'withbody',
+             }))
+        for site, query in (('superuser', 'ChatGPT'), ('webapps', 'ChatGPT'), ('graphicdesign', 'AI image'))
+    ]
+    return stack + hn + [
         dict(id='demand-github', kind='discovery', category='coding', content_type='tutorials',
              url='https://api.github.com/search/issues?' + github, parse=question_rows(issues)),
     ]

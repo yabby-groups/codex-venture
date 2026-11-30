@@ -13,7 +13,7 @@ import tempfile
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
@@ -37,8 +37,8 @@ REMOTE = 'https://github.com/yabby-groups/codex-venture.git'
 STOP = threading.Event()
 DEPLOY_WAIT_SECONDS = 480
 DEPLOY_RECHECK_SECONDS = 60
-INTERVALS = {'collect': 15, 'discover': 30, 'news': 30, 'resource-discover': 30,
-             'resource-sync': 30, 'practices': 120, 'stories': 120,
+INTERVALS = {'collect': 15, 'discover': 30, 'news': 120, 'resource-discover': 30,
+             'resource-sync': 180, 'practices': 240, 'stories': 240,
              'growth-demand': 360, 'resource-refresh': 360, 'backfill': 1440}
 PRIORITIES = {'collect': 25, 'news': 25, 'backfill': 1, 'resource-refresh': 5}
 PHASES = {'scheduler': {'backup'}, 'collector': set(INTERVALS) | {'daily', 'weekly', 'analytics-daily'},
@@ -162,12 +162,12 @@ def pending_publication():
     return journal
 
 
-def prepare(kind):
+def prepare(kind, *, demand_only=False, locked=False):
     token = secret('github_read', optional=True)
     if token:
         os.environ['VENTURE_GITHUB_READ_TOKEN'] = token
     os.environ['VENTURE_COLLECTION_LANE'] = 'resource' if kind.startswith('resource-') or kind == 'backfill' else 'collection'
-    with lock('state'), tempfile.TemporaryDirectory(prefix='venture-collect-') as temp:
+    with (nullcontext() if locked else lock('state')), tempfile.TemporaryDirectory(prefix='venture-collect-') as temp:
         if pending_publication():
             raise RuntimeError('Publication recovery must finish before changing operating state')
         checkout()
@@ -183,7 +183,7 @@ def prepare(kind):
             """, (kind,)).fetchall()
         excluded = {key for row in active for batch in json.loads(row[0])['batch']['batches']
                     for key in batch['candidates']}
-        hosted.prepare(kind, queued=True, excluded=excluded)
+        hosted.prepare(kind, queued=True, excluded=excluded, demand_only=demand_only)
         save(ITEMS, load(REPO / 'state/items.json', {}))
         inventory = json.loads(subprocess.check_output(['node', 'scripts/metadata.mjs'], text=True))
         today = datetime.now(DATE_ZONE).date().isoformat()
@@ -281,7 +281,8 @@ def publish(task, payload):
             'commit', '-m', 'Publish Codex Venture bilingual coverage')
         sha = git('rev-parse', 'HEAD', capture=True)
         verification = dict(published=True, sha=sha, routes=load(path / 'routes.json', []),
-                            resource_routes=load(path / 'resource-routes.json', []))
+                            resource_routes=load(path / 'resource-routes.json', []),
+                            prepared_by=payload.get('prepared_by'), edited_by=payload.get('edited_by'))
         git('update-ref', 'refs/venture/publication', sha)
         save(journal_path, {**journal, 'sha': sha, 'verification': verification})
         git('push', 'origin', 'HEAD:refs/heads/main', write=True)
@@ -361,7 +362,8 @@ def phase(task, kind, payload):
             result = discover(PRIVATE / 'growth', Path('state/items.json'), STATE / 'health.json',
                               datetime.now(DATE_ZONE))
             save(ITEMS, load(Path('state/items.json'), {}))
-        return result
+            prepared = prepare('growth-demand', demand_only=True, locked=True)
+        return {**result, **prepared}
     if kind == 'analytics-daily':
         from analytics import operator_daily
         from editor import metadata
@@ -435,15 +437,13 @@ def complete(db, row, owner, payload, result):
             return
         if payload['kind'] != 'model-probe':
             queue.enqueue(db, 'publisher', 'publish', f'publish:{task}',
-                          {**payload, 'response': result['response']}, row['priority'])
+                          {**payload, 'response': result['response'], 'edited_by': task}, row['priority'])
     elif kind == 'publish' and result.get('published'):
         queue.enqueue(db, 'publisher', 'verify', f'verify:{task}',
                       {**result, 'kind': payload['kind']}, 30, delay=20)
     elif result.get('batch') and os.getenv('VENTURE_MODE', 'validation') == 'production':
         queue.enqueue(db, 'editor', 'edit', f'edit:{task}',
-                      {'batch': result['batch'], 'kind': kind}, row['priority'])
-    elif kind in ('collect', 'discover') and not live(db, 'news'):
-        dispatch(db, 'news', f'news:collect:{task}')
+                      {'batch': result['batch'], 'kind': kind, 'prepared_by': task}, row['priority'])
     public_result = {key: value for key, value in result.items() if key not in ('batch', 'response')}
     queue.finish(db, task, owner, 'completed', public_result)
 

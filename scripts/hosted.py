@@ -65,7 +65,9 @@ def cost_allows(root, day, tokens, price, reserved_calls):
     return accounted_calls >= reserved_calls and spent + worst_case(price, tokens) <= Decimal(limit)
 
 
-def prepare(task, queued=False, excluded=()):
+def prepare(task, queued=False, excluded=(), demand_only=False):
+    if demand_only:
+        task = 'practices'
     coverage = operations_queue.public_coverage()
     print('Public coverage:', json.dumps(coverage), flush=True)
     task, days = (task, 7) if queued else operations_queue.select(task)
@@ -91,12 +93,17 @@ def prepare(task, queued=False, excluded=()):
     if not queued and task == 'news' and not any(item['status'] == 'pending' for item in load(ITEMS, {}).values()):
         collect()
         discovery()
-    if task in original.TYPES:
+    if task in original.TYPES and not demand_only:
         original.discover(task, now)
     items, articles = ({}, []) if resource_task else (load(ITEMS, {}), metadata())
     if not resource_task:
         sync(items, articles)
-        if task in original.TYPES:
+        if demand_only:
+            keys = [key for key, item in items.items() if item.get('research')
+                    and item.get('discovery', {}).get('demand_id') and key not in excluded]
+            counts = enrich(items, keys, now, limit=4)
+            save(WORK / 'collection.json', counts)
+        elif task in original.TYPES:
             original.prepare(task, items, now)
             sync(items, articles)
             original.report(task, items, articles)
@@ -125,6 +132,10 @@ def prepare(task, queued=False, excluded=()):
     existing_articles = [{key: row[key] for key in ('slug', 'titleZh', 'titleEn', 'sources') if key in row}
                          for row in existing_articles[:80]]
     eligible = {key: item for key, item in items.items() if key not in excluded} if excluded else items
+    if demand_only:
+        eligible = {key: item for key, item in eligible.items() if item.get('discovery', {}).get('demand_id')}
+    elif queued and task == 'practices':
+        eligible = {key: item for key, item in eligible.items() if not item.get('discovery', {}).get('demand_id')}
     candidates = (resource_ingest.prepare(task, os.getenv('RESOURCE_TYPE') or 'all', day, capacity=12 if queued else 12 * BATCH_SLOTS, coverage=coverage.get('resources'), excluded=excluded)
                   if resource_task else choose(task, eligible, now, days if task in ('weekly', 'backfill') else 2, rules))
     if task in ('news', 'backfill'):
@@ -152,6 +163,13 @@ def prepare(task, queued=False, excluded=()):
         return
 
     if queued:
+        if demand_only:
+            from growth import relevant_coverage
+            by_opportunity = {}
+            for key, item in candidates.items():
+                by_opportunity.setdefault(item['discovery']['demand_id'], (key, item))
+            candidates = dict(list(by_opportunity.values())[:6])
+            existing_articles = relevant_coverage(articles, candidates)
         unlimited = os.getenv('VENTURE_DAILY_TOKEN_LIMIT') == 'unlimited'
         cost_limited = bool(os.getenv('VENTURE_DAILY_COST_LIMIT'))
         if task in ('news', 'backfill') and (not unlimited or cost_limited):
@@ -173,7 +191,7 @@ def prepare(task, queued=False, excluded=()):
                         item.get('discovery', {}).get('upstream')) for item in candidates.values())]
         save(BATCH, dict(task=task, date=day, now=now.isoformat(timespec='seconds'),
                          reservation=RUN_BUDGET, unlimited=unlimited, enforce_cost_limit=cost_limited,
-                         selectionVersion=3, reviewStrategy=review_strategy, existingArticles=existing_articles,
+                         selectionVersion=3, demandOnly=demand_only, reviewStrategy=review_strategy, existingArticles=existing_articles,
                          batches=[dict(candidates=candidates, existingResources=context)]))
         return
 
@@ -381,6 +399,8 @@ def run_model(batch, smoke, receipt, *, yolo=False, deadline=None):
     reasons = dict(type='array', items=editorial.obj(id=candidate_id, reason=dict(type='string')))
     if traced:
         selection_fields['rejections'] = reasons
+    if batch.get('demandOnly'):
+        selection_fields['pitches']['maxItems'] = 1
     selection_schema = editorial.obj(**selection_fields)
     selection = run('editorial-selection', selection_schema, dict(candidates=candidates, existingArticles=existing))
     if traced:
@@ -506,7 +526,6 @@ def model_call(batch, smoke, receipt, *, yolo=False, stage=None, schema_override
         receipt['model'] = os.environ['CODEX_ADVANCED_MODEL' if advanced else 'CODEX_MODEL']
         receipt['effort'] = os.getenv('CODEX_ADVANCED_REASONING_EFFORT' if advanced else
                                      'CODEX_REASONING_EFFORT') or 'low'
-        receipt['sessions'] = 1
         payload = {key: batch[key] for key in ('date', 'candidates', 'existingResources')}
         if batch['task'].startswith('resource-'):
             payload = dict(candidates=resource_ingest.editorial_input(batch['candidates']))
@@ -534,6 +553,8 @@ def model_call(batch, smoke, receipt, *, yolo=False, stage=None, schema_override
                        ('PATH', 'HOME', 'LANG', 'CODEX_API_KEY') if name in os.environ}
         environment['CODEX_HOME'] = str(workspace / '.codex')
         key = environment['CODEX_API_KEY']
+        receipt['started_at'] = time.time()
+        receipt['sessions'] = 1
         with subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                               text=True, cwd=workspace, env=environment, start_new_session=True) as process:
             timed_out = False
@@ -543,6 +564,7 @@ def model_call(batch, smoke, receipt, *, yolo=False, stage=None, schema_override
                 timed_out = True
                 os.killpg(process.pid, signal.SIGKILL)
                 events_text, errors = process.communicate()
+        receipt['finished_at'] = time.time()
         redacted_events = events_text.replace(key, '[REDACTED]')
         events = []
         for line in redacted_events.splitlines():
