@@ -1,7 +1,10 @@
 {
   "name": "codex-venture",
   "compatibility_date": "2026-11-24",
+  "main": "deploy/analytics-worker.js",
   "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": ["/_analytics/region"],
     "directory": "./dist",
     "not_found_handling": "404-page"
   }

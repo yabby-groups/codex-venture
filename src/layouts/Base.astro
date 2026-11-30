@@ -1,6 +1,8 @@
 ---
 import '../styles/site.css';
-import AnalyticsChoice from '../components/AnalyticsChoice.astro';
+import Analytics from '../components/Analytics.astro';
+import AnalyticsPrompt from '../components/AnalyticsPrompt.astro';
+import { ga } from '../lib/monetization';
 import NavLabel from '../components/NavLabel.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { jsonLd, organization } from '../lib/entities';
@@ -69,6 +71,7 @@ const current = (href: string, active = activeNav) => {
     '@graph': [organization(Astro.site), { '@type': 'WebSite', name: 'Codex Venture',
       url: canonical.href, inLanguage: ['zh-CN', 'en'], publisher: { '@id': new URL('/#organization', Astro.site).href } }],
   })} />}
+  <Analytics />
   <slot name="head" />
 </head>
 <body>
@@ -93,7 +96,7 @@ const current = (href: string, active = activeNav) => {
       </ul>
     </nav>
   </header>
-  <AnalyticsChoice />
+  {ga && <AnalyticsPrompt />}
   <main id="main" class="wrap"><slot /></main>
   <SiteFooter {ads} />
   <script>

@@ -1,0 +1,8 @@
+---
+import { ga } from '../lib/monetization';
+---
+{ga && <meta name="venture-ga4" content={ga} />}
+<script>
+  import { initializeAnalytics } from '../lib/analytics';
+  initializeAnalytics();
+</script>

@@ -1,7 +1,4 @@
----
-import { ga } from '../lib/monetization';
----
-{ga && <section id="analytics-choice" class="wrap" aria-label="访问统计偏好 / Analytics preference" hidden>
+<section id="analytics-choice" class="wrap" aria-label="访问统计偏好 / Analytics preference" hidden>
   <p>是否允许 Google Analytics 统计访问？ <a href="/privacy/">隐私政策</a>
     <span lang="en">Allow Google Analytics to measure visits? <a href="/privacy/">Privacy policy</a></span>
   </p>
@@ -9,7 +6,7 @@ import { ga } from '../lib/monetization';
     <button type="button" data-analytics-choice="accept">接受统计 <span lang="en">Accept analytics</span></button>
     <button type="button" data-analytics-choice="reject">拒绝统计 <span lang="en">Decline analytics</span></button>
   </div>
-</section>}
+</section>
 <style>
   #analytics-choice:not([hidden]) {
     display: flex;
