@@ -65,7 +65,7 @@ def cost_allows(root, day, tokens, price, reserved_calls):
     return accounted_calls >= reserved_calls and spent + worst_case(price, tokens) <= Decimal(limit)
 
 
-def prepare(task, queued=False, excluded=(), demand_only=False):
+def prepare(task, queued=False, excluded=(), demand_only=False, feedback=None):
     if demand_only:
         task = 'practices'
     coverage = operations_queue.public_coverage()
@@ -191,7 +191,7 @@ def prepare(task, queued=False, excluded=(), demand_only=False):
                         item.get('discovery', {}).get('upstream')) for item in candidates.values())]
         save(BATCH, dict(task=task, date=day, now=now.isoformat(timespec='seconds'),
                          reservation=RUN_BUDGET, unlimited=unlimited, enforce_cost_limit=cost_limited,
-                         selectionVersion=3, demandOnly=demand_only, reviewStrategy=review_strategy, existingArticles=existing_articles,
+                         selectionVersion=3, demandOnly=demand_only, feedback=feedback, reviewStrategy=review_strategy, existingArticles=existing_articles,
                          batches=[dict(candidates=candidates, existingResources=context)]))
         return
 
@@ -402,7 +402,10 @@ def run_model(batch, smoke, receipt, *, yolo=False, deadline=None):
     if batch.get('demandOnly'):
         selection_fields['pitches']['maxItems'] = 1
     selection_schema = editorial.obj(**selection_fields)
-    selection = run('editorial-selection', selection_schema, dict(candidates=candidates, existingArticles=existing))
+    selection_input = dict(candidates=candidates, existingArticles=existing)
+    if batch.get('demandOnly'):
+        selection_input['feedback'] = batch.get('feedback', {})
+    selection = run('editorial-selection', selection_schema, selection_input)
     if traced:
         reasons['maxItems'] = len(candidates)
     if not editorial.conforms(selection, selection_schema):

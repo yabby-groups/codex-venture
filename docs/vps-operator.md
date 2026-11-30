@@ -71,3 +71,23 @@ docker compose exec -T scheduler venture report
 | 有 Git SHA，公网尚未通过 | 检查 verify 队列和 Cloudflare 部署记录。Git 拒绝非快进时重新获取 main、重新验收同一结果，避免再次生成。 |
 | 长时间无新增 | 检查 report 的内容、来源失败率、候选积压、预算和公网验证状态。 |
 | 磁盘紧张 | 检查两个卷、已轮转日志、构建缓存与备份。排队批次和响应直接存在 SQLite 中。只有服务停止并完成备份后才离线清理数据库。 |
+
+## 增长与商业反馈
+
+`growth-demand` 按六小时窗口采集公开问题，从同一机会去重后将最多六条证据交给现有编辑。每批最多推进一个选题。选题提出明确公开资料时，已有研究器会补抓证据。审核后的站内发布继续使用序列化 publisher 和公网指纹。日报保存在私有卷，汇总搜索、参与和成本证据。新闻默认两小时一批，资源入库三小时，实践和故事四小时。具体调度仍可由 VPS 环境覆盖。
+
+`venture budget` 保存每个模型任务的阶段用量和时间窗口。以 provider 可核对的请求标识或专用账单归属确认实际费用。汇总账单和无法归属的阶段费用标为 UNKNOWN。VPS、采集和商业服务费用单独核对。广告收入使用实际 AdSense 数据。
+
+将下列授权文件作为相应服务的 Compose secret 文件只读挂载，使用本地 Compose override。无需变更现有服务权限。私有统计 token 仅需 `yabby-groups/codex-venture-analytics` 的 Contents read 和 Metadata read。以 `/run/secrets/analytics_read` 挂载到 collector，日报每天同步有变化的原始快照。VPS 私有卷也支持从已有授权会话一次性导入原始快照。
+
+| 平台 | 用途和成本 | 一次性配置 | 自主发布条件 |
+| --- | --- | --- | --- |
+| Bluesky | 品牌帐号分享一个可操作结论，公开 API 无需购买计划 | 在品牌帐号创建 App Password，将带 `identifier`、`app_password` 的 JSON 挂载到 publisher 的 `/run/secrets/bluesky` | 已验证的需求稿才入队。按路由去重，保存帖子 URL、AT URI 和 CID |
+| X | 品牌帐号发帖，API 费用和额度以控制台为准 | 在开发者项目确认套餐并授权帐号写帖，之后接入写入适配 | 当前为草稿 |
+| DEV | 可独立阅读的英文教程，保留 canonical，API key 可由帐号设置创建 | 授权品牌帐号 API key 并确认站点转载策略，之后接入适配 | 当前缺少可发适配 |
+| GitHub | 发布可复用的项目产物，现有仓库功能可用 | 选定有实际产物的仓库及 Releases 或 Discussions 写权限 | 本项目 Discussions 关闭，内容提交作为站内发布 |
+| Reddit | 对口社区的真实答复 | 站长确认版规和帐户资格，自动化须经平台和社区允许 | 人工审核 |
+| Hacker News | 适合该社区的独立发现或 Show HN 项目 | 使用本站维护者真实帐号，遵循投稿规则 | 人工提交 |
+| RSS 聚合 | 将订阅入口提交给相关目录 | 按选定目录要求由站长认领或提交订阅地址 | RSS 持续更新，目录收录须有外部回执 |
+
+分发草稿、站内发布和搜索通知各有独立状态。外部推广验收需要平台 URL 或平台回执，来访验收依赖真实来源访问记录。

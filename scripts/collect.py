@@ -77,7 +77,8 @@ def robots(origin):
     except urllib.error.HTTPError as error:
         if error.code == 304 and previous:
             lines, validators = previous['body'], previous.get('validators', {})
-        elif error.code in (404, 410):
+        elif error.code in (404, 410) or (origin == 'https://api.stackexchange.com' and error.code == 400):
+            # This documented API maps a missing method/robots route to HTTP 400.
             lines, validators = [], {}
         else:
             raise

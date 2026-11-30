@@ -144,6 +144,49 @@ def discover(root, items_path, health_path, now):
             'providers': {key: row['status'] for key, row in statuses.items()}}
 
 
+def sync_feedback(analytics, token):
+    if not token:
+        return {'status': 'disabled', 'reason': 'Private analytics read credential unavailable'}
+    from analytics_sources import api, result
+    from urllib.parse import quote
+    import base64
+
+    repository = 'https://api.github.com/repos/yabby-groups/codex-venture-analytics'
+
+    def read():
+        if api(repository, token).get('visibility') != 'private':
+            raise ValueError('Analytics store must be private')
+        tree = api(repository + '/git/trees/main?recursive=1', token)
+        if tree['truncated']:
+            raise ValueError('Incomplete analytics tree')
+        prefixes = ('traffic', 'search/google', 'search/bing', 'commerce/ga4',
+                    'commerce/edge', 'commerce/adsense', 'costs/myna')
+        cutoff = (datetime.now(timezone.utc).date() - timedelta(days=35)).isoformat()
+        state = analytics / 'private-import.json'
+        imported = load(state, {})
+        count = 0
+        for entry in tree['tree']:
+            path = entry['path']
+            match = re.fullmatch(r'analytics/(.+)/(\d{4}-\d{2}-\d{2})\.json', path)
+            if (not match or match[1] not in prefixes or match[2] < cutoff
+                    or entry.get('type') != 'blob' or entry.get('size', 0) > 2_000_000
+                    or imported.get(path) == entry['sha']):
+                continue
+            destination = analytics / match[1] / (match[2] + '.json')
+            raw = api(repository + '/git/blobs/' + quote(entry['sha'], safe=''), token)
+            snapshot = json.loads(base64.b64decode(raw['content']))
+            if snapshot.get('status') == 'available' or not destination.exists():
+                save(destination, snapshot)
+            imported[path] = entry['sha']
+            count += 1
+            if count == 25:
+                break
+        save(state, imported)
+        return {'imported': count}
+
+    return result(read)
+
+
 def daily(root, analytics, stamp, articles):
     from analytics import content, report
     end = date.fromisoformat(stamp)
@@ -233,3 +276,59 @@ def relevant_coverage(articles, candidates):
         if exact or overlap >= 2:
             ranked.append((not exact, -overlap, index, article))
     return [row[3] for row in sorted(ranked)[:12]]
+
+
+def syndicate_bluesky(root, routes, credential):
+    if not credential:
+        return {'status': 'authorization_required'}
+    from analytics_sources import api
+    from urllib.error import HTTPError
+    from urllib.parse import quote
+
+    account = json.loads(credential)
+    server = 'https://bsky.social/xrpc/'
+    route_set = {'/' + route.strip('/') + '/' for route in routes}
+    receipts = []
+    session = None
+    for path in sorted((root / 'distribution').glob('*.json')):
+        draft = load(path, {})
+        if draft.get('route') not in route_set:
+            continue
+        variant = draft['variants']['bluesky']
+        if variant['status'] == 'published':
+            receipts.append(variant['url'])
+            continue
+        if session is None:
+            session = api(server + 'com.atproto.server.createSession', data={
+                'identifier': account['identifier'], 'password': account['app_password'],
+            })
+        collection = 'app.bsky.feed.post'
+        rkey = 'venture-' + digest(draft['route'])[:32]
+        query = urlencode(dict(repo=session['did'], collection=collection, rkey=rkey))
+        token = session['accessJwt']
+        try:
+            record = api(server + 'com.atproto.repo.getRecord?' + query, token)
+        except HTTPError as error:
+            if error.code not in (400, 404):
+                raise
+            text = variant['text']
+            summary, _, link = text.rpartition('\n')
+            if not summary or not link.startswith('https://codex-venture.com'):
+                raise ValueError('Missing reader takeaway or canonical destination')
+            record = api(server + 'com.atproto.repo.createRecord', token, {
+                'repo': session['did'], 'collection': collection, 'rkey': rkey,
+                'record': {'$type': collection, 'text': text,
+                           'createdAt': datetime.now(timezone.utc).isoformat(),
+                           'facets': [{'index': {'byteStart': len((summary + '\n').encode()),
+                                                 'byteEnd': len(text.encode())},
+                                       'features': [{'$type': 'app.bsky.richtext.facet#link', 'uri': link}]}]},
+            })
+        uri, cid = record['uri'], record['cid']
+        if uri != f"at://{session['did']}/{collection}/{rkey}" or not cid:
+            raise ValueError('Unexpected Bluesky publication receipt')
+        url = 'https://bsky.app/profile/' + quote(session['did'], safe=':') + '/post/' + rkey
+        variant.update(status='published', url=url, uri=uri, cid=cid,
+                       observed_at=datetime.now(timezone.utc).isoformat())
+        save(path, draft)
+        receipts.append(url)
+    return {'status': 'published' if receipts else 'no_eligible_draft', 'urls': receipts}

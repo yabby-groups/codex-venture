@@ -42,7 +42,7 @@ INTERVALS = {'collect': 15, 'discover': 30, 'news': 120, 'resource-discover': 30
              'growth-demand': 360, 'resource-refresh': 360, 'backfill': 1440}
 PRIORITIES = {'collect': 25, 'news': 25, 'backfill': 1, 'resource-refresh': 5}
 PHASES = {'scheduler': {'backup'}, 'collector': set(INTERVALS) | {'daily', 'weekly', 'analytics-daily'},
-          'editor': {'edit'}, 'publisher': {'publish', 'verify', 'search-notify'}}
+          'editor': {'edit'}, 'publisher': {'publish', 'verify', 'search-notify', 'distribute'}}
 CONTENT = ('src/content/news', 'src/content/daily', 'src/content/resources')
 
 
@@ -127,7 +127,8 @@ def schedule(db):
             if kind == 'backfill' and (live(db, 'collect') or live(db, 'news')):
                 continue
             if not live(db, kind):
-                dispatch(db, kind, f'{kind}:{int(now.timestamp()) // (interval * 60)}')
+                lane = 'growth-demand:v2' if kind == 'growth-demand' else kind
+                dispatch(db, kind, f'{lane}:{int(now.timestamp()) // (interval * 60)}')
         if now.hour >= 12:
             dispatch(db, 'analytics-daily', f'analytics-daily:{now.date()}')
         if now.hour >= 20:
@@ -170,7 +171,8 @@ def prepare(kind, *, demand_only=False, locked=False):
     with (nullcontext() if locked else lock('state')), tempfile.TemporaryDirectory(prefix='venture-collect-') as temp:
         if pending_publication():
             raise RuntimeError('Publication recovery must finish before changing operating state')
-        checkout()
+        if not locked:
+            checkout()
         os.chdir(REPO)
         os.environ['RUNNER_TEMP'] = temp
         path = Path(temp) / 'venture'
@@ -183,8 +185,20 @@ def prepare(kind, *, demand_only=False, locked=False):
             """, (kind,)).fetchall()
         excluded = {key for row in active for batch in json.loads(row[0])['batch']['batches']
                     for key in batch['candidates']}
-        hosted.prepare(kind, queued=True, excluded=excluded, demand_only=demand_only)
+        feedback = {}
+        if demand_only:
+            reports = sorted((PRIVATE / 'growth/reports').glob('*.json'))
+            if reports:
+                window = load(reports[-1], {}).get('facts', {}).get('windows', {}).get('28', {})
+                feedback = {key: window[key] for key in ('observed_days', 'google_queries', 'google_pages')
+                            if key in window}
+                feedback['google_queries'] = feedback.get('google_queries', [])[:8]
+                feedback['google_pages'] = feedback.get('google_pages', [])[:8]
+                feedback['cost_usd'] = 'UNKNOWN'
+        hosted.prepare(kind, queued=True, excluded=excluded, demand_only=demand_only, feedback=feedback)
         save(ITEMS, load(REPO / 'state/items.json', {}))
+        if demand_only or kind in ('collect', 'discover', 'resource-discover'):
+            return {'batch': load(hosted.BATCH, None), 'collection': load(path / 'collection.json', {})}
         inventory = json.loads(subprocess.check_output(['node', 'scripts/metadata.mjs'], text=True))
         today = datetime.now(DATE_ZONE).date().isoformat()
         counts = {}
@@ -262,15 +276,22 @@ def publish(task, payload):
         hosted.resource_ingest.STATE = path / 'resources.json'
         save(hosted.BATCH, batch)
         save(path / 'result/response.json', payload['response'])
+        prior = load(hosted.ITEMS, {}) if payload['kind'] == 'growth-demand' else {}
         hosted.accept()
         items = load(hosted.ITEMS, {})
+        new_research = any(
+            item.get('research', {}).get('url')
+            and item['research']['url'] != prior[key].get('research', {}).get('url')
+            and not prior[key].get('research', {}).get('attempts')
+            for key, item in items.items() if key in prior
+        )
         resources = load(hosted.resource_ingest.STATE, None)
         git('add', '--', *CONTENT)
         changes = git('diff', '--cached', '--name-status', capture=True)
         journal = dict(task=task, items=items, resources=resources)
         if not changes:
             apply_published(journal)
-            return {'published': False}
+            return {'published': False, 'new_research': new_research}
         allowed = r'(?:A\tsrc/content/(?:news|daily)|M\tsrc/content/news)/[a-z0-9]+(?:-[a-z0-9]+)*\.md|[AM]\tsrc/content/resources/[a-z0-9]+(?:-[a-z0-9]+)*\.json'
         if any(not re.fullmatch(allowed, row) for row in changes.splitlines()):
             raise ValueError('Unexpected publication path or operation')
@@ -347,6 +368,9 @@ def phase(task, kind, payload):
     if kind == 'search-notify':
         from search_notify import indexnow
         return indexnow(PRIVATE / 'growth/indexnow', payload['routes'])
+    if kind == 'distribute':
+        from growth import syndicate_bluesky
+        return syndicate_bluesky(PRIVATE / 'growth', payload['routes'], secret('bluesky', optional=True))
     if kind == 'backup':
         return backup()
     if kind == 'growth-demand':
@@ -372,7 +396,10 @@ def phase(task, kind, payload):
             articles = metadata(REPO)
         from growth import daily
         analytics = PRIVATE / 'analytics'
+        from growth import sync_feedback
+        feedback = sync_feedback(analytics, secret('analytics_read', optional=True))
         result = operator_daily(analytics, articles)
+        result['feedback_sync'] = feedback
         return {**result, **daily(PRIVATE / 'growth', analytics, result['analytics_day'], articles)}
     return prepare(kind)
 
@@ -410,7 +437,7 @@ def settle(db, task, receipt):
     priced = estimate(row['usage'], price)
     tokens = row['usage']['input_tokens'] + row['usage']['output_tokens']
     db.execute("""
-        UPDATE model_usage SET tokens=?,cost=COALESCE(?,cost),receipt=? WHERE task=?
+        UPDATE model_usage SET tokens=?,cost=?,receipt=? WHERE task=?
     """, (tokens, priced['amount'] if priced else None, json.dumps(receipt), task))
     return True
 
@@ -426,6 +453,9 @@ def complete(db, row, owner, payload, result):
     if kind == 'verify':
         queue.store(db, 'production', {**result, 'verified_at': time.time()})
         queue.store(db, 'published:' + payload['kind'], time.time())
+        if payload['routes'] and payload['kind'] == 'growth-demand':
+            queue.enqueue(db, 'publisher', 'distribute', 'distribute:' + payload['publication_sha'],
+                          {'routes': payload['routes']}, 10)
         if payload['routes']:
             queue.enqueue(db, 'publisher', 'search-notify', 'search-notify:' + payload['sha'],
                           {'routes': payload['routes']}, 10)
@@ -438,7 +468,9 @@ def complete(db, row, owner, payload, result):
         if payload['kind'] != 'model-probe':
             queue.enqueue(db, 'publisher', 'publish', f'publish:{task}',
                           {**payload, 'response': result['response'], 'edited_by': task}, row['priority'])
-    elif kind == 'publish' and result.get('published'):
+    elif kind == 'publish' and payload['kind'] == 'growth-demand' and result.get('new_research'):
+        dispatch(db, 'growth-demand', f'growth-research:{task}')
+    if kind == 'publish' and result.get('published'):
         queue.enqueue(db, 'publisher', 'verify', f'verify:{task}',
                       {**result, 'kind': payload['kind']}, 30, delay=20)
     elif result.get('batch') and os.getenv('VENTURE_MODE', 'validation') == 'production':
@@ -693,10 +725,34 @@ def report(db):
     }
 
 
+def cost_ledger(db, day):
+    from collections import defaultdict
+    totals = defaultdict(lambda: {'sessions': 0, 'tokens': 0, 'unknown_usage': 0})
+    rows = records(db, '''
+        SELECT tasks.dedupe_key, tasks.status, model_usage.receipt
+        FROM model_usage JOIN tasks ON tasks.id=model_usage.task WHERE model_usage.day=?
+    ''', (day,))
+    for row in rows:
+        receipt = json.loads(row['receipt'] or '{}')
+        for batch in receipt.get('batches') or [receipt]:
+            for stage in batch.get('stages') or [batch]:
+                if not stage.get('sessions') and receipt:
+                    continue
+                total = totals[stage.get('stage', 'direct or unobserved')]
+                total['sessions'] += stage.get('sessions', 0)
+                usage = stage.get('usage')
+                if usage:
+                    total['tokens'] += usage['input_tokens'] + usage['output_tokens']
+                else:
+                    total['unknown_usage'] += 1
+    return {'observed_stages': dict(totals), 'actual_project_usd': 'UNKNOWN'}
+
+
 def budget(db):
     day = datetime.now(DATE_ZONE).date().isoformat()
     return {'date': day, 'inherited': records(db, 'SELECT * FROM legacy_usage WHERE day=?', (day,)),
             'vps': records(db, 'SELECT * FROM model_usage WHERE day=?', (day,)),
+            'reconciliation': cost_ledger(db, day),
             'token_limit': os.getenv('VENTURE_DAILY_TOKEN_LIMIT') or '100000',
             'cost_limit': os.getenv('VENTURE_DAILY_COST_LIMIT') or None,
             'currency': os.getenv('VENTURE_COST_CURRENCY') or None}
