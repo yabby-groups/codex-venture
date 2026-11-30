@@ -150,6 +150,34 @@ def discover(root, items_path, health_path, now):
             'providers': {key: row['status'] for key, row in statuses.items()}}
 
 
+def attach_product_help(items):
+    from collection_budget import CollectionPaused
+    from evidence import document, record
+
+    help_pages = (
+        (r'(?=.*\bChatGPT\b)(?=.*\bWindows\b)',
+         'https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app'),
+        (r'(?=.*\bChatGPT\b)(?=.*\bmemory\b)',
+         'https://help.openai.com/en/articles/8590148-memory-faq'),
+    )
+    for pattern, url in help_pages:
+        targets = [item for item in items.values() if item['status'] == 'pending'
+                   and item.get('discovery', {}).get('demand_id')
+                   and re.search(pattern, item['title'], re.I)
+                   and not any(doc['url'] == url for doc in item.get('evidence', []))]
+        if not targets:
+            continue
+        try:
+            source = record(url, 'Official OpenAI Help Center', document(url))
+        except CollectionPaused:
+            break
+        except (OSError, ValueError):
+            continue
+        if source['excerpt']:
+            for item in targets:
+                item['evidence'] = [source] + item.get('evidence', [])[:3]
+
+
 def research_product_docs(items, keys):
     from evidence import document, record
     from collection_budget import CollectionPaused

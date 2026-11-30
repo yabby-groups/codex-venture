@@ -102,7 +102,8 @@ def prepare(task, queued=False, excluded=(), demand_only=False, feedback=None):
             keys = [key for key, item in items.items() if item.get('research')
                     and item.get('discovery', {}).get('demand_id') and key not in excluded]
             counts = enrich(items, keys, now, limit=4)
-            from growth import research_product_docs
+            from growth import attach_product_help, research_product_docs
+            attach_product_help(items)
             research_product_docs(items, keys)
             save(WORK / 'collection.json', counts)
         elif task in original.TYPES:
