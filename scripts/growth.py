@@ -157,6 +157,8 @@ def attach_product_help(items):
     help_pages = (
         (r'(?=.*\bChatGPT\b)(?=.*\bWindows\b)',
          'https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app'),
+        (r'(?=.*\bWindows\b)(?=.*\b(app|store|install|update|reinstall)\b)',
+         'https://support.microsoft.com/en-us/account-billing/microsoft-store-doesn-t-open-126a875d-8b72-def1-0af6-d325276a058b'),
         (r'(?=.*\bChatGPT\b)(?=.*\bmemory\b)',
          'https://help.openai.com/en/articles/8590148-memory-faq'),
     )
@@ -168,7 +170,7 @@ def attach_product_help(items):
         if not targets:
             continue
         try:
-            source = record(url, 'Official OpenAI Help Center', document(url))
+            source = record(url, 'Official product support', document(url))
         except CollectionPaused:
             break
         except (OSError, ValueError):
