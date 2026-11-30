@@ -156,15 +156,15 @@ def research_product_docs(items, keys):
     from urllib.parse import urlsplit
 
     office = re.compile(r'\b(OneNote|PowerPoint|Excel|Microsoft Word|Copilot|Outlook)\b', re.I)
-    eligible = [items[key] for key in keys if not items[key]['research'].get('official_lookup')
+    eligible = [items[key] for key in keys if items[key]['research'].get('official_lookup') != 2
                 and office.search(items[key]['title'])]
     for item in eligible[:2]:
         product = office.search(item['title']).group()
-        terms = tokens(item['title']) - tokens(product) - {'chatgpt', 'suddenly', 'stopped', 'properly',
-                                                            'into', 'on', 'have', 'from', 'get', 'do'}
-        query = product + ' ' + ' '.join(sorted(terms)[:5])
+        feature = re.search(r'\b(equations?|formulas?|charts?|tables?|macros?|transcripts?|templates?|shortcuts?)\b',
+                            item['title'], re.I)
+        query = product + ' ' + (feature.group() if feature else item['title'][:100])
         url = 'https://learn.microsoft.com/api/search?' + urlencode(
-            {'search': query, 'locale': 'en-us', '$top': 6})
+            {'search': query, 'locale': 'en-us', '$top': 12})
         try:
             rows = json.loads(document(url))['results']
         except CollectionPaused:
@@ -173,7 +173,7 @@ def research_product_docs(items, keys):
             continue
         docs = []
         for row in rows:
-            if (urlsplit(row['url']).hostname != 'learn.microsoft.com' or '/answers/' in row['url']
+            if (product.casefold() not in row['title'].casefold() or urlsplit(row['url']).hostname != 'learn.microsoft.com' or '/answers/' in row['url']
                     or not office.search(row['title'])):
                 continue
             try:
@@ -188,7 +188,7 @@ def research_product_docs(items, keys):
                 break
         existing = item.get('evidence', [])
         item['evidence'] = list({doc['url']: doc for doc in docs + existing}.values())[:4]
-        item['research']['official_lookup'] = True
+        item['research']['official_lookup'] = 2
 
 
 def sync_feedback(analytics, token):
