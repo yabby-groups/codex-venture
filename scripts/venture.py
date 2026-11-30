@@ -14,7 +14,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager, nullcontext
-from datetime import datetime
+from datetime import datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
 
@@ -42,7 +42,7 @@ INTERVALS = {'collect': 15, 'discover': 30, 'news': 120, 'resource-discover': 30
              'growth-demand': 360, 'resource-refresh': 360, 'backfill': 1440}
 PRIORITIES = {'collect': 25, 'news': 25, 'backfill': 1, 'resource-refresh': 5}
 PHASES = {'scheduler': {'backup'}, 'collector': set(INTERVALS) | {'daily', 'weekly', 'analytics-daily'},
-          'editor': {'edit'}, 'publisher': {'publish', 'verify', 'search-notify', 'distribute'}}
+          'editor': {'edit', 'billing'}, 'publisher': {'publish', 'verify', 'search-notify', 'distribute'}}
 CONTENT = ('src/content/news', 'src/content/daily', 'src/content/resources')
 
 
@@ -127,7 +127,7 @@ def schedule(db):
             if kind == 'backfill' and (live(db, 'collect') or live(db, 'news')):
                 continue
             if not live(db, kind):
-                lane = 'growth-demand:v2' if kind == 'growth-demand' else kind
+                lane = 'growth-demand:v3' if kind == 'growth-demand' else kind
                 dispatch(db, kind, f'{lane}:{int(now.timestamp()) // (interval * 60)}')
         if now.hour >= 12:
             dispatch(db, 'analytics-daily', f'analytics-daily:{now.date()}')
@@ -135,6 +135,7 @@ def schedule(db):
             dispatch(db, 'daily', f'daily:{now.date()}')
             if now.weekday() == 6:
                 dispatch(db, 'weekly', f'weekly:{now.date()}')
+        queue.enqueue(db, 'editor', 'billing', f'billing:{now.date()}', priority=5)
         queue.enqueue(db, 'scheduler', 'backup', f'backup:{now.date()}')
         db.execute("""
             UPDATE tasks SET payload='{}'
@@ -277,7 +278,10 @@ def publish(task, payload):
         save(hosted.BATCH, batch)
         save(path / 'result/response.json', payload['response'])
         prior = load(hosted.ITEMS, {}) if payload['kind'] == 'growth-demand' else {}
-        hosted.accept()
+        try:
+            hosted.accept()
+        except ValueError as error:
+            return {'published': False, 'validation_error': str(error)}
         items = load(hosted.ITEMS, {})
         new_research = any(
             item.get('research', {}).get('url')
@@ -361,6 +365,23 @@ def backup():
 def phase(task, kind, payload):
     if kind == 'edit':
         return run_editor(payload)
+    if kind == 'billing':
+        from analytics_sources import myna_billing
+        from urllib.parse import urlsplit
+        if urlsplit(os.getenv('CODEX_BASE_URL', '')).hostname != 'api.huabot.com':
+            return {'status': 'unsupported_provider'}
+        os.environ['CODEX_API_KEY'] = secret('codex_api_key')
+        today = datetime.now(DATE_ZONE).date()
+        with queue.connect(DB) as db:
+            summaries = {}
+            for day in (today - timedelta(days=1), today):
+                bill = myna_billing(day, DATE_ZONE, detailed=True, host='api.huabot.com')
+                if bill['status'] == 'available':
+                    summaries[str(day)] = reconcile_bill(db, day.isoformat(), bill['data'])
+                    queue.store(db, 'billing:' + str(day), summaries[str(day)])
+                else:
+                    summaries[str(day)] = bill
+        return {'days': summaries}
     if kind == 'publish':
         return publish(task, payload)
     if kind == 'verify':
@@ -444,6 +465,9 @@ def settle(db, task, receipt):
 
 def complete(db, row, owner, payload, result):
     task, kind = row['id'], row['type']
+    if kind == 'publish' and result.get('validation_error'):
+        queue.finish(db, task, owner, 'dead', result, error=result['validation_error'])
+        return
     if kind == 'publish' and result.get('published'):
         queue.store(db, 'last_push', result)
     if 'inventory' in result:
@@ -725,6 +749,47 @@ def report(db):
     }
 
 
+def reconcile_bill(db, day, bill):
+    from collections import defaultdict
+
+    entries = defaultdict(list)
+    for item in bill['details']:
+        entries[(item['input_tokens'], item['output_tokens'], item['cache_tokens'])].append(item)
+    matches = defaultdict(list)
+    for row in records(db, '''
+        SELECT task, payload, started_at, finished_at, receipt FROM model_usage
+        JOIN tasks ON tasks.id=model_usage.task WHERE day=?
+    ''', (day,)):
+        kind = json.loads(row['payload']).get('kind', 'archived')
+        receipt = json.loads(row['receipt'] or '{}')
+        for batch in receipt.get('batches', []):
+            for index, stage in enumerate(batch.get('stages') or [batch]):
+                if not stage.get('usage') or not row['started_at'] or not row['finished_at']:
+                    continue
+                usage = stage['usage']
+                key = (usage['input_tokens'], usage['output_tokens'], usage.get('cached_input_tokens', 0))
+                start = stage.get('started_at', row['started_at'])
+                end = stage.get('finished_at', row['finished_at'])
+                candidates = [
+                    item for item in entries[key]
+                    if start - 2 <= item['created_at'] <= end + 2
+                    and item['model'].split('/')[-1] == stage.get('model', batch.get('model'))
+                ]
+                if len(candidates) == 1:
+                    item = candidates[0]
+                    matches[item['id']].append(dict(task=row['task'], kind=kind, stage=stage.get('stage', 'direct'),
+                                                    index=index, cost=item['cost']))
+    matched = {key: rows[0] for key, rows in matches.items() if len(rows) == 1}
+    attributed = sum((Decimal(row['cost']) for row in matched.values()), Decimal(0))
+    by_kind = defaultdict(Decimal)
+    for row in matched.values():
+        by_kind[row['kind']] += Decimal(row['cost'])
+    return {'currency': 'USD', 'key_total': bill['amount'], 'key_records': bill['records'],
+            'matched_records': len(matched), 'attributed': str(attributed),
+            'unattributed': str(Decimal(bill['amount']) - attributed),
+            'by_kind': {key: str(amount) for key, amount in by_kind.items()}, 'matches': matched}
+
+
 def cost_ledger(db, day):
     from collections import defaultdict
     totals = defaultdict(lambda: {'sessions': 0, 'tokens': 0, 'unknown_usage': 0})
@@ -745,7 +810,7 @@ def cost_ledger(db, day):
                     total['tokens'] += usage['input_tokens'] + usage['output_tokens']
                 else:
                     total['unknown_usage'] += 1
-    return {'observed_stages': dict(totals), 'actual_project_usd': 'UNKNOWN'}
+    return {'observed_stages': dict(totals), 'actual_project_usd': 'UNKNOWN', 'provider_billing': queue.setting(db, 'billing:' + day)}
 
 
 def budget(db):
@@ -800,6 +865,9 @@ def manage(args, db):
             queue.store(db, 'paused', paused)
         return {'paused': paused}
     if action == 'run':
+        if args.kind == 'billing':
+            queue.enqueue(db, 'editor', 'billing', 'billing:manual:' + str(time.time_ns()), priority=20)
+            return {'enqueued': 'billing'}
         if args.kind == 'model-probe':
             if os.getenv('VENTURE_MODE', 'validation') != 'validation':
                 raise ValueError('Run the model probe in validation mode')

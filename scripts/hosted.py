@@ -12,7 +12,7 @@ from decimal import Decimal
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from collect import canonical, collect, load, save
+from collect import canonical, collect, digest, load, save
 from discover import discovery
 from evidence import enrich
 from resource_editor import resource_context
@@ -168,8 +168,21 @@ def prepare(task, queued=False, excluded=(), demand_only=False, feedback=None):
             by_opportunity = {}
             for key, item in candidates.items():
                 by_opportunity.setdefault(item['discovery']['demand_id'], (key, item))
-            candidates = dict(list(by_opportunity.values())[:6])
+            # Give comparison across source families to the editor without fixing publication ratios.
+            representatives = {}
+            for key, item in by_opportunity.values():
+                domain = urlsplit(item['url']).hostname
+                representatives.setdefault(domain, (key, item))
+            ranked = dict(representatives.values()) | dict(by_opportunity.values())
+            candidates = dict(list(ranked.items())[:6])
             existing_articles = relevant_coverage(articles, candidates)
+            for article in existing_articles:
+                if article['collection'] != 'news':
+                    continue
+                path = Path('src/content/news') / (article['slug'] + '.md')
+                text = path.read_text()
+                article['refreshRevision'] = digest(text)
+                article['excerpt'] = text.split('\n---\n', 1)[-1][:1700]
         unlimited = os.getenv('VENTURE_DAILY_TOKEN_LIMIT') == 'unlimited'
         cost_limited = bool(os.getenv('VENTURE_DAILY_COST_LIMIT'))
         if task in ('news', 'backfill') and (not unlimited or cost_limited):
@@ -430,8 +443,10 @@ def run_model(batch, smoke, receipt, *, yolo=False, deadline=None):
     schema = output_schema(selected)
     if traced:
         schema = editorial.obj(articles=schema['properties']['articles'], unwritten=reasons)
-    draft = run('editor', schema, dict(candidates=selected, pitches=pitches,
-                                      existingResources=batch['existingResources']))
+    writing_input = dict(candidates=selected, pitches=pitches, existingResources=batch['existingResources'])
+    if batch.get('demandOnly'):
+        writing_input['existingArticles'] = relevant_coverage(existing, selected)
+    draft = run('editor', schema, writing_input)
     if traced:
         if not editorial.conforms(draft, schema):
             raise ValueError('Invalid traced draft')
@@ -727,7 +742,8 @@ def accept_articles(batch, response, ratings):
             original_slug = article['slug']
             article['slug'] = ('weekly-' if batch['task'] == 'weekly' else '') + batch['date']
             ratings[article['slug']] = ratings.pop(original_slug)
-    skipped = write_articles(response, batch['task'], batch['candidates'], now, ratings=ratings)
+    skipped = write_articles(response, batch['task'], batch['candidates'], now, ratings=ratings,
+                             refresh=batch.get('existingArticles', []) if batch.get('demandOnly') else [])
     articles = metadata()
     items = load(ITEMS, {})
     sync(items, articles)

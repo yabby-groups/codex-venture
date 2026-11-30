@@ -48,7 +48,7 @@ def sources():
         )
     ]
     stack = [
-        dict(id=f'demand-stack-{site}-{query.lower()}', kind='discovery', category='models',
+        dict(id=f"demand-stack-{site}-{query.lower().replace(' ', '-')}", kind='discovery', category='models',
              content_type='tutorials', interval_hours=24, parse=stack_questions,
              url='https://api.stackexchange.com/2.3/search/advanced?' + urlencode({
                  'site': site, 'title': query, 'sort': 'creation', 'order': 'desc',
@@ -72,6 +72,12 @@ def similar(left, right):
     return bool(left and right) and len(left & right) / len(left | right) >= 0.72
 
 
+def active_lead(lead, now):
+    # Evergreen desktop and office questions remain leads until current docs can verify them.
+    days = 180 if lead['source'].endswith('stackexchange.com') or lead['source'] == 'superuser.com' else 30
+    return timestamp(lead['published']) >= now - timedelta(days=days)
+
+
 def discover(root, items_path, health_path, now):
     providers = sources()
     collect(30, providers, only_extra=True)
@@ -84,7 +90,7 @@ def discover(root, items_path, health_path, now):
         details = item.get('discovery', {})
         question = details.get('demand_question')
         if (not question or (item['source'].startswith('demand-hn') and not HN_TOPIC.search(question))
-                or timestamp(item['published']) < now - timedelta(days=30)):
+                or not active_lead({'source': item['url'].split('/')[2], 'published': item['published']}, now)):
             continue
         url = details.get('discussion') or item['url']
         key = index.get(url) or next((
@@ -104,7 +110,7 @@ def discover(root, items_path, health_path, now):
             del pool[key]
             continue
         evidence = list(row['evidence'].values())
-        active = [lead for lead in evidence if timestamp(lead['published']) >= now - timedelta(days=30)]
+        active = [lead for lead in evidence if active_lead(lead, now)]
         coverage = sorted({route for lead in evidence
                            for route in items.get(lead['item_id'], {}).get('articles', [])})
         week = sum(timestamp(lead['published']) >= now - timedelta(days=7) for lead in active)
@@ -137,7 +143,7 @@ def discover(root, items_path, health_path, now):
             continue
         for lead in candidate['evidence'].values():
             item = items.get(lead['item_id'])
-            if item and timestamp(item['published']) >= now - timedelta(days=30):
+            if item and active_lead(lead, now):
                 item['discovery'].update(demand_id=key, demand_priority=candidate['measured_score'])
     save(items_path, items)
     return {'demand_research': sum(row['status'] == 'research' for row in pool.values()),

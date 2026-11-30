@@ -149,10 +149,12 @@ def bing():
             'timezone': 'provider', 'dates': 'provider-native rolling snapshot'}
 
 
-def myna_billing(day, zone):
+def myna_billing(day, zone, *, detailed=False, host='huabot.com'):
     token = os.getenv('CODEX_API_KEY')
     if not token:
         return {'status': 'disabled'}
+    if host not in ('huabot.com', 'api.huabot.com'):
+        raise ValueError('Unknown Myna billing host')
     start = int(datetime.combine(day, time.min, zone).timestamp())
     end = int(datetime.combine(day + timedelta(days=1), time.min, zone).timestamp())
 
@@ -160,9 +162,10 @@ def myna_billing(day, zone):
         offset = 0
         seen = set()
         by_model = {}
+        details = []
         while True:
             params = urlencode(dict(start_at=start, end_at=end, offset=offset, size=100))
-            page = api('https://huabot.com/api/token_base/token_usage/key/list/?' + params, token)
+            page = api(f'https://{host}/api/token_base/token_usage/key/list/?' + params, token)
             rows = page['token_usages']
             count = int(page['count'])
             for row in rows:
@@ -178,10 +181,15 @@ def myna_billing(day, zone):
                 if not cost.is_finite():
                     raise ValueError('Invalid Myna cost')
                 by_model[model] = by_model.get(model, Decimal(0)) + cost
+                if detailed:
+                    details.append(dict(id=record_id, model=model, created_at=row['created_at'],
+                                        input_tokens=int(row['input_tokens']), output_tokens=int(row['output_tokens']),
+                                        cache_tokens=int(row['cache_tokens']), cost=str(cost)))
             offset += len(rows)
             if offset == count:
                 return {'currency': 'USD', 'amount': str(sum(by_model.values(), Decimal(0))),
-                        'records': offset, 'by_model': {name: str(cost) for name, cost in by_model.items()}}
+                        'records': offset, 'by_model': {name: str(cost) for name, cost in by_model.items()},
+                        **({'details': details} if detailed else {})}
             if not rows or offset > count:
                 raise ValueError('Incomplete Myna billing page')
 

@@ -136,9 +136,11 @@ def choose(mode, items, now, days=2, strategy=None):
     return candidates
 
 
-def write_articles(response, mode, candidates, now, *, ratings=None):
+def write_articles(response, mode, candidates, now, *, ratings=None, refresh=()):
     day = now.date().isoformat()
     writes = {}
+    originals = {}
+    targets = {row['slug']: row for row in refresh if row.get('refreshRevision')}
     existing_ids = {row['id'] for row in resource_context()}
     if mode in ('daily', 'weekly') and len(response['articles']) > 1:
         raise ValueError('Only one formal briefing per edition')
@@ -200,8 +202,29 @@ def write_articles(response, mode, candidates, now, *, ratings=None):
             raise ValueError('Briefings cannot write resource relations')
         if related:
             article['resourceIds'] = sorted(set(related))
-        if path.exists() or path in writes:
-            raise ValueError(f'article already exists: {slug}')
+        if path in writes:
+            raise ValueError(f'Duplicate article in batch: {slug}')
+        if path.exists():
+            target = targets.get(slug)
+            original = path.read_text()
+            if (not target or digest(original) != target['refreshRevision'] or blocks
+                    or body.strip() in original or not any(doc['url'] != item['url'] and doc['excerpt']
+                                                         for item in evidence for doc in item.get('documents', []))):
+                raise ValueError(f'Invalid or stale article revision: {slug}')
+            _, front, current_body = original.split('---\n', 2)
+            sources = {source['url']: source for source in target['sources']}
+            for item in evidence:
+                sources.setdefault(item['url'], dict(title=item['title'], url=item['url']))
+                for doc in item.get('documents', []):
+                    if doc['url'] in links:
+                        sources.setdefault(doc['url'], dict(title=doc['label'], url=doc['url']))
+            preserved = {key: value for key, value in target.items()
+                         if key not in ('slug', 'collection', 'excerpt', 'refreshRevision')}
+            preserved.update(sources=list(sources.values()), updated=day)
+            front = '\n'.join(f'{key}: {json.dumps(value, ensure_ascii=False)}' for key, value in preserved.items())
+            originals[path] = original
+            writes[path] = f'---\n{front}\n---\n{current_body.rstrip()}\n\n{body.strip()}\n'
+            continue
         tags = (re.sub(r'[^a-z0-9]+', '-', tag.lower()).strip('-') for tag in article['tags'])
         article['tags'] = list(dict.fromkeys(tag for tag in tags if tag))
         if ratings is not None:
@@ -223,12 +246,15 @@ def write_articles(response, mode, candidates, now, *, ratings=None):
     created = []
     try:
         for path, markdown in writes.items():
-            with path.open('x') as handle:
+            with path.open('w' if path in originals else 'x') as handle:
                 created.append(path)
                 handle.write(markdown)
         metadata()
     except BaseException:
         for path in created:
-            path.unlink(missing_ok=True)
+            if path in originals:
+                path.write_text(originals[path])
+            else:
+                path.unlink(missing_ok=True)
         raise
     return skipped
