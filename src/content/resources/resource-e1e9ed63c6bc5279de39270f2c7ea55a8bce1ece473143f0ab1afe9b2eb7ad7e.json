@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "AI 编程用量与成本追踪",
+      "AI coding usage and cost tracking"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-e1e9ed63c6bc5279de39270f2c7ea55a8bce1ece473143f0ab1afe9b2eb7ad7e",
+  "identity": "openvsx:ryukenshin546-a11y.claude-prompt-meter",
+  "install": "https://open-vsx.org/extension/ryukenshin546-a11y/claude-prompt-meter",
+  "name": "Claude Prompt Meter",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/ryukenshin546-a11y/claude-prompt-meter",
+  "sourceSignature": "9fb139d9d5ef4b4afb4e2a5df3623b8b694a0d0fc776493e62fcbef15717d488",
+  "summary": [
+    "从 Open VSX 安装 Claude Prompt Meter，即可在状态栏查看 Claude Code 每条提示的 Token 用量和费用，并通过仪表板热力图观察支出分布。发布方称，该扩展仅依赖本地 Claude Code 日志，无需 API 密钥或网络连接。",
+    "Install Claude Prompt Meter from Open VSX to see per-prompt token usage and cost for Claude Code in the status bar and spot spending patterns on a dashboard heatmap. The publisher says the extension relies solely on local Claude Code logs and requires neither an API key nor network access."
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=50&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-11-30",
+  "version": "0.6.2"
+}

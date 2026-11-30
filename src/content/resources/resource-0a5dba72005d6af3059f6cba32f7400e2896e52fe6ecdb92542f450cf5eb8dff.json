@@ -1,0 +1,27 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "AI 产品与用户体验设计",
+      "AI product and UX design"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-0a5dba72005d6af3059f6cba32f7400e2896e52fe6ecdb92542f450cf5eb8dff",
+  "identity": "github:439488636",
+  "name": "ningjingsun/AI-Taxonomy",
+  "repository": "https://github.com/ningjingsun/AI-Taxonomy",
+  "repositoryId": "439488636",
+  "site": "https://github.com/ningjingsun/AI-Taxonomy",
+  "sourceSignature": "f3e663523bbe6dec44df1e3dd624c60a721a81f4200fc31ae195ef0548c172d0",
+  "summary": [
+    "用 AI Taxonomy 探索正在构思的产品或服务中哪些任务可以交给 AI。项目介绍称，可在网站上按能力或行业浏览任务卡片，用筛选条件缩小范围，再点开卡片查看该任务的具体工作流程。",
+    "Use AI Taxonomy to explore where AI could help in a product or service you’re prototyping. The project describes a website where you can browse task cards by capability or industry, narrow them with filters, and open a card to see the workflow behind that task."
+  ],
+  "tested": false,
+  "type": "tools",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=7&per_page=30&q=topic%3Aai-design+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-11-30"
+}
