@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "内容审核",
+      "Content Moderation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-5c401c28688f915ce10a892b1b68cb55e8d07e8384798c48f9c42936a96b3de1",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-ai-contentsafety-ts/SKILL.md",
+  "name": "azure-ai-contentsafety-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-contentsafety-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-ai-contentsafety-ts/SKILL.md",
+  "sourceSignature": "1741bb24cd0166c8bb479a20cb55f3f124e8ca15ee800036adfa978bda17b98d",
+  "summary": [
+    "微软的 TypeScript 指南给出了通过 npm 安装 Azure AI Content Safety REST SDK 及 @azure/identity、@azure/core-auth 的命令。据微软介绍，可调用该 Azure 服务，标记用户提交的文本和图片中的仇恨言论、暴力、色情和自残内容，并管理自定义屏蔽列表。",
+    "Microsoft’s TypeScript guide shows how to install the Azure AI Content Safety REST SDK with npm, alongside @azure/identity and @azure/core-auth. Microsoft describes using the Azure service to flag hate speech, violence, sexual content, and self-harm in user-submitted text and images, and to manage custom blocklists."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-contentsafety-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}

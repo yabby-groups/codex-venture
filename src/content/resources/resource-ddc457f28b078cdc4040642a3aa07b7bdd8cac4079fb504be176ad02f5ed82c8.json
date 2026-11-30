@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "AI 编程工具的服务商配置",
+      "AI Coding Provider Configuration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-ddc457f28b078cdc4040642a3aa07b7bdd8cac4079fb504be176ad02f5ed82c8",
+  "identity": "openvsx:mikrop.vscode-cc-model-switch",
+  "install": "https://open-vsx.org/extension/mikrop/vscode-cc-model-switch",
+  "name": "Claude Code Model Switch",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/mikrop/vscode-cc-model-switch",
+  "sourceSignature": "7c5875cddda4ad65ab9e5c80a68fe31715f640b705c4e839d171a7b06f59c50c",
+  "summary": [
+    "据发布者介绍，Claude Code Model Switch 让你在编辑器状态栏中切换 Claude Code 扩展使用的 API 服务商和配置档案。服务商的 API 必须兼容 Anthropic。[Open VSX 安装页面](https://open-vsx.org/extension/mikrop/vscode-cc-model-switch)",
+    "The publisher says Claude Code Model Switch lets you switch the Claude Code extension’s API providers and profiles from the editor status bar. Provider switching is limited to Anthropic-compatible APIs. [Open VSX installation page](https://open-vsx.org/extension/mikrop/vscode-cc-model-switch)"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=0&query=language+model&size=25",
+    "https://open-vsx.org/api/-/search?offset=100&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-11-30",
+  "version": "0.3.1"
+}
