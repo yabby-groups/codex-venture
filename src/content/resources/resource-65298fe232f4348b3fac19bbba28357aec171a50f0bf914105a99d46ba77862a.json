@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "遥测数据导出",
+      "Telemetry export"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-65298fe232f4348b3fac19bbba28357aec171a50f0bf914105a99d46ba77862a",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+  "name": "azure-monitor-opentelemetry-exporter-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+  "sourceSignature": "0232c2bd55ad14941525e1060612697766523865dce6afb0500cdb9175d29b5c",
+  "summary": [
+    "微软的指南演示如何将 Python OpenTelemetry 的追踪、指标和日志发送到 Azure Application Insights，并分别配置三类信号的导出流程。先运行 `pip install azure-monitor-opentelemetry-exporter`。导出器需要 Application Insights 连接字符串，默认从环境变量读取。",
+    "Microsoft’s guide shows how to send Python OpenTelemetry traces, metrics, and logs to Azure Application Insights while configuring each signal’s export pipeline separately. Start with `pip install azure-monitor-opentelemetry-exporter`. The exporter needs an Application Insights connection string and reads it from an environment variable by default."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-exporter-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
