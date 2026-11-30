@@ -307,7 +307,8 @@ def publish(task, payload):
         sha = git('rev-parse', 'HEAD', capture=True)
         verification = dict(published=True, sha=sha, routes=load(path / 'routes.json', []),
                             resource_routes=load(path / 'resource-routes.json', []),
-                            prepared_by=payload.get('prepared_by'), edited_by=payload.get('edited_by'))
+                            prepared_by=payload.get('prepared_by'), edited_by=payload.get('edited_by'),
+                            published_at=time.time())
         git('update-ref', 'refs/venture/publication', sha)
         save(journal_path, {**journal, 'sha': sha, 'verification': verification})
         git('push', 'origin', 'HEAD:refs/heads/main', write=True)
@@ -415,7 +416,17 @@ def phase(task, kind, payload):
         with lock('state'):
             checkout()
             articles = metadata(REPO)
-        from growth import daily
+        from growth import daily, track_publication
+        with queue.connect(DB) as db:
+            publications = records(db, '''
+                SELECT payload, created_at FROM tasks WHERE type='verify' AND status='completed'
+                AND json_extract(payload, '$.kind')='growth-demand'
+            ''')
+        for row in publications:
+            receipt = json.loads(row['payload'])
+            track_publication(PRIVATE / 'growth', receipt['sha'], receipt['routes'],
+                              datetime.fromtimestamp(receipt.get('published_at', row['created_at']),
+                                                     DATE_ZONE).date())
         analytics = PRIVATE / 'analytics'
         from growth import sync_feedback
         feedback = sync_feedback(analytics, secret('analytics_read', optional=True))

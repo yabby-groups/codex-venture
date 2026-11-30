@@ -264,6 +264,17 @@ def sync_feedback(analytics, token):
     return result(read)
 
 
+def track_publication(root, publication, routes, published_on):
+    for route in routes:
+        route = '/' + route.strip('/') + '/'
+        path = root / 'experiments' / (digest(publication + route) + '.json')
+        if not path.exists():
+            save(path, {'route': route, 'publication_sha': publication, 'date': published_on.isoformat(),
+                        'decision': 'observe',
+                        'observation_dates': [(published_on + timedelta(days=days)).isoformat()
+                                              for days in (7, 28)]})
+
+
 def daily(root, analytics, stamp, articles):
     from analytics import content, report
     end = date.fromisoformat(stamp)
