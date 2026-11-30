@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "图像转 3D",
+      "Image-to-3D generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-41dc297fedbeca31fd4f2e4219d600cb0f9630fe151ba67db7659b6e92677e54",
+  "identity": "hf:raven38/pixal3d-sv-q8_0-v1",
+  "name": "raven38/pixal3d-sv-q8_0-v1",
+  "site": "https://huggingface.co/raven38/pixal3d-sv-q8_0-v1",
+  "sourceSignature": "d7f5300856eaae20be3837e3b2b7d9bba9845a6d780c5625e221bd26ba64ed56",
+  "summary": [
+    "在 Pixal3D Web 中用单张图片生成 3D 模型。发布者提供了 `pixal3d-models.json` 清单，可将其地址填入应用的 `sv_manifest_url` 设置。随附的 `dinov3.gguf` 仍受 DINOv3 许可证约束。https://huggingface.co/raven38/pixal3d-sv-q8_0-v1/resolve/main/pixal3d-models.json",
+    "Generate a 3D model from a single image in Pixal3D Web. The publisher provides the `pixal3d-models.json` manifest for the app’s `sv_manifest_url` setting. The bundled `dinov3.gguf` remains subject to the DINOv3 License. https://huggingface.co/raven38/pixal3d-sv-q8_0-v1/resolve/main/pixal3d-models.json"
+  ],
+  "tags": [
+    "image-to-3d"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/raven38/pixal3d-sv-q8_0-v1/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
