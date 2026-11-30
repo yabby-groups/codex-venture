@@ -136,18 +136,39 @@ def daily(root, analytics, stamp, articles):
     demand = load(root / 'opportunities.json', {})
     opportunities = sorted(demand.get('opportunities', {}).items(),
                            key=lambda pair: pair[1]['measured_score'], reverse=True)
+    experiments = {}
+    for path in sorted((root / 'experiments').glob('*.json')):
+        experiment = load(path, {})
+        observations = {}
+        for days, review_day in zip((7, 28), experiment.get('observation_dates', [])):
+            deadline = date.fromisoformat(review_day)
+            if end < deadline:
+                continue
+            window = report(analytics, deadline - timedelta(days=days - 1), deadline, inventory)
+            performance = window['reader_performance']
+            page = performance['articles'].get(experiment['route'], {})
+            observations[days] = {
+                'start': window['start'], 'end': window['end'],
+                'provider_days': window['observed_days'],
+                'engagement_provider_days': performance['observed_days'],
+                'page': page,
+            }
+        experiments[path.stem] = {
+            'route': experiment['route'], 'observations': observations,
+            'decision': experiment['decision'],
+        }
     save(root / 'reports' / (stamp + '.json'), {
         'version': 1, 'facts': {'windows': windows, 'demand_sources': demand.get('sources', {}),
                                'distribution_drafts': len(list((root / 'distribution').glob('*.json')))
                                if (root / 'distribution').exists() else None},
-        'inferences': {'refresh_candidates': refresh},
+        'inferences': {'refresh_candidates': refresh, 'experiments': experiments},
         'hypotheses': {'demand': [dict(row, id=key) for key, row in opportunities
                                   if row['status'] == 'research'][:12]},
         'executed': ['read provider snapshots', 'search CTR scan'],
         'planned': ['review source evidence for leading opportunities'],
         'blocked': ['automatic social distribution requires channel authorization'],
     })
-    return {'refresh_candidates': len(refresh)}
+    return {'refresh_candidates': len(refresh), 'tracked_experiments': len(experiments)}
 
 
 def distribution(root, routes, articles, sha):
