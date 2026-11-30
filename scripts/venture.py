@@ -618,12 +618,6 @@ def main():
         print(json.dumps(result, indent=2, ensure_ascii=False))
 
 
-if __name__ == '__main__' and sys.argv[1:2] == ['_phase']:
-    _, _, task, kind, directory = sys.argv
-    path = Path(directory)
-    save(path / 'result.json', phase(int(task), kind, load(path / 'payload.json', {})))
-
-
 @contextmanager
 def offline():
     with lock('state'):
@@ -934,5 +928,9 @@ def manage(args, db):
     raise ValueError(f'Unknown command {action}')
 
 
-if __name__ == '__main__' and sys.argv[1:2] != ['_phase']:
+if __name__ == '__main__' and sys.argv[1:2] == ['_phase']:
+    _, _, task, kind, directory = sys.argv
+    path = Path(directory)
+    save(path / 'result.json', phase(int(task), kind, load(path / 'payload.json', {})))
+elif __name__ == '__main__':
     main()
