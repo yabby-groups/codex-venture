@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "应用身份配置",
+      "Application identity configuration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-74d3cb086e1eec85f5bf88b4718bc3567d7523d750ec2bf18b1d71c3d7594632",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/entra-app-registration/SKILL.md",
+  "name": "entra-app-registration",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/entra-app-registration/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/entra-app-registration/SKILL.md",
+  "sourceSignature": "6fb2788041972183422c4a7cb285f45cfe2e4189dcda8067179ebb8c6ccfec21",
+  "summary": [
+    "微软的这项技能指导你配置现有的 Entra ID 应用注册。你可以为 Web 应用或单页应用设置重定向 URI，并选择 Microsoft Graph 权限，例如使用 `User.Read` 读取已登录用户的个人资料。所附摘录从应用注册创建后的配置步骤讲起。",
+    "Microsoft’s skill guides you through configuring an existing Entra ID app registration. Use it to set redirect URIs for a web or single-page app and choose Microsoft Graph permissions, such as `User.Read` for reading the signed-in user’s profile. The supplied excerpt starts after the app registration has been created."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/entra-app-registration/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
