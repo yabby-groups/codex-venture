@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "Python 应用可观测性",
+      "Python application observability"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-5c8359da23b78f3e170b47bf5ace0f3fd6dad0eb5c10c0969a7796d2c6c95182",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-py/SKILL.md",
+  "name": "azure-monitor-opentelemetry-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-py/SKILL.md",
+  "sourceSignature": "4a864e75e2a4a1e75bba097368970935a57755f4dde57b577603d8ce50fa54e5",
+  "summary": [
+    "微软的指南介绍如何通过一次配置调用，为 Python 应用启用自动插桩并接入 Application Insights 遥测。用 pip 安装 `azure-monitor-opentelemetry` 后，调用 `configure_azure_monitor`。配置需要 Application Insights 连接字符串，默认从环境变量读取。",
+    "Microsoft documents how to add Application Insights telemetry to a Python app with one-call auto-instrumentation. Install `azure-monitor-opentelemetry` with pip and use `configure_azure_monitor`. The setup requires an Application Insights connection string, which defaults to a value from the environment."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
