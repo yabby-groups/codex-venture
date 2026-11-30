@@ -127,7 +127,7 @@ def schedule(db):
             if kind == 'backfill' and (live(db, 'collect') or live(db, 'news')):
                 continue
             if not live(db, kind):
-                lane = 'growth-demand:v4' if kind == 'growth-demand' else kind
+                lane = 'growth-demand:v5' if kind == 'growth-demand' else kind
                 dispatch(db, kind, f'{lane}:{int(now.timestamp()) // (interval * 60)}')
         if now.hour >= 12:
             dispatch(db, 'analytics-daily', f'analytics-daily:{now.date()}')

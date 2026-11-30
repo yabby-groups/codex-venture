@@ -156,11 +156,13 @@ def research_product_docs(items, keys):
     from urllib.parse import urlsplit
 
     office = re.compile(r'\b(OneNote|PowerPoint|Excel|Microsoft Word|Copilot|Outlook)\b', re.I)
-    for key in keys[:2]:
-        item = items[key]
-        if item['research'].get('official_lookup') or not office.search(item['title']):
-            continue
-        query = re.sub(r'[^\w ]', ' ', item['title'])[:150]
+    eligible = [items[key] for key in keys if not items[key]['research'].get('official_lookup')
+                and office.search(items[key]['title'])]
+    for item in eligible[:2]:
+        product = office.search(item['title']).group()
+        terms = tokens(item['title']) - tokens(product) - {'chatgpt', 'suddenly', 'stopped', 'properly',
+                                                            'into', 'on', 'have', 'from', 'get', 'do'}
+        query = product + ' ' + ' '.join(sorted(terms)[:5])
         url = 'https://learn.microsoft.com/api/search?' + urlencode(
             {'search': query, 'locale': 'en-us', '$top': 6})
         try:
