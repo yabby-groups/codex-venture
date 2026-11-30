@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "本地语言模型推理",
+      "Local language model inference"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-408ac9110e96927e6c69dbf456bc421ce875c8ae9281292bcb05e1f63609b78c",
+  "identity": "hf:ista-daslab/deepseek-v4.1-flash-1017-gsq-rco-gguf",
+  "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+  "site": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+  "sourceSignature": "7037066fe3e2ceaab9ef12d2a1420acc544b8f38b2fb4cff562818774f3dae1b",
+  "summary": [
+    "在本地运行量化版 DeepSeek-V4.1-Flash-1017，生成文本。模型卡建议下载一个 GGUF 版本及其共用的 Engram 文件，并注明 llama.cpp 从 b11870 起支持该模型。2026 年 10 月 27 日前下载的文件需要转换为当前布局。发布者建议将 Engram 文件放在 SSD 上，以便按需读取。",
+    "Run a quantized DeepSeek-V4.1-Flash-1017 model locally for text generation. The model card says to download one GGUF build and its shared Engram file, and lists llama.cpp b11870 or later as supporting the model. Files downloaded before October 27, 2026 need conversion for the current layout. The publisher recommends keeping the Engram file on an SSD for on-demand reads."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/raw/main/README.md",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads"
+  ],
+  "verifiedAt": "2026-11-30"
+}
