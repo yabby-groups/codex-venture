@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "量化模型部署",
+      "Quantized Model Serving"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-410fbe27e741e4c9968e0907827b746cd3fef95ede523c61bc02bcae280b429e",
+  "identity": "hf:nvidia/gemma-4-26b-a4b-nvfp4",
+  "name": "nvidia/Gemma-4-26B-A4B-NVFP4",
+  "site": "https://huggingface.co/nvidia/Gemma-4-26B-A4B-NVFP4",
+  "sourceSignature": "82ae04f7970874e2ad17ab7ecf0179fec551ecda34dacfe514766b40641e8226",
+  "summary": [
+    "使用模型卡链接的 vLLM 0.20.0 容器部署 NVIDIA 的 Gemma 4 26B A4B NVFP4 检查点，用于文本生成。NVIDIA 报告该检查点在 GPQA Diamond 上得分 79.9%，全精度基线为 80.3%。目前 vLLM 要求此检查点的张量并行度设为 1，同时支持专家并行。",
+    "Serve NVIDIA’s NVFP4 checkpoint of Gemma 4 26B A4B for text generation using the vLLM 0.20.0 container linked in the model card. NVIDIA reports 79.9% on GPQA Diamond versus 80.3% for the full-precision baseline. vLLM currently requires tensor parallelism to be set to 1 for this checkpoint, though it supports expert parallelism."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTg4MzY3OCwiX2lkIjp7IiRndCI6IjZhM2NiNGVkYjllZjcwOTRjMGM4MGQzNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjE4ODM2Nzh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0lEdHNBSWFDU0VBQUFBQUhyNDhRUm9PV2d4cVBMVHR1ZTl3bE1ESURUVWlEbG9NYWp5MDdibnZjSlRBeUEwMSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/nvidia/Gemma-4-26B-A4B-NVFP4/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
