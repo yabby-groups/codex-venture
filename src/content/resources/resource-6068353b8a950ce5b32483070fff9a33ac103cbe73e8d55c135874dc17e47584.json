@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "云端文件共享开发",
+      "Cloud file share development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-6068353b8a950ce5b32483070fff9a33ac103cbe73e8d55c135874dc17e47584",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md",
+  "name": "azure-storage-file-share-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md",
+  "sourceSignature": "2100c84277c5cb44c91219dabd3b2b6eab8443614f22ba8eba4a32f5c2ba2c74",
+  "summary": [
+    "编写 JavaScript 或 TypeScript 代码来创建 Azure Files 共享、管理目录、传输文件或处理文件元数据时，可参考这项技能。微软说明其面向 SMB 场景，并给出 SDK 的准备命令 `npm install @azure/storage-file-share @azure/identity`。",
+    "Use this skill when writing JavaScript or TypeScript code to create Azure Files shares, manage directories, transfer files, or work with file metadata. Microsoft documents SMB scenarios and lists `npm install @azure/storage-file-share @azure/identity` as the SDK setup step."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}

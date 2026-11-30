@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "本地多模态推理",
+      "Local multimodal inference"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-3ffae17eff2118029b2651d6ef1a9f2817966e383760f4f304fbf28b9328fa24",
+  "identity": "hf:hauhaucs/qwen3.8-27b-uncensored-hauhaucs-aggressive-mtp-gguf",
+  "name": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
+  "site": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
+  "sourceSignature": "151b73923c85dd10df48cadee95c9b75d611fe1aa25830df5f1b816833bf1260",
+  "summary": [
+    "使用这款 Qwen3.8-27B GGUF 模型在本地处理图文提示并生成文本。发布者建议用支持 Qwen3.8 和 MTP 的新版 llama.cpp 加载模型。内置 MTP 可选，其他 GGUF 前端能否加载取决于其捆绑的 llama.cpp 版本。",
+    "Run image-and-text prompts locally to generate text with this Qwen3.8-27B GGUF. The publisher recommends loading it in a current llama.cpp build with Qwen3.8 and MTP support. Embedded MTP is optional, and compatibility with other GGUF frontends depends on their bundled llama.cpp version."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjM3OTk4NSwiX2lkIjp7IiRndCI6IjZhN2YzMDEwZTM2YjRjY2JkZTYxNzhkYiJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjIzNzk5ODV9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ01DanhnSWFDU0VBQUFDQWFDaENRUm9PV2d4cWZ6QVE0MnRNeTk1aGVOc2lEbG9NYW44d0VPTnJUTXZlWVhqYiJ9&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads"
+  ],
+  "verifiedAt": "2026-11-30"
+}
