@@ -1,8 +1,6 @@
 ---
 import '../styles/site.css';
 import Analytics from '../components/Analytics.astro';
-import AnalyticsPrompt from '../components/AnalyticsPrompt.astro';
-import { ga } from '../lib/monetization';
 import NavLabel from '../components/NavLabel.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { jsonLd, organization } from '../lib/entities';
@@ -96,7 +94,6 @@ const current = (href: string, active = activeNav) => {
       </ul>
     </nav>
   </header>
-  {ga && <AnalyticsPrompt />}
   <main id="main" class="wrap"><slot /></main>
   <SiteFooter {ads} />
   <script>

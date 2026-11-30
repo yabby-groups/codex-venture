@@ -95,16 +95,6 @@ try {
   await page.locator('[data-resource-type]').selectOption('');
   await page.locator('[data-search-status]').waitFor({ state: 'hidden' });
 
-  const privacy = page.locator('#privacy-settings summary');
-  if (await privacy.count()) {
-    await privacy.focus();
-    await page.keyboard.press('Enter');
-    assert.equal(await page.locator('#privacy-settings[open]').count(), 1);
-    await page.keyboard.press('Escape');
-    assert.equal(await page.locator('#privacy-settings[open]').count(), 0);
-    assert.equal(await privacy.evaluate((element) => element === document.activeElement), true);
-  }
-
   await page.locator('.masthead-topics a[href="/category/agents/"]').focus();
   await page.keyboard.press('Enter');
   await page.waitForURL('**/category/agents/');

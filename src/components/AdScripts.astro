@@ -1,17 +1,7 @@
 ---
-import NavLabel from './NavLabel.astro';
-import { ga, cmp, publisher, adsEnabled } from '../lib/monetization';
+import { publisher, adsEnabled } from '../lib/monetization';
 const { ads = false } = Astro.props;
 ---
-{ga && <details id="privacy-settings">
-  <summary data-open-privacy><NavLabel label={['统计隐私设置', 'Analytics privacy settings']} /></summary>
-  <form>
-    <label><input name="analytics" type="checkbox" /> Google 访问统计 <span lang="en">Analytics</span></label>
-    <button type="submit">保存 <span lang="en">Save</span></button>
-    <p hidden data-privacy-signal>浏览器隐私信号已关闭统计。 <span lang="en">Your browser privacy signal disables analytics.</span></p>
-  </form>
-</details>}
-{adsEnabled && cmp && <script is:inline src={cmp}></script>}
 {ads && adsEnabled && publisher && <script is:inline define:vars={{ publisher }}>
   const slots = document.querySelectorAll('template[data-venture-ad]');
   if (slots.length) {

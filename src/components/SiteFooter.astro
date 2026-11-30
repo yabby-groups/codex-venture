@@ -1,7 +1,7 @@
 ---
 import { footerGroups, legalLinks, sections } from '../lib/navigation';
 import NavLabel from './NavLabel.astro';
-import PrivacyControls from './PrivacyControls.astro';
+import AdScripts from './AdScripts.astro';
 const { ads = false } = Astro.props;
 ---
 <footer class="footer">
@@ -22,7 +22,7 @@ const { ads = false } = Astro.props;
     <p lang="en">© {new Date().getUTCFullYear()} Codex Venture</p>
     <nav aria-label="法律与隐私 / Legal and privacy">
       {legalLinks.map(({ href, label }) => <a href={href}><NavLabel {label} /></a>)}
-      <PrivacyControls {ads} />
+      <AdScripts {ads} />
     </nav>
   </div>
 </footer>
