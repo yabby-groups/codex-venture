@@ -150,6 +150,45 @@ def discover(root, items_path, health_path, now):
             'providers': {key: row['status'] for key, row in statuses.items()}}
 
 
+def research_product_docs(items, keys):
+    from evidence import document, record
+    from collection_budget import CollectionPaused
+    from urllib.parse import urlsplit
+
+    office = re.compile(r'\b(OneNote|PowerPoint|Excel|Microsoft Word|Copilot|Outlook)\b', re.I)
+    for key in keys[:2]:
+        item = items[key]
+        if item['research'].get('official_lookup') or not office.search(item['title']):
+            continue
+        query = re.sub(r'[^\w ]', ' ', item['title'])[:150]
+        url = 'https://learn.microsoft.com/api/search?' + urlencode(
+            {'search': query, 'locale': 'en-us', '$top': 6})
+        try:
+            rows = json.loads(document(url))['results']
+        except CollectionPaused:
+            break
+        except (OSError, ValueError, KeyError):
+            continue
+        docs = []
+        for row in rows:
+            if (urlsplit(row['url']).hostname != 'learn.microsoft.com' or '/answers/' in row['url']
+                    or not office.search(row['title'])):
+                continue
+            try:
+                source = record(row['url'], 'Microsoft Learn — ' + row['title'], document(row['url']))
+            except CollectionPaused:
+                break
+            except (OSError, ValueError):
+                continue
+            if source['excerpt']:
+                docs.append(source)
+            if len(docs) == 2:
+                break
+        existing = item.get('evidence', [])
+        item['evidence'] = list({doc['url']: doc for doc in docs + existing}.values())[:4]
+        item['research']['official_lookup'] = True
+
+
 def sync_feedback(analytics, token):
     if not token:
         return {'status': 'disabled', 'reason': 'Private analytics read credential unavailable'}

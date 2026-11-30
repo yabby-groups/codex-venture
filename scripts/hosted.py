@@ -102,6 +102,8 @@ def prepare(task, queued=False, excluded=(), demand_only=False, feedback=None):
             keys = [key for key, item in items.items() if item.get('research')
                     and item.get('discovery', {}).get('demand_id') and key not in excluded]
             counts = enrich(items, keys, now, limit=4)
+            from growth import research_product_docs
+            research_product_docs(items, keys)
             save(WORK / 'collection.json', counts)
         elif task in original.TYPES:
             original.prepare(task, items, now)
@@ -457,6 +459,20 @@ def run_model(batch, smoke, receipt, *, yolo=False, deadline=None):
         receipt['candidate_dispositions']['unwritten'] = unwritten
     if not editorial.conforms(draft, output_schema(selected)):
         raise ValueError('Invalid draft')
+    if batch.get('demandOnly'):
+        from html import unescape
+        valid = []
+        for article in draft['articles']:
+            evidence = [selected[key] for key in article['itemIds']]
+            urls = {item['url'] for item in evidence}
+            urls.update(doc['url'] for item in evidence for doc in item.get('documents', []))
+            if set(map(unescape, re.findall(r'href="([^"]+)"', article['body']))) <= urls:
+                valid.append(article)
+            else:
+                receipt['candidate_dispositions']['unwritten'].extend(
+                    {'id': key, 'reason': 'Draft linked outside the supplied evidence'}
+                    for key in article['itemIds'])
+        draft['articles'] = valid
     review_payload = dict(articles=draft['articles'], candidates=selected, existingArticles=existing)
     review = run('reader-review', editorial.EDITING_REVIEW, review_payload) if draft['articles'] else {'reviews': []}
     if not editorial.conforms(review, editorial.EDITING_REVIEW):
