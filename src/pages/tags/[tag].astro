@@ -8,4 +8,4 @@ export async function getStaticPaths() {
   }));
 }
 ---
-<Listing {...Astro.props} />
+<Listing {...Astro.props} noindex={Astro.props.stories.length === 1} />

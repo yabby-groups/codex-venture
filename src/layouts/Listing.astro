@@ -5,14 +5,14 @@ import StoryList from '../components/StoryList.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import { pageSize } from '../lib/listing';
 import { dateKey, type Story } from '../lib/content';
-interface Props { zh: string; en: string; stories: Story[]; intro?: string[]; page?: number; base?: string; topics?: [string, string[]][]; byDate?: boolean; showStoryDate?: boolean }
-const { zh, en, stories, intro, page = 1, base, topics, byDate = false, showStoryDate = true, } = Astro.props;
+interface Props { zh: string; en: string; stories: Story[]; intro?: string[]; page?: number; base?: string; topics?: [string, string[]][]; byDate?: boolean; showStoryDate?: boolean; noindex?: boolean }
+const { zh, en, stories, intro, page = 1, base, topics, byDate = false, showStoryDate = true, noindex = false } = Astro.props;
 const lastPage = base ? Math.ceil(stories.length / pageSize) : 1;
 const visible = base ? stories.slice((page - 1) * pageSize, page * pageSize) : stories;
 const dates = byDate ? [...new Set(visible.map(({ data }) => dateKey(data.published)))] : [];
 const url = (index: number) => index === 1 ? base : `${base}page/${index}/`;
 ---
-<Base title={page > 1 ? `${zh} · ${page}` : zh} description={intro?.join(' ') ?? zh + ' · ' + en}>
+<Base title={page > 1 ? `${zh} · ${page}` : zh} description={intro?.join(' ') ?? zh + ' · ' + en} {noindex}>
   <ListingHeader {zh} {en} {intro}>
     <span class="listing-count">{stories.length} 篇 / <span lang="en">{stories.length === 1 ? 'article' : 'articles'}</span></span>
   </ListingHeader>

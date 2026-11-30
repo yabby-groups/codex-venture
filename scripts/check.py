@@ -85,10 +85,13 @@ def check():
         if page.canonical in canonicals or urlsplit(page.canonical).hostname != 'codex-venture.com':
             raise ValueError(f'{path}: duplicate or invalid canonical URL')
         is_excluded = path.relative_to(ROOT).as_posix() in ('404.html', 'search/index.html')
-        if not is_excluded:
+        tag_page = bool(re.fullmatch(r'tags/[^/]+/index.html', path.relative_to(ROOT).as_posix()))
+        if (is_excluded and not page.noindex) or (page.noindex and not (is_excluded or tag_page)):
+            raise ValueError(f'{path}: unexpected robots directive')
+        if not page.noindex:
             indexable.add(page.canonical)
-            if page.noindex or target(urlsplit(page.canonical).path) != path:
-                raise ValueError(f'{path}: unexpected robots or canonical')
+        if not is_excluded and target(urlsplit(page.canonical).path) != path:
+            raise ValueError(f'{path}: unexpected canonical')
         if page.tags['main'] != 1 or page.tags['h1'] != 1:
             raise ValueError(f'{path}: expected one main and h1')
         if re.fullmatch(r'(news|daily)/[^/]+/index.html', path.relative_to(ROOT).as_posix()):
@@ -134,7 +137,8 @@ def check():
     for link in re.findall(r'\]\((https://[^)]+)\)', (ROOT / 'llms.txt').read_text()):
         if not link.startswith(SITE + '/') or not target(urlsplit(link).path).is_file():
             raise ValueError(f'Invalid llms.txt link: {link}')
-    print(f'Checked {len(pages)} HTML pages, internal links, metadata, RSS, sitemap and Pagefind')
+    print(f'Checked {len(pages)} HTML pages ({len(articles)} articles, {len(indexable)} sitemap URLs), '
+          'internal links, metadata, RSS, sitemap and Pagefind')
 
 
 if __name__ == '__main__':
