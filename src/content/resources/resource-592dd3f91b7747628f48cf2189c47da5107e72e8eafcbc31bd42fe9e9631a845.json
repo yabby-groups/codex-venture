@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-11-30",
+  "categories": [
+    [
+      "Foundry Python 开发",
+      "Foundry Python development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-592dd3f91b7747628f48cf2189c47da5107e72e8eafcbc31bd42fe9e9631a845",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-ai-projects-py/SKILL.md",
+  "name": "azure-ai-projects-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-projects-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-ai-projects-py/SKILL.md",
+  "sourceSignature": "b2d9a0564f27ea710decd2eae46283a38ba262f1ea3430f2f64b4777ae8fd46c",
+  "summary": [
+    "微软提供的这项技能演示如何复用 Foundry 项目客户端，通过 OpenAI 兼容接口调用聊天补全。先安装 `azure-ai-projects` 和 `azure-identity`。示例要求已有 Foundry 项目客户端。",
+    "Microsoft’s skill shows how to reuse a Foundry project client to call chat completions through the OpenAI-compatible API. Start by installing `azure-ai-projects` and `azure-identity`. The example assumes you already have a Foundry project client."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-projects-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-11-30"
+}
