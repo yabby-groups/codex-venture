@@ -85,10 +85,11 @@ def choose(mode, items, now, days=2, strategy=None):
         details = item.get('discovery', {})
         group = content_type or ('release' if '/releases/' in item['url'] else
                                  'projects' if details.get('repository_id') else
-                                 'research' if source.startswith(('arxiv-', 'hf-')) else 'news')
+                                 'research' if source.startswith(('arxiv-', 'hf-')) else
+                                 'community' if details.get('discussion') else 'news')
         if briefing and content_type:
             continue
-        window = days if briefing else {'release': 14, 'projects': 30, 'research': 14, 'news': 7}.get(group)
+        window = days if briefing else {'release': 14, 'projects': 30, 'research': 14, 'community': 7, 'news': 7}.get(group)
         published = timestamp(item['published'])
         if (briefing or mode == 'backfill') and window and published < now - timedelta(days=max(days, window)):
             continue

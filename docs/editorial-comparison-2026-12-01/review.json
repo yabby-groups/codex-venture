@@ -1,0 +1,395 @@
+[
+  {
+    "mode": "stories",
+    "review": {
+      "reviews": [
+        {
+          "actionable": true,
+          "audience": "core",
+          "gates": {
+            "duplication": true,
+            "evidence": true,
+            "rights": true,
+            "safety": true,
+            "truth": true
+          },
+          "grounds": "适合面向 AI 编程开发者做首页短篇故事。中文标题用「16 个 Claude Agent 卡在同一个缺陷」建立冲突，开头的「覆盖彼此的修复」马上说明并行为什么失灵，第二段用逐步把文件交回 GCC 的过程兑现「怎样拆解」。英文标题用 “the same kernel build bug” 设问，开头直接交代修复冲突，第二段的 “switch some of those files back to GCC” 把关键决策讲清楚。两种语言单独读都顺，三段推进紧凑。读者能带走一个可迁移的方法：用已知可靠的实现接手大部分输入，把同一个构建故障拆成可分头验证的小问题。两个文件单独通过、合在一起才失败，是容易记住的边界。Carlini 的公开自述支持上述经过、约两周、近 2,000 次会话、略低于 2 万美元及三个架构的 Linux 6.9 启动结果。稿件交代了 x86 启动代码和演示工具链对 GCC 的依赖，也说明本站未复跑。已刊清单无重合，正文转述公开材料，未披露凭据、私人身份资料或非公开指标，也未提供攻击操作。发布时可在末段加上原文链接，方便读者核对。中文标题的「Agent」可统一为「智能体」。https://www.anthropic.com/engineering/building-c-compiler",
+          "scores": {
+            "depth": 12,
+            "interest": 22,
+            "originality": 11,
+            "readability": 9,
+            "shareability": 8,
+            "utility": 21
+          },
+          "slug": "claude-compiler-gcc-reference"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "stage": "editor",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796096988.969706,
+        "finished_at": 1796097010.089329,
+        "usage": {
+          "input_tokens": 19570,
+          "output_tokens": 931,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "stage": "reader-review",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097010.092586,
+        "finished_at": 1796097022.7320473,
+        "usage": {
+          "input_tokens": 16802,
+          "output_tokens": 491,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "sourceCounts": {
+      "simon-willison-context-and-code": 1,
+      "claude-compiler-gcc-reference": 1
+    },
+    "slugs": [
+      "claude-compiler-gcc-reference"
+    ]
+  },
+  {
+    "mode": "news",
+    "review": {
+      "reviews": [
+        {
+          "actionable": false,
+          "audience": "core",
+          "gates": {
+            "duplication": true,
+            "evidence": false,
+            "rights": true,
+            "safety": true,
+            "truth": false
+          },
+          "grounds": "维护知识库批量导入的开发者会点开。中文标题和首段很快交代了升级收益，「取消导入」按钮也把更新放进了真实场景。英文标题的 “queued PDF parsing” 同样清楚，但首段的 “When a bulk PDF conversion stops” 容易让人把 Docling 的解析队列理解成整个导入批次的文件队列。发布说明 #5456 和发布时间字段支持版本日期及「转换停止时取消排队中的 PDF 解析」，未说明队列项对应整份 PDF、解析子任务还是应用层导入任务。两种语言的第二段都让读者观察批次里待处理任务是否继续启动，这项检查可能测到应用自身的调度行为。稿件已经把正在运行的解析单独列出，保留这条边界，并用 #5456 的实现或测试确认队列项和停止触发点，再给出对应的检查方法。核清后适合首页工具更新栏。",
+          "scores": {
+            "depth": 5,
+            "interest": 17,
+            "originality": 8,
+            "readability": 8,
+            "shareability": 5,
+            "utility": 14
+          },
+          "slug": "docling-2152-cancel-pdf"
+        },
+        {
+          "actionable": true,
+          "audience": "core",
+          "gates": {
+            "duplication": true,
+            "evidence": true,
+            "rights": true,
+            "safety": true,
+            "truth": true
+          },
+          "grounds": "用 Go 集成本地语音识别的开发者会点开。中文标题的「Go 构建」略宽，首句立即收窄到从源码构建 Go 绑定，并给出最值得记住的细节：cgo 链接参数从 `-fopenmp` 改为 `-lgomp`，升级后遇到链接错误可先查 `libgomp`。英文标题有同样的范围问题，开头直接说 “the Go bindings switch their cgo linker flag”，读者很快就能判断是否相关。两种语言的第二段都给依赖 WTS 的脚本用户一个回归检查，首次出现的 WTS 缺少用途说明，API/ABI 检查一句也可压短。官方发布记录的时间字段与 #4180、#4183、#4185 支持这些发布事实，正文把排查和重新导出写成建议。标题可直接写「Go 绑定」，并在核实 #4183 后用一句话说明 WTS 输出的用途或具体故障。适合首页开发者更新栏。",
+          "scores": {
+            "depth": 6,
+            "interest": 13,
+            "originality": 7,
+            "readability": 8,
+            "shareability": 5,
+            "utility": 17
+          },
+          "slug": "whisper-cpp-1-9-6-go-openmp-linking"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "stage": "editor",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796096988.2839403,
+        "finished_at": 1796097019.6057746,
+        "usage": {
+          "input_tokens": 25805,
+          "output_tokens": 1178,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "stage": "reader-review",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097019.6105874,
+        "finished_at": 1796097046.17864,
+        "usage": {
+          "input_tokens": 23379,
+          "output_tokens": 828,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 71
+        }
+      }
+    ],
+    "sourceCounts": {
+      "docling-2152-cancel-pdf": 1,
+      "whisper-cpp-1-9-6-go-openmp-linking": 1
+    },
+    "slugs": [
+      "docling-2152-cancel-pdf",
+      "whisper-cpp-1-9-6-go-openmp-linking"
+    ]
+  },
+  {
+    "mode": "practices",
+    "review": {
+      "reviews": [
+        {
+          "actionable": true,
+          "audience": "core",
+          "gates": {
+            "duplication": true,
+            "evidence": true,
+            "rights": true,
+            "safety": true,
+            "truth": true
+          },
+          "grounds": "适合首页实践栏，尤其是已有 OpenAI 风格脚本、想更换本地模型服务的开发者。中文标题的「先试你用的那个端点」给了明确的点击理由，首段马上交付同一句问候、相同请求选项和 `choices[0].message.content` 的通过标准。英文标题的 “both take OpenAI clients” 稍显生硬，也比正文实际范围宽，但英文首段用现有脚本和具体端点把范围收了回来。两版都给了基地址、模型标识和排错顺序，末段还提醒读者原生 `/api/chat` 涉及请求和解析代码。两家官方文档支持文中列出的端点和地址，Ollama 文档也确认本地示例中的 `ollama` 是占位值。稿件给出的是读者自行验证的方法，没有宣称两端实测通过。最明显的缺口在 `/v1/responses` 段，建议补上 Python SDK 的 `output_text` 读取示例，并说明依赖会话状态的脚本还需单独验证。已刊清单为空，正文未见真实凭据、私有数据或大段转载。",
+          "scores": {
+            "depth": 10,
+            "interest": 18,
+            "originality": 9,
+            "readability": 9,
+            "shareability": 8,
+            "utility": 21
+          },
+          "slug": "ollama-lm-studio-local-api"
+        },
+        {
+          "actionable": true,
+          "audience": "vertical",
+          "gates": {
+            "duplication": true,
+            "evidence": true,
+            "rights": true,
+            "safety": true,
+            "truth": true
+          },
+          "grounds": "适合维护 Pagefind 静态站点的读者，宜放编码实践栏，首页优先级较低。中文标题的「拿两页 HTML 查 Pagefind」把故障缩成了一个可以动手的检查，首段就给出两页的 `lang` 和 `data-pagefind-body`。英文以 “When one language disappears from site search” 开场，同样直接，末段清楚说明为什么还要在真实混排页面上分别搜索中英文短语。两版都交付了仓库根目录的运行命令、依赖和预期语言键。公开探针源码支持退出码为 0 且语言键恰为 `en`、`zh-cn` 的判定，版本取自锁文件。随稿没有执行回执，发布页也无法证明某台机器上的运行结果，稿件已明确将其表述为预期结果。建议命令下直接标出成功时 JSON 的 `status: passed`，并用源码中的「示例工作流」和 “A sample workflow” 说明样本内容。已刊清单为空，正文只引用公开源码和合成页面，未见凭据、身份资料或私有指标。",
+          "scores": {
+            "depth": 11,
+            "interest": 16,
+            "originality": 11,
+            "readability": 9,
+            "shareability": 7,
+            "utility": 20
+          },
+          "slug": "pagefind-bilingual-index-fixture"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "stage": "editor",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796096994.4309945,
+        "finished_at": 1796097045.6042407,
+        "usage": {
+          "input_tokens": 37116,
+          "output_tokens": 2419,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 41
+        }
+      },
+      {
+        "stage": "reader-review",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097045.6083977,
+        "finished_at": 1796097068.1929746,
+        "usage": {
+          "input_tokens": 35331,
+          "output_tokens": 922,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 100
+        }
+      }
+    ],
+    "sourceCounts": {
+      "ollama-lm-studio-local-api": 4,
+      "pagefind-bilingual-index-fixture": 2
+    },
+    "slugs": [
+      "ollama-lm-studio-local-api",
+      "pagefind-bilingual-index-fixture"
+    ]
+  },
+  {
+    "mode": "stories",
+    "review": {
+      "reviews": []
+    },
+    "receipts": [
+      {
+        "stage": "editor",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097063.825845,
+        "finished_at": 1796097067.2203147,
+        "usage": {
+          "input_tokens": 15497,
+          "output_tokens": 18,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "sourceCounts": {
+      "simon-willison-context-and-code": 1
+    },
+    "slugs": []
+  },
+  {
+    "mode": "news",
+    "review": {
+      "reviews": [
+        {
+          "actionable": true,
+          "audience": "core",
+          "gates": {
+            "duplication": true,
+            "evidence": true,
+            "rights": true,
+            "safety": true,
+            "truth": true
+          },
+          "grounds": "中文标题把点击收益落在「转换超时后可跳过排队的页面」，首句用知识库批量导入交代场景，紧接着说明后端前提。最容易记住的细节是同一份 PDF 里，尚未开工的页面会被跳过，已经开工的页面可以在后台跑完。英文标题的 “skips” 略显无条件，建议改成 “can skip”。英文首段随即补足 “threaded docling-parse backend with cancellation support”，两版都能独立读懂，事实一致。第二段给维护本地知识库或 RAG 导入脚本的开发者一个升级检查点，并把界面 Cancel 按钮和应用层文件队列留作单独验证。建议补一个可观察的信号，例如文档所述的超时页进度回调 `success=False`，并说明该信号本身无法证明解析器队列已清空。发布记录支持版本和日期，补丁与文档支持超时触发取消和后台清理。所附测试代码覆盖模拟后端的取消与清理顺序，未提供真实批量导入的执行记录，成稿也没有声称实测。已刊清单为空，正文转述并链接公开来源，没有带入补丁邮件地址、凭据或私有指标，无安全问题。适合首页开源资讯短讯，点击面主要是正在维护 PDF 导入流程的读者。",
+          "scores": {
+            "depth": 9,
+            "interest": 16,
+            "originality": 10,
+            "readability": 9,
+            "shareability": 6,
+            "utility": 18
+          },
+          "slug": "docling-2152-cancel-pdf"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "stage": "editor",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097115.5288126,
+        "finished_at": 1796097131.9868367,
+        "usage": {
+          "input_tokens": 21566,
+          "output_tokens": 708,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "stage": "reader-review",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097131.9904978,
+        "finished_at": 1796097145.3038101,
+        "usage": {
+          "input_tokens": 19396,
+          "output_tokens": 480,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "sourceCounts": {
+      "docling-2152-cancel-pdf": 2
+    },
+    "slugs": [
+      "docling-2152-cancel-pdf"
+    ]
+  },
+  {
+    "mode": "stories",
+    "review": {
+      "reviews": [
+        {
+          "actionable": true,
+          "audience": "core",
+          "gates": {
+            "duplication": true,
+            "evidence": true,
+            "rights": true,
+            "safety": true,
+            "truth": true
+          },
+          "grounds": "适合首页的 AI 编程故事栏目。用 Claude Code 做小工具的开发者会从这段经历带走一个可复用的方法：先用具体样例约定 JSON 的样子，检查实际输出，再让模型据此生成页面。中文标题里的「用上下文带 AI 写代码」略抽象，但首段马上给出 ocr.html 的显示错误、逐条显示提交的要求和修复结果。英文标题同样偏宽，开头的 “tools index” 要读到第二段才知道具体在索引什么，但 “only the first getting its own heading and link” 足以让读者理解故障。两种语言都顺畅，先讲故障再回溯决策的结构紧凑。可把双语标题收窄到「先验收 JSON，再生成网页」，并在首段点明这是工具仓库的提交历史索引。原始自述支持链接截断、先验 JSON 再生成 HTML、修复显示错误、另开部署会话和完整 Git 历史的细节。约 17 分钟和 0.61 美元的范围在两种语言中一致，均限于首次制作索引的会话。稿件交代了作者对输出和源码的检查边界，部署段记录的是作者的要求和对配置的观察。已刊清单为空，正文为注明来源的转述，涉及的是公开署名、文件名和作者公开的费用，无凭据或私有指标。",
+          "scores": {
+            "depth": 10,
+            "interest": 18,
+            "originality": 9,
+            "readability": 9,
+            "shareability": 7,
+            "utility": 19
+          },
+          "slug": "simon-willison-context-and-code"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "stage": "editor",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097115.6181788,
+        "finished_at": 1796097154.7738662,
+        "usage": {
+          "input_tokens": 20226,
+          "output_tokens": 1007,
+          "cached_input_tokens": 8064,
+          "reasoning_output_tokens": 0
+        }
+      },
+      {
+        "stage": "reader-review",
+        "sessions": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "started_at": 1796097154.7773209,
+        "finished_at": 1796097168.3423152,
+        "usage": {
+          "input_tokens": 18387,
+          "output_tokens": 480,
+          "cached_input_tokens": 0,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "sourceCounts": {
+      "simon-willison-context-and-code": 2
+    },
+    "slugs": [
+      "simon-willison-context-and-code"
+    ]
+  }
+]
