@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-01",
+  "categories": [
+    [
+      "文本生成与对话",
+      "Text Generation and Chat"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-474783cfde6a5fbf4ef016f84c392450bb0cfcf69b7c6c0cf805db439bfda176",
+  "identity": "hf:qwen/qwen3-8b",
+  "name": "Qwen/Qwen3-8B",
+  "site": "https://huggingface.co/Qwen/Qwen3-8B",
+  "sourceSignature": "bfa2e656e606a191a8c0f938785a7ef38df03acf7afb00f5624b9bbcebd8872b",
+  "summary": [
+    "Qwen 的模型卡展示了如何为聊天客户端配置自定义的 OpenAI 兼容端点。启用 `enable_thinking=True` 后，可在提示词中加入 `/think` 或 `/no_think`，在同一段对话中切换 Qwen3-8B 的思考模式。后续轮次以最近一条切换指令为准。",
+    "Qwen’s model card shows a chat client configured for a custom OpenAI-compatible endpoint. With `enable_thinking=True`, add `/think` or `/no_think` to a prompt to switch Qwen3-8B’s thinking mode within a conversation. The most recent instruction governs subsequent turns."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Qwen/Qwen3-8B/raw/main/README.md",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-01"
+}

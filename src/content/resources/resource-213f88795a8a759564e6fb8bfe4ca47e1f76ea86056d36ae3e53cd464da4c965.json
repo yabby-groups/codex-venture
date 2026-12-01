@@ -2,8 +2,8 @@
   "addedAt": "2026-11-27",
   "categories": [
     [
-      "视频制作",
-      "Video Composition"
+      "视频组件复用",
+      "Video Component Reuse"
     ]
   ],
   "firstDiscoveredAt": "2026-11-26",
@@ -14,15 +14,16 @@
   "repositoryId": "1137388347",
   "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-elements/SKILL.md",
   "sourcePath": "skills/remotion-elements/SKILL.md",
-  "sourceSignature": "9c5fa28ba7d83d1d5699d07994c251492db13a66bbd21dd537918144dd7b9b2c",
+  "sourceSignature": "9be819c853b7109087ec4b66acd1e2a1b7c7fe340c8f2e06eef1d095f2b49c92",
   "summary": [
-    "发布者文档介绍了如何将标题、图表和字幕等可复用的 React 组件加入 Remotion 项目，在本地编辑源码，并在 Remotion Studio 中预览已注册组件库中的组件。",
-    "The publisher's documentation describes how to add reusable React components such as titles, charts, and captions to a Remotion project, edit their source locally, and preview components from registered libraries in Remotion Studio."
+    "Remotion 的这项技能说明如何为 `npx remotion elements use` 提供 Element 页面 URL 和合成 ID，添加标题、图表等 React 视频组件。它需要已有的 Remotion 项目，并将组件源码复制到项目中供编辑。用 `npx remotion elements add-library` 注册组件库后，可在 Remotion Studio 中预览组件并将其拖入合成。",
+    "The Remotion skill shows how to use `npx remotion elements use` with an Element page URL and a composition ID to add a title, chart, or other React component. It requires an existing Remotion project and copies the component’s source into it for editing. Register an Element library with `npx remotion elements add-library` to preview and drag components into compositions in Remotion Studio."
   ],
   "tested": false,
   "type": "skills",
+  "updatedAt": "2026-12-01",
   "verificationSources": [
     "https://github.com/remotion-dev/skills/blob/main/skills/remotion-elements/SKILL.md"
   ],
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-01"
 }
