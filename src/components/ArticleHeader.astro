@@ -9,15 +9,15 @@ const { data, crumbs, minutes } = Astro.props;
   <nav class="breadcrumbs" aria-label="面包屑 / Breadcrumb">
     {crumbs.map(({ href, label }, index) => <>
       {index > 0 && <span aria-hidden="true">/</span>}
-      <a href={href} class:list={{ 'article-section': index === crumbs.length - 1 }}>{label[0]} <span lang="en">{label[1]}</span></a>
+      <a href={href} class:list={{ 'article-section': index === crumbs.length - 1 }}><span lang="zh-CN">{label[0]}</span> <span lang="en">{label[1]}</span></a>
     </>)}
   </nav>
   <BilingualHeading level={1} zh={data.titleZh} en={data.titleEn} search />
   <div class="article-byline" data-pagefind-ignore>
-    <span>Codex Venture 编辑部 <small lang="en">Editorial</small></span>
+    <span><span lang="zh-CN">Codex Venture 编辑部</span> <span lang="en">Codex Venture Editorial</span></span>
     <time datetime={data.published.toISOString()}>{dateKey(data.published)}</time>
-    <span>约 {minutes} 分钟 <small lang="en">min read</small></span>
-    {data.updated && data.updated !== dateKey(data.published) && <span>更新 <small lang="en">Updated</small> <time datetime={data.updated}>{data.updated}</time></span>}
+    <span><span lang="zh-CN">约 {minutes} 分钟</span> <span lang="en">{minutes} min read</span></span>
+    {data.updated && data.updated !== dateKey(data.published) && <span><span lang="zh-CN">更新</span> <span lang="en">Updated</span> <time datetime={data.updated}>{data.updated}</time></span>}
   </div>
   <BilingualParagraph class="article-lead" zh={data.summaryZh} en={data.summaryEn} />
 </header>

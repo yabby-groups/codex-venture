@@ -29,6 +29,20 @@ try {
       await page.emulateMedia({ colorScheme });
       const response = await page.goto(origin + '/' + route);
       if (!response?.ok()) throw new Error(`Missing article ${route}`);
+      const language = page.locator('#reading-mode');
+      for (const mode of ['zh', 'en', 'both']) {
+        await language.selectOption(mode);
+        for (const [lang, visible] of [['zh-CN', mode !== 'en'], ['en', mode !== 'zh']]) {
+          for (const selector of ['h1 >', '.prose p']) {
+            const block = page.locator(`${selector}[lang="${lang}"]`).first();
+            if (await block.isVisible() !== visible) {
+              throw new Error(`${route} ${width}: wrong ${lang} visibility in ${mode}`);
+            }
+          }
+        }
+      }
+      await page.reload();
+      if (await language.inputValue() !== 'both') throw new Error('Reading mode was not restored');
       const issues = await page.evaluate(async () => {
         const issues = [];
         const article = document.querySelector('.editorial-article');

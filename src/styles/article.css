@@ -96,3 +96,22 @@
   font-weight: 750;
   margin-bottom: .25rem;
 }
+
+.reading-mode { margin-bottom: 1rem; font-size: .875rem; }
+.reading-mode select { margin-inline-start: .45em; font: inherit; color: inherit; background: var(--surface); }
+.editorial-article[data-reading-mode="zh"] :is(.bilingual-heading, .bilingual-paragraph, .prose, .article-toc, .article-related, .breadcrumbs, .article-byline) [lang="en"],
+.editorial-article[data-reading-mode="en"] :is(.bilingual-heading, .bilingual-paragraph, .prose, .article-toc, .article-related, .breadcrumbs, .article-byline) [lang="zh-CN"] {
+  display: none;
+}
+.editorial-article[data-reading-mode="en"] .article-header h1 [lang="en"] {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  margin-top: 0;
+}
+.editorial-article[data-reading-mode="en"] :is(.article-content, .article-header, .article-toc) [lang="en"] {
+  color: inherit;
+}
+.editorial-article[data-reading-mode="en"] :is(.prose p[lang="en"], .article-lead [lang="en"]) {
+  font-size: inherit;
+}
