@@ -3,7 +3,7 @@
   "categories": [
     [
       "视频合成编辑",
-      "Video Composition Editing"
+      "Video composition editing"
     ]
   ],
   "firstDiscoveredAt": "2026-11-26",
@@ -14,15 +14,16 @@
   "repositoryId": "1137388347",
   "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-interactivity/SKILL.md",
   "sourcePath": "skills/remotion-interactivity/SKILL.md",
-  "sourceSignature": "b9f46d0fb2613bacf3bf312064234ba8da317756702480b63617a70971d839d1",
+  "sourceSignature": "1d51592f36866bf98d2ba74ce2e25723e935d6820d80a1bb6ea2cfc431306811",
   "summary": [
-    "该技能说明如何组织新建或现有 Remotion 合成的 JSX，让你在 Remotion Studio 中独立选择、移动、裁剪时间轴条目或调整其样式。由外部数据驱动或逐帧计算的图层仍由代码控制，无法在 Studio 中编辑。",
-    "The skill shows how to structure JSX in new or existing Remotion compositions so you can select, move, trim, or style timeline items independently in Remotion Studio. Layers driven by external data or computed per frame remain programmatic and cannot be edited in Studio."
+    "发布者的指南介绍如何编写或重构 Remotion 合成，让各图层能在 Remotion Studio 中单独选中、移动、裁剪或调整样式。先为每个需要独立编辑的时间线项目设置自己的 JSX 节点。由外部数据生成或逐帧计算的内容可以保留在代码中，Studio 无法直接编辑这些内容。",
+    "The publisher’s guide shows how to structure a new or existing Remotion composition so individual layers can be selected, moved, trimmed, or styled in Remotion Studio. Start by giving each independently editable timeline item its own JSX node. Content generated from external data or computed per frame can remain in code, where Studio cannot edit it directly."
   ],
   "tested": false,
   "type": "skills",
+  "updatedAt": "2026-12-02",
   "verificationSources": [
     "https://github.com/remotion-dev/skills/blob/main/skills/remotion-interactivity/SKILL.md"
   ],
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-12-02"
 }
