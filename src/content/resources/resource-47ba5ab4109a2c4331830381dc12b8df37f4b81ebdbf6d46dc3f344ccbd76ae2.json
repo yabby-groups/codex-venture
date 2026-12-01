@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-01",
+  "categories": [
+    [
+      "文本生成视频",
+      "Text-to-video generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-47ba5ab4109a2c4331830381dc12b8df37f4b81ebdbf6d46dc3f344ccbd76ae2",
+  "identity": "hf:bennydaball/ltx-2.5-22b-distilled-nvfp4-comfy-v2",
+  "name": "BennyDaBall/LTX-2.5-22b-distilled-nvfp4-comfy-v2",
+  "site": "https://huggingface.co/BennyDaBall/LTX-2.5-22b-distilled-nvfp4-comfy-v2",
+  "sourceSignature": "d06ec6dac3badc61ba05283c32a46c2208f448ab9608d6d6182c6c469376263d",
+  "summary": [
+    "在 ComfyUI 中使用这个量化版 LTX-2.5 检查点，将文本提示词生成视频。发布者提供了可复用的文本生成视频 API 工作流示例。使用时，将检查点放入 `models/diffusion_models/`，再在 LTX-2.5 模板工作流的 `UNETLoader` 节点中选中它。",
+    "Use this quantized LTX-2.5 checkpoint to turn text prompts into video in ComfyUI. The publisher provides an example text-to-video API workflow you can adapt. Put the checkpoint in `models/diffusion_models/` and select it in `UNETLoader` in an LTX-2.5 template graph."
+  ],
+  "tags": [
+    "text-to-video"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/BennyDaBall/LTX-2.5-22b-distilled-nvfp4-comfy-v2/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODk1OCwiX2lkIjp7IiRndCI6IjY4MDliNDEzOWZiZTAxNGEwMzRmODcwMiJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjg5NTh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0lqbHVBSWFDU0VBQUFBQUFIL0JRQm9PV2d4b0NiUVRuNzRCU2dOUGh3SWlEbG9NYUFtMEU1KytBVW9EVDRjQyJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-01"
+}
