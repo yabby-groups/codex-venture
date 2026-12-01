@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-02",
+  "categories": [
+    [
+      "编程代理语音输入",
+      "Voice input for coding agents"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-eb3e565b7c549ecfbe929202775883950dd5d1f7563e68a4f50a92a25f5b05f3",
+  "identity": "openvsx:dks-analytics.claude-purr",
+  "install": "https://open-vsx.org/extension/dks-analytics/claude-purr",
+  "name": "claude_purr — \"Hey Claude\" voice for Claude Code",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/dks-analytics/claude-purr",
+  "sourceSignature": "fc7f3ba991ad9252ba8f3c7b17010dae45d93ae5b861115de1bd66954cda5463",
+  "summary": [
+    "在 Open VSX 上获取 claude_purr，即可用语音将 Claude Code 命令直接输入终端提示符。发布者称语音输入在本地处理，且仅支持搭载 Apple 芯片的 Mac。",
+    "Find claude_purr on Open VSX to dictate Claude Code commands directly into the terminal prompt. The publisher describes voice input as local and limits support to Apple Silicon Macs."
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-12-02",
+  "version": "0.1.1"
+}
