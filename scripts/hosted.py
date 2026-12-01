@@ -532,7 +532,8 @@ def revise_articles(run, batch, sources, pitches, existing, originals, instructi
     if not revised:
         return [], {'reviews': []}
     review = run('reader-review', editorial.REVIEW,
-                 dict(articles=revised, candidates=sources, existingArticles=existing))
+                 dict(articles=revised, candidates=sources, existingArticles=existing,
+                      originalDrafts={a["slug"]: originals[a["slug"]] for a in revised}))
     editorial.decisions(changes, review, batch.get('reviewStrategy', {}))
     return revised, review
 
