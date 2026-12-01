@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-01",
+  "categories": [
+    [
+      "语音转写",
+      "Speech transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-4716a484a68585347ec6f3b5e63fef18ceb6b5f63a9df49baec3179d83e7c1c4",
+  "identity": "hf:atomicchat/nvidia-nemotron-3.5-transcribe-30b-a4b-gguf",
+  "name": "AtomicChat/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF",
+  "site": "https://huggingface.co/AtomicChat/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF",
+  "sourceSignature": "bcbd54a9af7992055240a7c3572bce550bbde899dcf12aabf52db48f2ff9c88e",
+  "summary": [
+    "AtomicChat 提供用于转写英语音频的量化 GGUF 模型。模型卡展示了如何用 CUDA 版 `nemo-speech serve` 加载 NVFP4 模型文件，再通过兼容 OpenAI 的 `/v1/audio/transcriptions` 接口提交音频。启用 `--diarize` 可在转写结果中标注说话人。",
+    "AtomicChat provides a quantized GGUF model for transcribing English audio. The model card shows how to load the NVFP4 model file with the CUDA build of `nemo-speech serve` and submit audio to the OpenAI-compatible `/v1/audio/transcriptions` endpoint. Enable `--diarize` to label speakers in the transcript."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/AtomicChat/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTg2NTExLCJfaWQiOnsiJGd0IjoiNjYyYWVhZDQ5NDhiOTA4YTAwODZjYzU5In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTg2NTExfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLVFMyd0VhQ1NFQUFBQUFlTVFHUVJvT1dneG1LdXJVbEl1UWlnQ0d6RmtpRGxvTVppcnExSlNMa0lvQWhzeFoifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-01"
+}
