@@ -34,7 +34,7 @@ def ga4(day):
     if not token:
         return {'status': 'unavailable'}
 
-    def query(dimensions, metrics):
+    def query(dimensions, metrics, filters=None):
         endpoint = f'https://analyticsdata.googleapis.com/v1beta/properties/{property_id}:runReport'
         response = api(endpoint, token, {
             'dateRanges': [{'startDate': day, 'endDate': day}],
@@ -42,6 +42,7 @@ def ga4(day):
             'metrics': [{'name': name} for name in metrics],
             'orderBys': [{'metric': {'metricName': metrics[0]}, 'desc': True}],
             'limit': 100,
+            **({'dimensionFilter': filters} if filters else {}),
         })
         return {key: response[key] for key in
                 ('rows', 'rowCount', 'metadata', 'dimensionHeaders', 'metricHeaders') if key in response}
@@ -51,6 +52,13 @@ def ga4(day):
         'sources': result(lambda: query(['sessionSourceMedium'], ['sessions', 'keyEvents'])),
         'pages': result(lambda: query(['pagePath'], ['screenPageViews', 'userEngagementDuration', 'activeUsers'])),
         'content_events': result(lambda: query(['eventName', 'pagePath'], ['eventCount'])),
+        'tool_events': result(lambda: query(['pagePath', 'eventName'], ['eventCount'], {
+            'andGroup': {'expressions': [
+                {'filter': {'fieldName': 'pagePath', 'stringFilter': {'matchType': 'EXACT',
+                                                                    'value': '/tools/api-cost/'}}},
+                {'filter': {'fieldName': 'eventName', 'inListFilter': {'values': ['tool_success', 'tool_copy']}}},
+            ]},
+        })),
         'audience': result(lambda: query(['newVsReturning'], ['activeUsers', 'userEngagementDuration'])),
         'recommendations': result(lambda: query(['eventName', 'customEvent:destination'], ['eventCount'])),
     }

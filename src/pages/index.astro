@@ -2,17 +2,22 @@
 import Base from '../layouts/Base.astro';
 import StoryList from '../components/StoryList.astro';
 import SectionHeading from '../components/SectionHeading.astro';
-import { dateKey, storyUrl, allStories } from '../lib/content';
+import { storyUrl, allStories } from '../lib/content';
 import { recommendations, onHome } from '../lib/editorial';
 const stories = (await allStories()).filter(onHome);
 const { lead, picks } = recommendations(stories);
 const focus = picks.filter((story) => story !== lead);
-const latest = stories[0] && dateKey(stories[0].data.published);
 ---
 <Base>
   <header class="edition">
     <h1>发现与实践 AI<span lang="en">Discover and Use AI</span></h1>
-    {latest && <div>最近发布 <span lang="en">Latest update</span> <time datetime={latest}>{latest} · UTC+8</time></div>}
+    <div>查教程、找工具，每周回顾值得跟进的 AI 更新。</div>
+    <div lang="en">Find guides and tools, and catch up on useful AI updates each week.</div>
+    <nav aria-label="实用入口 / Quick links">
+      <a href="/tools/api-cost/">估算 API 成本 <span lang="en">Estimate API cost</span></a> ·
+      <a href="/search/">搜索教程和资源 <span lang="en">Search guides and resources</span></a> ·
+      <a href="/weekly/">每周精选 <span lang="en">Weekly picks</span></a>
+    </nav>
   </header>
   {picks.length > 0 && <section class="lead-grid" aria-label="编辑精选 / Editor’s picks" data-editorial-recommendations>
     {lead && <article class="lead">

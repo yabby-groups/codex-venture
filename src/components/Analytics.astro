@@ -2,7 +2,8 @@
 import { ga, cmp, adsEnabled } from '../lib/monetization';
 ---
 {ga && <script is:inline define:vars={{ ga }}>
-  if (location.origin === 'https://codex-venture.com') {
+  if (location.origin === 'https://codex-venture.com' && !navigator.webdriver &&
+      !/HeadlessChrome|Codex-Venture-Test/i.test(navigator.userAgent)) {
     let declined = false;
     try {
       declined = JSON.parse(localStorage.getItem('venture-privacy-v1'))?.analytics === false;

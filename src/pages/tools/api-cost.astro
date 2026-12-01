@@ -1,0 +1,82 @@
+---
+import Base from '../../layouts/Base.astro';
+const fields = [
+  ['input', '每次请求的输入 tokens', 'Input tokens per request', '1000', '1'],
+  ['output', '每次请求的输出 tokens', 'Output tokens per request', '500', '1'],
+  ['requests', '请求次数', 'Requests', '1000', '1'],
+];
+const rates = [
+  ['in', '输入（美元 / 百万 tokens）', 'Input (USD / million tokens)', '1'],
+  ['out', '输出（美元 / 百万 tokens）', 'Output (USD / million tokens)', '4'],
+];
+---
+<Base title="AI API 成本计算器 · AI API Cost Calculator" description="比较两种 AI API 费率在相同请求量下的费用。 Compare two AI API rates for the same workload.">
+  <h1>AI API 成本计算器 <span lang="en">AI API Cost Calculator</span></h1>
+  <p>输入每次请求的 token 数、请求量和厂商费率，比较两种方案的美元费用。示例值可直接计算。</p>
+  <p lang="en">Compare two plans in USD using token counts, request volume and provider rates. Run the prefilled example to get started.</p>
+  <form id="api-cost">
+    <fieldset>
+      <legend>请求量 <span lang="en">Workload</span></legend>
+      {fields.map(([name, zh, en, value, step]) => <label>{zh} <span lang="en">{en}</span>
+        <input type="number" name={name} min="0" max="1000000000000" step={step} required value={value} />
+      </label>)}
+    </fieldset>
+    {['A', 'B'].map(plan => <fieldset>
+      <legend>方案 {plan} <span lang="en">Plan {plan}</span></legend>
+      {rates.map(([name, zh, en, value]) => <label>{zh} <span lang="en">{en}</span>
+        <input type="number" name={plan + name} min="0" max="1000000000000" step="any" required value={plan === 'A' ? value : String(Number(value) * 2)} />
+      </label>)}
+    </fieldset>)}
+    <button type="submit" disabled>计算 <span lang="en">Calculate</span></button>
+  </form>
+  <p><output form="api-cost" id="cost-result" aria-live="polite"></output></p>
+  <button type="button" id="cost-copy" hidden>复制费用 <span lang="en">Copy costs</span></button>
+  <p id="copy-status" role="status"></p>
+  <p>示例中，1,000 次请求共使用 100 万输入 tokens 和 50 万输出 tokens。方案 A 预计花费 3 美元，方案 B 为 6 美元。示例费率为演算值。</p>
+  <p lang="en">In the example, 1,000 requests use one million input tokens and half a million output tokens. Plan A costs $3 and plan B costs $6 at the illustrative rates.</p>
+  <p>按输入和输出 token 的用量分别计费。缓存、分档定价、批处理折扣、工具调用及税费需另行估算。输入仅在浏览器中处理。</p>
+  <p lang="en">The estimate prices input and output tokens separately. Account for caching, tiers, batch discounts, tool calls and tax separately. Inputs stay in your browser.</p>
+  <p><a href="https://openai.com/api/pricing/">OpenAI 官方费率 <span lang="en">Official pricing</span></a></p>
+  <p><a href="/news/coding-agent-cost-hidden-acceptance-tests/">编码 Agent 成本对比 <span lang="en">Coding agent cost comparison</span></a></p>
+</Base>
+<style>
+  h1 span, label span { display: block; }
+  form { display: grid; gap: 1rem; max-width: 64rem; }
+  fieldset { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; min-width: 0; }
+  input { display: block; width: 100%; padding: 0.5rem; font: inherit; }
+  button { justify-self: start; font: inherit; padding: 0.5rem 1rem; }
+  output { overflow-wrap: anywhere; }
+</style>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#api-cost')!;
+  const result = document.querySelector<HTMLOutputElement>('#cost-result')!;
+  const copy = document.querySelector<HTMLButtonElement>('#cost-copy')!;
+  const status = document.querySelector<HTMLElement>('#copy-status')!;
+  const currency = Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumSignificantDigits: 10 });
+  form.querySelector<HTMLButtonElement>('button[type=submit]')!.disabled = false;
+  form.addEventListener('input', () => {
+    result.value = '';
+    status.textContent = '';
+    copy.hidden = true;
+  });
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const value = (name: string) => Number(data.get(name));
+    const cost = (plan: string) => value('requests') *
+      (value('input') * value(plan + 'in') + value('output') * value(plan + 'out')) / 1_000_000;
+    result.value = ['A', 'B'].map(plan => plan + ' ' + currency.format(cost(plan))).join(' · ');
+    status.textContent = '';
+    copy.hidden = false;
+    document.dispatchEvent(new Event('venture-tool-success'));
+  });
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(result.value);
+      status.textContent = '已复制 / Copied';
+      document.dispatchEvent(new Event('venture-tool-copy'));
+    } catch {
+      status.textContent = '请选中费用手动复制 / Select the costs to copy them manually.';
+    }
+  });
+</script>

@@ -1,7 +1,7 @@
 name: VPS operator verification
 on:
   push:
-    paths: ['Dockerfile.operator', 'package.json', 'package-lock.json', 'docker-compose.yml', 'scripts/**', 'ops/venture', '.github/workflows/operator-ci.yml']
+    paths: ['src/**', 'tests/api-cost.mjs', 'Dockerfile.operator', 'package.json', 'package-lock.json', 'docker-compose.yml', 'scripts/**', 'ops/venture', '.github/workflows/operator-ci.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -42,5 +42,17 @@ jobs:
       - name: Build checked-out production site in operator image
         run: |
           docker compose exec -T publisher sh -ec 'cd /venture-private/site && npm run build && node /opt/venture/scripts/check-articles-browser.mjs'
+      - name: Exercise calculator on desktop and mobile
+        run: |
+          npm ci
+          npm run build
+          python3 -m http.server 4381 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          for attempt in {1..20}; do
+            if curl -fsS http://127.0.0.1:4381/tools/api-cost/ -o /dev/null; then break; fi
+            sleep 1
+          done
+          node tests/api-cost.mjs
       - if: always()
         run: docker compose ps -a && docker compose logs --tail=100

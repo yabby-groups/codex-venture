@@ -5,6 +5,10 @@ export function analyticsEvents(gtag: (...args: unknown[]) => void) {
   const recommend = document.querySelector('[data-editorial-recommendations]');
   const event = (name: string, fields: Record<string, string | number> = {}) =>
     gtag('event', name, fields);
+  if (path === '/tools/api-cost/') {
+    document.addEventListener('venture-tool-success', () => event('tool_success'));
+    document.addEventListener('venture-tool-copy', () => event('tool_copy'));
+  }
   if (recommend) {
     const impressions = new Set<string>();
     const visibility = new IntersectionObserver((entries) => {

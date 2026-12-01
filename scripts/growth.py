@@ -276,7 +276,7 @@ def track_publication(root, publication, routes, published_on):
 
 
 def daily(root, analytics, stamp, articles):
-    from analytics import content, report
+    from analytics import content, enabled_data, report
     end = date.fromisoformat(stamp)
     inventory = content(articles)
     windows = {days: report(analytics, end - timedelta(days=days - 1), end, inventory)
@@ -298,6 +298,20 @@ def daily(root, analytics, stamp, articles):
             window = report(analytics, deadline - timedelta(days=days - 1), deadline, inventory)
             performance = window['reader_performance']
             page = performance['articles'].get(experiment['route'], {})
+            tool_days = 0
+            tool_events = {}
+            if experiment.get('kind') == 'tool':
+                for day in window['monetization'].values():
+                    snapshot = day['ga4']
+                    result = enabled_data(snapshot, 'tool_events') if isinstance(snapshot, dict) else None
+                    if result is None or result.get('metadata', {}).get('subjectToThresholding'):
+                        continue
+                    tool_days += 1
+                    for row in result.get('rows', []):
+                        route, event = [value['value'] for value in row['dimensionValues']]
+                        if route == experiment['route']:
+                            tool_events[event] = tool_events.get(event, 0) + int(row['metricValues'][0]['value'])
+                page = {'tool_events': tool_events, 'observed_days': tool_days, 'result': 'INCONCLUSIVE'}
             observations[days] = {
                 'start': window['start'], 'end': window['end'],
                 'provider_days': window['observed_days'],
