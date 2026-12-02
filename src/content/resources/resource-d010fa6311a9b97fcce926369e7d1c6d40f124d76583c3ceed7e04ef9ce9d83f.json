@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "AI 编程活动统计",
+      "AI Coding Activity Reporting"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-d010fa6311a9b97fcce926369e7d1c6d40f124d76583c3ceed7e04ef9ce9d83f",
+  "identity": "openvsx:haitham72.claude-report",
+  "install": "https://open-vsx.org/extension/haitham72/claude-report",
+  "name": "Claude Report",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/haitham72/claude-report",
+  "sourceSignature": "3aef80cf04f0856cd8eff461df5e4d51a3eadb00388bbc7af185cf71971be946",
+  "summary": [
+    "从 Open VSX 安装 Claude Report，即可在同一个编辑器面板中分别查看 Claude Code、Codex、Antigravity 和 Cursor 的活动，并按项目生成月报。发布者称，该扩展依赖本地会话记录，不发送遥测数据。 https://open-vsx.org/extension/haitham72/claude-report",
+    "Install Claude Report from Open VSX to view per-agent activity for Claude Code, Codex, Antigravity, and Cursor in one editor panel and generate monthly reports by project. The publisher says the extension relies on local transcripts and sends no telemetry. https://open-vsx.org/extension/haitham72/claude-report"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-12-03",
+  "version": "0.12.9"
+}
