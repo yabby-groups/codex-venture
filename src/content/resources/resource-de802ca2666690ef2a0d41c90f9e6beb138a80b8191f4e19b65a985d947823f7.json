@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "AI 编程性能监测",
+      "AI coding performance monitoring"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-de802ca2666690ef2a0d41c90f9e6beb138a80b8191f4e19b65a985d947823f7",
+  "identity": "openvsx:zeyutang.claude-speedometer",
+  "install": "https://open-vsx.org/extension/zeyutang/claude-speedometer",
+  "name": "Claude Speedometer",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/zeyutang/claude-speedometer",
+  "sourceSignature": "9a263651c5ae3a7dac561f6e3b4c874c981b7b131bb5730b9dbc10b591d28c4c",
+  "summary": [
+    "据发布者介绍，Claude Speedometer 可查看 Claude Code 交互的令牌吞吐量和耗时。这些指标仅适用于 Claude Code。可从 Open VSX 获取扩展。 https://open-vsx.org/extension/zeyutang/claude-speedometer",
+    "The publisher describes Claude Speedometer as an indicator for checking token throughput and timing during Claude Code interactions. Its metrics are specific to Claude Code. Get the extension from Open VSX. https://open-vsx.org/extension/zeyutang/claude-speedometer"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-12-03",
+  "version": "1.8.9"
+}
