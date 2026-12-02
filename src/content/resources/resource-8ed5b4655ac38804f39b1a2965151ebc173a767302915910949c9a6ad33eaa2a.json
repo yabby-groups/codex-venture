@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-02",
+  "categories": [
+    [
+      "流式音频生成",
+      "Streaming Audio Generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-8ed5b4655ac38804f39b1a2965151ebc173a767302915910949c9a6ad33eaa2a",
+  "identity": "github-skill:1135891523:.github/skills/podcast-generation/SKILL.md",
+  "name": "podcast-generation",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/podcast-generation/SKILL.md",
+  "sourcePath": ".github/skills/podcast-generation/SKILL.md",
+  "sourceSignature": "2e59be578d1ef217f1ee3edbbb2b200acc890912550a81cc30ea7fc55340151e",
+  "summary": [
+    "发布方的快速入门指南演示如何用 Azure OpenAI GPT Realtime Mini 将文本生成播客式旁白。需要配置 Azure OpenAI Realtime API 密钥和端点，再通过 WebSocket 发送文本提示，在生成旁白的过程中接收 PCM 音频片段和转录文本。",
+    "The publisher’s quick-start guide shows how to turn text into podcast-style narration with Azure OpenAI GPT Realtime Mini. Set an Azure OpenAI Realtime API key and endpoint, then send a text prompt over WebSocket to receive PCM audio chunks and a transcript as the narration is generated."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/podcast-generation/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-02"
+}
