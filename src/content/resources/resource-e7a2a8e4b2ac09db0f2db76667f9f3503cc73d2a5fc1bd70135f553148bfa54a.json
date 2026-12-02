@@ -1,0 +1,27 @@
+{
+  "addedAt": "2026-12-02",
+  "categories": [
+    [
+      "AI 辅助网站搭建",
+      "AI-Assisted Website Building"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-e7a2a8e4b2ac09db0f2db76667f9f3503cc73d2a5fc1bd70135f553148bfa54a",
+  "identity": "github:1411516055",
+  "name": "aladin002dz/workshop-practical-ai",
+  "repository": "https://github.com/aladin002dz/workshop-practical-ai",
+  "repositoryId": "1411516055",
+  "site": "https://github.com/aladin002dz/workshop-practical-ai",
+  "sourceSignature": "f8cce9356adebed070286761c456348bb9064c02e2bf777726088927dc414bd2",
+  "summary": [
+    "打开 Mahfoudh Arous 的互动工作坊幻灯片，跟着课程用 AI 规划、设计、搭建并发布个人网站。发布者提供阿拉伯语、法语和英语版本，学习者可选择熟悉的语言跟学。",
+    "Open Mahfoudh Arous’s interactive workshop slides to work through planning, designing, building, and publishing a personal website with AI. The publisher lists Arabic, French, and English versions so learners can follow the same workshop in their preferred language."
+  ],
+  "tested": false,
+  "type": "resources",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=13&per_page=30&q=topic%3Aai-education+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-02"
+}

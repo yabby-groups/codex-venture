@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-02",
+  "categories": [
+    [
+      "视频渲染与时间线导出",
+      "Video Rendering and Timeline Export"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-ce266395c24d9b089e48855bee562456b5c74b5efe7ba9c39a53072a3ae941dd",
+  "identity": "github-skill:1137388347:skills/remotion-render/SKILL.md",
+  "name": "remotion-render",
+  "repository": "https://github.com/remotion-dev/skills",
+  "repositoryId": "1137388347",
+  "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-render/SKILL.md",
+  "sourcePath": "skills/remotion-render/SKILL.md",
+  "sourceSignature": "98ff98ad778f0c9bbd4cfc5a1cb630383485d1718a572fb08df544616984c07d",
+  "summary": [
+    "用此技能将 Remotion 合成导出为视频、静帧图像或可继续编辑的 OpenTimelineIO 时间线。发布者的渲染指南要求使用 Remotion 自带的浏览器，包括使用 HtmlInCanvas 的合成，并由 Remotion 按需下载或更新浏览器。",
+    "Use this skill to export a Remotion composition as a video, a still image, or an editable OpenTimelineIO timeline for further editing. The publisher’s render guide specifies Remotion’s bundled browser, including for compositions that use HtmlInCanvas, and says to let Remotion download or update it as needed."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/remotion-dev/skills/blob/main/skills/remotion-render/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-02"
+}
