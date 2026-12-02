@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-02",
+  "categories": [
+    [
+      "视频项目搭建",
+      "Video project setup"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-faa92e46367b1d7251079f9c601a99854cfe020ccbb3322af6e5dc5c9ce33250",
+  "identity": "github-skill:1137388347:skills/remotion-create/SKILL.md",
+  "name": "remotion-create",
+  "repository": "https://github.com/remotion-dev/skills",
+  "repositoryId": "1137388347",
+  "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-create/SKILL.md",
+  "sourcePath": "skills/remotion-create/SKILL.md",
+  "sourceSignature": "fa271bafbd1dc055a610eb9bafb4bd71d497e699489e101a909dab8ab7098ef1",
+  "summary": [
+    "据技能摘录，可在现有 Remotion 项目中创建视频合成，也可先搭建新项目再创建合成。新建项目需要 Node.js、Git 和适合存放项目的工作目录。",
+    "The skill excerpt covers creating a Remotion composition in an existing project or scaffolding a new project first. For a new project, it calls for Node.js, Git, and a suitable working folder."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/remotion-dev/skills/blob/main/skills/remotion-create/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-02"
+}
