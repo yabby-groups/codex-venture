@@ -2,7 +2,7 @@
   "addedAt": "2026-11-29",
   "categories": [
     [
-      "AI 代码修改审查",
+      "AI 代码变更审查",
       "AI code edit review"
     ]
   ],
@@ -15,16 +15,18 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/lntvan166/claudegate",
-  "sourceSignature": "d28d35bfbb912f1d1fa46a865fd2e3f5b2efff113949cd8b442f1a36bd5f2791",
+  "sourceSignature": "ee483a44cecf3a9f69530f996481fd40dc3a337fcea6efa2d5d8e0c3ee86118c",
   "summary": [
-    "从 Open VSX 安装 Claude Gate，即可在编辑器的差异面板中逐项接受或拒绝 Claude Code 的修改。发布方称，PreToolUse 钩子可捕获终端 CLI 和编辑器内扩展发起的修改。用于其他代理的可选文件监视功能默认关闭。 https://open-vsx.org/extension/lntvan166/claudegate",
-    "Install Claude Gate from Open VSX to accept or reject individual Claude Code edits in the editor’s diff panel. The publisher says its PreToolUse hook captures edits from both the terminal CLI and the in-editor extension. The optional file watcher for other agents is off by default. https://open-vsx.org/extension/lntvan166/claudegate"
+    "从 Open VSX 安装 Claude Gate，即可在差异面板中审查 Claude Code 的文件变更，逐项接受或拒绝修改。据发布者说明，PreToolUse 钩子可捕获终端 CLI 和编辑器扩展发起的修改。用于其他智能体的可选文件监视功能默认关闭。 https://open-vsx.org/extension/lntvan166/claudegate",
+    "Install Claude Gate from Open VSX to review Claude Code file changes in a diff panel and accept or reject each edit. The publisher says its PreToolUse hook captures edits from both the terminal CLI and the editor extension. The optional file watcher for other agents is off by default. https://open-vsx.org/extension/lntvan166/claudegate"
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-02",
   "verificationSources": [
-    "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25"
+    "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=2025&query=AI+assistant&size=25"
   ],
-  "verifiedAt": "2026-11-29",
-  "version": "1.16.1"
+  "verifiedAt": "2026-12-02",
+  "version": "1.18.0"
 }
