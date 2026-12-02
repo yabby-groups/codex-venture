@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-02",
+  "categories": [
+    [
+      "声明式智能体开发",
+      "Declarative Agent Development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-8e9c137fa0c389748f0623e05e334f84d5d3f535237b5675f8f795496e99ebc5",
+  "identity": "github-skill:1135891523:.github/plugins/microsoft-365-agents-toolkit/skills/declarative-agent-developer/SKILL.md",
+  "name": "declarative-agent-developer",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/declarative-agent-developer/SKILL.md",
+  "sourcePath": ".github/plugins/microsoft-365-agents-toolkit/skills/declarative-agent-developer/SKILL.md",
+  "sourceSignature": "033f38cceba7bdf77b81ea99e0c806965e7bc1585009cfc39432cbef5bd35bad",
+  "summary": [
+    "用这个技能为 Microsoft 365 Copilot 或 Teams 的声明式智能体添加多语言支持。发布者介绍了如何从 `declarativeAgent.json` 入手，生成带本地化标记的可复用清单和独立语言文件。先检查清单版本。发布者注明，`sensitivity_label`、`worker_agents` 和 `EmbeddedKnowledge` 仅适用于 v1.6。",
+    "Use this skill to localize a declarative agent for Microsoft 365 Copilot or Teams. The publisher describes using `declarativeAgent.json` as the starting point and producing reusable manifests with localization tokens and separate language files. Check the manifest version first. The publisher lists `sensitivity_label`, `worker_agents`, and `EmbeddedKnowledge` as v1.6-only features."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/declarative-agent-developer/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-02"
+}

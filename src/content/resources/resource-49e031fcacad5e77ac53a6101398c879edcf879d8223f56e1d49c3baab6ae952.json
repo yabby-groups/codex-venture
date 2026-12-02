@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-02",
+  "categories": [
+    [
+      "泰语语音识别",
+      "Thai Speech Recognition"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-49e031fcacad5e77ac53a6101398c879edcf879d8223f56e1d49c3baab6ae952",
+  "identity": "hf:airesearch/wav2vec2-large-xlsr-53-th",
+  "name": "airesearch/wav2vec2-large-xlsr-53-th",
+  "site": "https://huggingface.co/airesearch/wav2vec2-large-xlsr-53-th",
+  "sourceSignature": "cf202a40f05ebc1adfe59b7e9ad7527f325720f6adc159128245667e421c1ae6",
+  "summary": [
+    "用这个 Hugging Face 模型检查点将泰语音频转写为文本。模型卡从使用 `Wav2Vec2Processor.from_pretrained` 加载该检查点的处理器讲起。卡片列出的 Common Voice 7 结果仅衡量分词，无法据此判断端到端转写准确率。",
+    "Use this Hugging Face checkpoint to transcribe Thai audio. The model card starts by loading the checkpoint’s processor with `Wav2Vec2Processor.from_pretrained`. It reports tokenization-only results on Common Voice 7, so the figures do not establish end-to-end transcription accuracy."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/airesearch/wav2vec2-large-xlsr-53-th/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTA2ODU4MywiX2lkIjp7IiRndCI6IjY5ZWVjN2Y2NjA1Y2Q4MTdkY2MwMmMxMCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjEwNjg1ODN9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0ozQ3VnSWFDU0VBQUFBQUowNHdRUm9PV2d4cDdzZjJZRnpZRjl6QUxCQWlEbG9NYWU3SDltQmMyQmZjd0N3USJ9&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6OTU2MjkzLCJfaWQiOnsiJGd0IjoiNjIxZmZkYzEzNjQ2OGQ3MDlmMTdjZGJjIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6OTU2MjkzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNQKzAwZ0lhQ1NFQUFBQUFDaTh0UVJvT1dneGlILzNCTmthTmNKOFh6YndpRGxvTVloLzl3VFpHalhDZkY4MjgifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-02"
+}
