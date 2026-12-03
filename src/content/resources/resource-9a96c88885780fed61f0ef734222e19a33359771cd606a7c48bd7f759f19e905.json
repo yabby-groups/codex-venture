@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "机器学习工作区配置",
+      "ML workspace setup"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-9a96c88885780fed61f0ef734222e19a33359771cd606a7c48bd7f759f19e905",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-ai-ml-py/SKILL.md",
+  "name": "azure-ai-ml-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-ml-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-ai-ml-py/SKILL.md",
+  "sourceSignature": "f0e3fc819db90f60cc677ff1b0d6beb5388c08fc5edb2cdbab11acd904dde4a5",
+  "summary": [
+    "微软的 Python 示例演示如何安装 `azure-ai-ml`，并为现有工作区初始化 Azure Machine Learning SDK v2 的 `MLClient`。示例复用当前目录或上级目录中的 `config.json`，因此无需在脚本中硬编码工作区设置。运行示例需要 `DefaultAzureCredential` 可用的 Azure 凭据。",
+    "Microsoft’s Python example shows how to install `azure-ai-ml` and initialize an Azure Machine Learning SDK v2 `MLClient` for an existing workspace. It reuses a `config.json` in the current or a parent directory, so scripts needn’t hard-code workspace settings. The example requires Azure credentials that `DefaultAzureCredential` can use."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-ml-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
