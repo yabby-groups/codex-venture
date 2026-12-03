@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "本地文本生成",
+      "Local text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-4bb031ed0f9441d2768d35d8a44f0163569758c09df133a0621dbb43792ac9fd",
+  "identity": "hf:ukisai/swift-1.5-qwen3.8-27b-gsq-rco-gguf",
+  "name": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+  "site": "https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+  "sourceSignature": "70b55a7881ae483c2ecba32ddfcd7ae98380300c5fc53deddd44fb82e00fe24e",
+  "summary": [
+    "在本地运行量化的 270 亿参数文本生成模型。发布者提供可通过 Hugging Face CLI 下载的 IQ3_XXS GGUF 文件，并要求使用支持 Qwen3.8 的 llama.cpp 版本。仓库处于私有状态期间，下载需要获准访问的 Hugging Face 账号。",
+    "Run a quantized 27B text-generation model locally. The publisher provides an IQ3_XXS GGUF file to download with the Hugging Face CLI and specifies a llama.cpp build with Qwen3.8 support. While the repository is private, downloads require an authorized Hugging Face account."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTg4MzY3OCwiX2lkIjp7IiRndCI6IjZhM2NiNGVkYjllZjcwOTRjMGM4MGQzNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjE4ODM2Nzh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0lEdHNBSWFDU0VBQUFBQUhyNDhRUm9PV2d4cVBMVHR1ZTl3bE1ESURUVWlEbG9NYWp5MDdibnZjSlRBeUEwMSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTgwNzY1NSwiX2lkIjp7IiRndCI6IjZhM2NiNGVkYjllZjcwOTRjMGM4MGQzNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjE4MDc2NTV9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ051dnhBSWFDU0VBQUFBQUo1VTdRUm9PV2d4cVBMVHR1ZTl3bE1ESURUVWlEbG9NYWp5MDdibnZjSlRBeUEwMSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
