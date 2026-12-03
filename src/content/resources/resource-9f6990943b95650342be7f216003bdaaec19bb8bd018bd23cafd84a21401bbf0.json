@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-04",
+  "categories": [
+    [
+      "Python 应用部署",
+      "Python application deployment"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-9f6990943b95650342be7f216003bdaaec19bb8bd018bd23cafd84a21401bbf0",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/python-appservice-deploy/SKILL.md",
+  "name": "python-appservice-deploy",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/python-appservice-deploy/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/python-appservice-deploy/SKILL.md",
+  "sourceSignature": "d059e1eb734dd34b8975a17e69c601041025b2a8566ed12ad6b0408577eda4e5",
+  "summary": [
+    "微软的这项技能可将 Flask、Django 或 FastAPI 应用代码部署到 Linux 版 Azure App Service，并在资源组、App Service 计划或 Web 应用缺失时创建它们。文档中的配置使用 P0v3 和 Python 3.14。虚拟网络、Key Vault、数据库和基础设施即代码由单独的 azure-prepare 技能处理。",
+    "Microsoft’s deployment skill takes Flask, Django, or FastAPI application code and deploys it to Azure App Service on Linux. It creates the resource group, App Service plan, and web app if they’re missing. The documented configuration uses P0v3 and Python 3.14. VNet, Key Vault, databases, and infrastructure as code are handled by the separate azure-prepare skill."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/python-appservice-deploy/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-04"
+}
