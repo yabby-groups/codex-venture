@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "Azure 故障初步排查",
+      "Azure incident triage"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-983329b38eb8f60a93afcdafdfecec2797f6a846bf339799c4312848635d474e",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
+  "name": "azure-diagnostics",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
+  "sourceSignature": "83494b7793ae5bbd61a4244abfc4971780d9f99144c41940e183df114a8b440b",
+  "summary": [
+    "微软的 Azure Diagnostics 技能提供了一套可重复执行的生产故障初查步骤。用 Azure CLI 按资源 ID 查看受影响资源的配置和预配元数据，再查看其资源组最近的 20 条活动日志事件。无法实时访问 Azure 时，排查仅限于已有证据。",
+    "Microsoft’s Azure Diagnostics skill provides a repeatable starting point for production triage. Use Azure CLI to inspect an affected resource’s configuration and provisioning metadata by resource ID, then check the 20 most recent activity log events for its resource group. Without live Azure access, triage is limited to the evidence already available."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
