@@ -2,8 +2,8 @@
   "addedAt": "2026-11-29",
   "categories": [
     [
-      "AI 用量监控",
-      "AI usage monitoring"
+      "Claude 用量监控",
+      "Claude usage monitoring"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,16 +15,18 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter",
-  "sourceSignature": "62ef141ef845432ac38fa90705596a964c8cee4120651e1a58fb229c1f319b03",
+  "sourceSignature": "70f7703999b64d9241974f486c4e69912a43c37315eeda5c511dcf0adf5ca02e",
   "summary": [
-    "从 Open VSX 安装这款非官方扩展后，可在编辑器状态栏查看 Claude 的会话用量、每周用量和各模型用量。发布者称，扩展从 Anthropic API 读取数据，并在数据过期时标明距上次读取的时间。扩展需要本机已有 Claude Code OAuth 令牌，仅登录编辑器自带的 AI 功能无法满足此要求。https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter",
-    "Install this unofficial extension from Open VSX to see Claude session, weekly, and per-model usage in the editor’s status bar. The publisher says it reads Anthropic’s API and labels stale readings with their age. It requires a Claude Code OAuth token on the machine. Signing in to the editor’s own AI feature is insufficient. https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter"
+    "据发布者介绍，这款非官方扩展通过 Anthropic API 在编辑器状态栏显示 Claude 的会话用量、每周用量和各模型用量。读数过期时会标明距上次更新的时间。可从 Open VSX 安装。扩展需要本机已有 Claude Code OAuth 令牌，仅登录编辑器自带的 AI 功能不会生成该令牌。https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter",
+    "The publisher says this unofficial extension shows Claude session, weekly, and per-model usage in the editor status bar using Anthropic’s API. Stale readings show how old they are. Install from Open VSX. The extension requires a Claude Code OAuth token on the machine, which an editor’s own AI sign-in does not create. https://open-vsx.org/extension/shivakrishnakokkula/claude-usage-meter"
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-03",
   "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=2425&query=language+model&size=25",
     "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25"
   ],
-  "verifiedAt": "2026-11-29",
-  "version": "0.4.44"
+  "verifiedAt": "2026-12-03",
+  "version": "0.4.46"
 }

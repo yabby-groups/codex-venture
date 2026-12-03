@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "深色仪表盘样式设计",
+      "Dark dashboard styling"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-95ff52f4cfe748db4fa70d1242459a64a33aef0b60443c9daa1902b552677227",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/frontend-ui-dark-ts/SKILL.md",
+  "name": "frontend-ui-dark-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/frontend-ui-dark-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/frontend-ui-dark-ts/SKILL.md",
+  "sourceSignature": "c54bb01ee884db6608d83a3e161b699c887436e0169a643fa53cfc7fa5762573",
+  "summary": [
+    "可参考发布者提供的 HTML 入口、Tailwind 和 PostCSS 配置示例，为 React 仪表盘搭建深色样式。配色表将界面用途对应到可复用的样式类，例如为主要操作使用品牌紫色。文档中的方案使用 Tailwind CSS 编写样式，并使用 Framer Motion 实现动画。",
+    "Use the publisher’s HTML entry-point, Tailwind, and PostCSS examples as a starting point for styling a dark React dashboard. The color table maps interface roles to reusable classes, including brand purple for primary actions. The documented setup uses Tailwind CSS for styling and Framer Motion for animation."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/frontend-ui-dark-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
