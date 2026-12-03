@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "缺陷报告起草",
+      "Bug report drafting"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-9535ef1f2c07680dc38daf3c68a3e2f7f9171c3c9ed2086a231ae760d2b5feda",
+  "identity": "github-skill:1135891523:.github/skills/github-issue-creator/SKILL.md",
+  "name": "github-issue-creator",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/github-issue-creator/SKILL.md",
+  "sourcePath": ".github/skills/github-issue-creator/SKILL.md",
+  "sourceSignature": "010735a0d84b32349c7a420a4c45ef6d35e4bb461b7dfc0c2ea16c1d7b255d0e",
+  "summary": [
+    "使用该技能的议题模板，将零散笔记、错误日志或口述的故障描述整理为 GitHub 风格的 Markdown。发布者也将截图和 GIF 列为支持的视觉证据。生成的是可粘贴到 GitHub 议题中的草稿。",
+    "Turn rough notes, error logs, or dictated bug descriptions into GitHub-flavored Markdown using the skill’s issue template. The publisher also lists screenshots and GIFs as supported visual evidence. The output is a draft you can paste into a GitHub issue."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/github-issue-creator/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
