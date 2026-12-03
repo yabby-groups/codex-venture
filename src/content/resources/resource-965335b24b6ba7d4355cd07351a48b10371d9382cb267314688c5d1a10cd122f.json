@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "云存储集成",
+      "Cloud Storage Integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-965335b24b6ba7d4355cd07351a48b10371d9382cb267314688c5d1a10cd122f",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-storage-blob-ts/SKILL.md",
+  "name": "azure-storage-blob-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-blob-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-storage-blob-ts/SKILL.md",
+  "sourceSignature": "6a72cdd1db0f820a69ee4c03127231dfdcb950bb82025a40831c0ea9a45318e3",
+  "summary": [
+    "用此技能编写 JavaScript 或 TypeScript 代码，上传、下载或列出 Azure Blob。据发布者介绍，该技能涵盖流式传输和 SAS 令牌，入门说明要求通过 npm 安装 @azure/storage-blob 和 @azure/identity。",
+    "Use this skill to write JavaScript or TypeScript code that uploads, downloads, or lists Azure blobs. The publisher lists support for streaming and SAS tokens, and the setup instructions call for installing both @azure/storage-blob and @azure/identity with npm."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-blob-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
