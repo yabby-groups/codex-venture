@@ -1,0 +1,27 @@
+{
+  "addedAt": "2026-12-04",
+  "categories": [
+    [
+      "多智能体任务编排",
+      "Multi-agent task orchestration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-da454a78e77328ac7bbd54ef9f60e60059c7d6ffd6bd6bc422efcce19912e048",
+  "identity": "github:1021996426",
+  "name": "deniskropp/t20",
+  "repository": "https://github.com/deniskropp/t20",
+  "repositoryId": "1021996426",
+  "site": "https://github.com/deniskropp/t20",
+  "sourceSignature": "ad84fc17e26f4f26b61c3f1076e56c568ab390e6ea60be962d03fdd009797fa6",
+  "summary": [
+    "据发布者介绍，可用 `t20-cli \"goal string\"` 输入文本目标。T20 会制定计划、将任务分派给 Gemini 系列智能体，并记录会话日志，供事后查看任务分派过程。",
+    "The publisher says to pass a goal as text to `t20-cli \"goal string\"`. T20 plans the work, delegates tasks to Gemini-family agents, and records session logs so you can review how the work was delegated."
+  ],
+  "tested": false,
+  "type": "workflows",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=6&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-04"
+}
