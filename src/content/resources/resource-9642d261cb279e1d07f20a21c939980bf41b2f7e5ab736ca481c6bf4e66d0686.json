@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "数据库集成",
+      "Database integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-9642d261cb279e1d07f20a21c939980bf41b2f7e5ab736ca481c6bf4e66d0686",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-rust/skills/azure-cosmos-rust/SKILL.md",
+  "name": "azure-cosmos-rust",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-cosmos-rust/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-rust/skills/azure-cosmos-rust/SKILL.md",
+  "sourceSignature": "cc40cc81dfee08445d23ab5492fb6bce4d61000ad231e6a0ac377e6ae3d223ed",
+  "summary": [
+    "微软的这项技能介绍如何用 Rust 对文档进行增删查改，以及如何操作容器。适用范围限于 Azure Cosmos DB 的 NoSQL API。指南从运行 `cargo add azure_data_cosmos azure_identity serde serde_json tokio` 开始。",
+    "Microsoft’s skill covers creating, reading, updating, and deleting documents and working with containers in Rust. Its scope is the Azure Cosmos DB NoSQL API. The guide starts with `cargo add azure_data_cosmos azure_identity serde serde_json tokio`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-cosmos-rust/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
