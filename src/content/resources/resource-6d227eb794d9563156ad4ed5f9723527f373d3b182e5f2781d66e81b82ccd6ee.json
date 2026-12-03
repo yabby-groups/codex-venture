@@ -2,8 +2,8 @@
   "addedAt": "2026-11-27",
   "categories": [
     [
-      "AI 用量监控",
-      "AI Usage Monitoring"
+      "AI 编程用量监控",
+      "AI Coding Usage Monitoring"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,16 +15,17 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/smith89k/claude-swap-status",
-  "sourceSignature": "e011b7cc2690a8ce523a17ba3a23c6d1a5cbb1f3c33df4c0e9a0ee050a35a576",
+  "sourceSignature": "68c1de848c69c9d8d0747a4fefefa32329a2035ab9e9f8ae594ce4e38a819c04",
   "summary": [
-    "据发布者介绍，这款扩展借助 claude-swap 在状态栏显示 Claude Code 用量。",
-    "The publisher describes a status bar extension that uses claude-swap to display Claude Code usage."
+    "据发布者介绍，Claude Swap Status 是一款非官方扩展，可在编辑器状态栏中显示 Claude Code 用量，方便随时查看。可从 Open VSX 安装，运行依赖 claude-swap。https://open-vsx.org/extension/smith89k/claude-swap-status",
+    "The publisher describes Claude Swap Status as an unofficial extension that displays Claude Code usage in the editor’s status bar for at-a-glance monitoring. Install it from Open VSX. It requires claude-swap to work. https://open-vsx.org/extension/smith89k/claude-swap-status"
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-04",
   "verificationSources": [
     "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25"
   ],
-  "verifiedAt": "2026-11-27",
-  "version": "0.2.2"
+  "verifiedAt": "2026-12-04",
+  "version": "1.2.0"
 }
