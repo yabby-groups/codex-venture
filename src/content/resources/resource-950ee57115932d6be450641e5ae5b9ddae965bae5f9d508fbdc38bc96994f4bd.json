@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "云日志查询",
+      "Cloud log queries"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-950ee57115932d6be450641e5ae5b9ddae965bae5f9d508fbdc38bc96994f4bd",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-monitor-query-py/SKILL.md",
+  "name": "azure-monitor-query-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-query-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-monitor-query-py/SKILL.md",
+  "sourceSignature": "d2930a23522a016efd39dc5f2f672f01f9d9c4b049469bf050fa44bfb403599d",
+  "summary": [
+    "这份指南演示如何用 pip 安装 `azure-monitor-query`，并用 Python 查询 Azure Log Analytics 工作区。示例接收工作区 ID 和查询语句，检索 24 小时内的日志。查询可能只返回部分结果，应先检查返回状态，再判断结果是否完整。",
+    "The guide shows how to install `azure-monitor-query` with pip and use Python to run a query against an Azure Log Analytics workspace. The example takes a workspace ID and a query and searches a 24-hour window. Check the returned status before treating the results as complete, since the query can return partial results."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-query-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
