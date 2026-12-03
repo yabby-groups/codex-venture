@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-03",
+  "categories": [
+    [
+      "编程代理仓库指南",
+      "Repository instructions for coding agents"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-99c41bb92f5428d666ae12b12578ac3f5143ac92748774b372af1b532d845ed1",
+  "identity": "github-skill:1135891523:.github/plugins/deep-wiki/skills/wiki-agents-md/SKILL.md",
+  "name": "wiki-agents-md",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-agents-md/SKILL.md",
+  "sourcePath": ".github/plugins/deep-wiki/skills/wiki-agents-md/SKILL.md",
+  "sourceSignature": "1ef8c716e6a3ccc6e3f53289e3006d1f85589a7e3e80fe1349df6e23281e16c1",
+  "summary": [
+    "据发布者介绍，此技能读取 package.json、Makefile 或 Justfile 等配置文件，依据其中的实际命令为编程代理生成目录级 AGENTS.md，记录构建与测试命令、代码风格、项目结构和操作边界。它仅在尚无 AGENTS.md 的目录中生成文件。",
+    "The publisher describes a skill that reads configuration files such as package.json, Makefile, or Justfile and uses the commands it finds to draft folder-level AGENTS.md files for coding agents. The files document build and test commands, code style, project structure, and operating boundaries. The skill only generates files in folders that lack an AGENTS.md."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-agents-md/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-03"
+}
