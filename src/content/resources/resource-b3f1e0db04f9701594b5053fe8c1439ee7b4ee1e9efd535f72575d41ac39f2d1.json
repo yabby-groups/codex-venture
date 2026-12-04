@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "Python 身份验证",
+      "Python authentication"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-b3f1e0db04f9701594b5053fe8c1439ee7b4ee1e9efd535f72575d41ac39f2d1",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-identity-py/SKILL.md",
+  "name": "azure-identity-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-identity-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-identity-py/SKILL.md",
+  "sourceSignature": "44c350260b5b7aa88a2c9ffed9084c557229d3265d622a17cbcf256c9840c3a2",
+  "summary": [
+    "微软的指南演示如何在 Python 中配置 Microsoft Entra ID 身份验证。先运行 `pip install azure-identity`，再参照示例为 Azure 托管的工作负载选择托管标识，或使用租户 ID 和客户端 ID 配置工作负载标识。将 `DefaultAzureCredential` 的 `require_envvar` 设为 `True` 时，必须设置 `AZURE_TOKEN_CREDENTIALS` 环境变量。",
+    "Microsoft’s guide shows how to configure Microsoft Entra ID authentication in Python. Start with `pip install azure-identity`. Use the examples to choose managed identity for Azure-hosted workloads or configure workload identity with tenant and client IDs. Setting `require_envvar=True` on `DefaultAzureCredential` makes `AZURE_TOKEN_CREDENTIALS` mandatory."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-identity-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}
