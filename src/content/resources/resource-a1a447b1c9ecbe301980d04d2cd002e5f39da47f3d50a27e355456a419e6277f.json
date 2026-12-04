@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-04",
+  "categories": [
+    [
+      "实时语音应用开发",
+      "Real-time voice app development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-a1a447b1c9ecbe301980d04d2cd002e5f39da47f3d50a27e355456a419e6277f",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-ai-voicelive-ts/SKILL.md",
+  "name": "azure-ai-voicelive-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-voicelive-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-ai-voicelive-ts/SKILL.md",
+  "sourceSignature": "9ff6413acfa3e12307eba9c21a73c1583324ca3ab456f5cb68cc48d2cdbd60f7",
+  "summary": [
+    "参考微软的 JavaScript 和 TypeScript 指南，为 Node.js 或浏览器中的语音应用接入双向 WebSocket 音频。指南从 `npm install @azure/ai-voicelive @azure/identity` 开始，并展示如何更新实时会话。浏览器端构建需要 Vite 或 webpack 等打包工具。",
+    "Use Microsoft’s JavaScript and TypeScript guide to add two-way WebSocket audio to voice apps in Node.js or the browser. The guide starts with `npm install @azure/ai-voicelive @azure/identity` and shows how to update a live session. Browser builds require a bundler such as Vite or webpack."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-voicelive-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-04"
+}

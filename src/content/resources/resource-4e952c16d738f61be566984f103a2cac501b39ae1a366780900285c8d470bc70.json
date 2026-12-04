@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-04",
+  "categories": [
+    [
+      "多模态模型部署",
+      "Multimodal model serving"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-4e952c16d738f61be566984f103a2cac501b39ae1a366780900285c8d470bc70",
+  "identity": "hf:nicosuter/qwen3.8-27b-awq",
+  "name": "nicosuter/Qwen3.8-27B-AWQ",
+  "site": "https://huggingface.co/nicosuter/Qwen3.8-27B-AWQ",
+  "sourceSignature": "948708ec9cfcaa975059d163a2bc0d44cebcc7e3b5ce64f9ae69c53512d5d5fa",
+  "summary": [
+    "部署经 AWQ 量化的 Qwen3.8-27B，接收图像和文本输入并生成文本。模型卡展示了如何将 nicosuter/Qwen3.8-27B-AWQ 传给 `vllm serve`。发布者表示，长上下文仅经过合成测试，其中一项测试因区分能力不足而被排除。",
+    "Serve an AWQ-quantized Qwen3.8-27B for image and text inputs with text output. The model card shows how to pass nicosuter/Qwen3.8-27B-AWQ to `vllm serve`. The publisher reports synthetic-only long-context testing and says it dropped one test from consideration because it was too weak."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTc1MTExLCJfaWQiOnsiJGd0IjoiNmE2N2RjYzgyMDcxODM5MzQ3MDQ0MDRmIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTc1MTExfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNMbjN5UUlhQ1NFQUFBQUFEbzBoUVJvT1dneHFaOXpJSUhHRGswY0VRRThpRGxvTWFtZmN5Q0J4ZzVOSEJFQlAifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NjM3MDE2LCJfaWQiOnsiJGd0IjoiNmFlODk1OGFhZjFkZDc2OTRlOTIwZjUzIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NjM3MDE2fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNMTG56UUlhQ1NFQUFBQUFzSEFqUVJvT1dneHE2SldLcngzWGFVNlNEMU1pRGxvTWF1aVZpcThkMTJsT2tnOVQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/nicosuter/Qwen3.8-27B-AWQ/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-04"
+}
