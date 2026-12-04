@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "云部署就绪评估",
+      "Cloud deployment readiness"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-acd13788a016f0f6865cb47649de252e6edb1e89acc1b29aaac189418a34d681",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md",
+  "name": "azure-app-onboard-prereq",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md",
+  "sourceSignature": "30fd97fc1b59f79b173310ad3588caf4f65d669be57d3cde597f3788cd4c6506",
+  "summary": [
+    "让该技能评估源代码仓库是否具备部署到 Azure 的条件。据 Microsoft 介绍，它会检查构建状况、应用完整性以及技术栈和依赖项的兼容性，并为每个组件给出 PASS、WARN 或 FAIL 判定，供基础设施规划前参考。",
+    "Ask the skill to evaluate a source repository for Azure deployment readiness. Microsoft describes checks for build health, application completeness, and stack and dependency compatibility, with a PASS, WARN, or FAIL verdict for each component. The verdicts are intended for use before infrastructure planning."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}
