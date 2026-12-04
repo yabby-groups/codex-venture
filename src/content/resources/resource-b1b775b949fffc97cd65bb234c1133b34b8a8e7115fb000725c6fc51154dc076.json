@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "图像分析与文字识别",
+      "Image Analysis and OCR"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-b1b775b949fffc97cd65bb234c1133b34b8a8e7115fb000725c6fc51154dc076",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-ai-vision-imageanalysis-py/SKILL.md",
+  "name": "azure-ai-vision-imageanalysis-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-vision-imageanalysis-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-ai-vision-imageanalysis-py/SKILL.md",
+  "sourceSignature": "a515bad6c23652d3507d3179c59de1e41fe254da15234381d650e4e6aebf2c21",
+  "summary": [
+    "微软的指南给出了 Azure AI Vision Python SDK 的安装命令 `pip install azure-ai-vision-imageanalysis`。该 SDK 在同一接口中提供文字识别（OCR）、图像描述和物体检测。指南列出的文件大小上限为 20 MB，图像尺寸范围为 50 × 50 至 16,000 × 16,000 像素。",
+    "Microsoft’s guide shows how to install the Azure AI Vision Python SDK with `pip install azure-ai-vision-imageanalysis`. The SDK combines OCR, image captioning, and object detection in one interface. The guide lists a 20 MB file limit and image dimensions of 50 × 50 to 16,000 × 16,000 pixels."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-vision-imageanalysis-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}
