@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-04",
+  "categories": [
+    [
+      "实时语音应用开发",
+      "Real-time voice app development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-ab3c0dcaa5d2fed99b761fdca6cc691f529cc35383553fe660a8861a63c3d83c",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md",
+  "name": "azure-ai-voicelive-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md",
+  "sourceSignature": "fc5d1fcd504cb7abc2dc9722259eb7fddbccc98e54c1236fdd7592a85f1e43f4",
+  "summary": [
+    "微软的 Python 指南列出了所需安装的依赖，并展示了在何处配置 Azure AI Voice Live 会话，以通过 WebSocket 双向传输音频，并借助服务端语音活动检测判断对话轮次。摘录从已建立的连接开始，且未给出完整的会话配置。",
+    "Microsoft’s Python guide shows which packages to install and where to configure an Azure AI Voice Live session for two-way audio over WebSockets, with server-side voice activity detection to help detect turns. The excerpt starts from an existing connection and ends before the session configuration is complete."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-04"
+}
