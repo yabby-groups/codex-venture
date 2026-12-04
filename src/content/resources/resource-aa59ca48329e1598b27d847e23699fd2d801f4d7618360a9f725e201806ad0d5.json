@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-04",
+  "categories": [
+    [
+      "Windows 调试日志采集",
+      "Windows Debug Logging"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-aa59ca48329e1598b27d847e23699fd2d801f4d7618360a9f725e201806ad0d5",
+  "identity": "github-skill:1135891523:.github/skills/debugview/SKILL.md",
+  "name": "debugview",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/debugview/SKILL.md",
+  "sourcePath": ".github/skills/debugview/SKILL.md",
+  "sourceSignature": "a664487e0d14f5db44321f2eb4f140513c1188ffe81f77b9d1b2fef1f630737d",
+  "summary": [
+    "该技能指南介绍如何用 DbgViewCli 从命令行采集 Windows 调试输出，支持限时采集纯文本，便于在脚本中排查问题，也可按进程 ID 或名称筛选。可通过 PATH 或完整路径运行 dbgviewcli.exe。采集内核调试输出和启用启动日志需要管理员权限。",
+    "The skill guide shows how to use DbgViewCli to capture Windows debug output from the command line, with bounded text capture for scripted troubleshooting and filters by process ID or name. Run dbgviewcli.exe from PATH or by its full path. Kernel capture and boot logging require administrator privileges."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/debugview/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-04"
+}
