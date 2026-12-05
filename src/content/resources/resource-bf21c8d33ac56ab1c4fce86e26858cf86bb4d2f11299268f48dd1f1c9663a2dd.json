@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "实时消息开发",
+      "Real-time messaging development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-bf21c8d33ac56ab1c4fce86e26858cf86bb4d2f11299268f48dd1f1c9663a2dd",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-messaging-webpubsubservice-py/SKILL.md",
+  "name": "azure-messaging-webpubsubservice-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-messaging-webpubsubservice-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-messaging-webpubsubservice-py/SKILL.md",
+  "sourceSignature": "b5cb0df58a345fd92bc2433c30156826345b16a70eab086fe6c4fe5a8cf20531",
+  "summary": [
+    "微软的示例展示了如何签发客户端访问令牌，以及如何授予、撤销或检查某个 WebSocket 连接加入和离开群组的权限。先运行 `pip install azure-messaging-webpubsubservice`。这些示例使用 Azure Web PubSub 的服务端 Python SDK。",
+    "Microsoft’s examples show how to issue client access tokens and grant, revoke, or check a connection’s permission to join and leave WebSocket groups. Start with `pip install azure-messaging-webpubsubservice`. The examples use Azure Web PubSub’s server-side Python SDK."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-messaging-webpubsubservice-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}
