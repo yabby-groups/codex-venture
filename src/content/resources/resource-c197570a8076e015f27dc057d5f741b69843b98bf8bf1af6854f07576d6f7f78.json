@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "云部署规划",
+      "Cloud deployment planning"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-c197570a8076e015f27dc057d5f741b69843b98bf8bf1af6854f07576d6f7f78",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/azure-quotas/SKILL.md",
+  "name": "azure-quotas",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-quotas/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/azure-quotas/SKILL.md",
+  "sourceSignature": "eed53ecb275dd917aee22a3b86e87ee9ab900ca89fcf72058faed328a0f841e6",
+  "summary": [
+    "微软的 azure-quotas 技能演示了如何在规划部署时，通过 Azure CLI 的 `az quota show` 查询指定虚拟机系列的配额上限。查询结果仅适用于指定订阅和区域，因此需要逐一查询候选区域。",
+    "Microsoft’s azure-quotas skill shows how to look up a VM family’s quota limit with Azure CLI’s `az quota show` when planning a deployment. The lookup is scoped to a specific subscription and region, so check each region you’re considering."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-quotas/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}
