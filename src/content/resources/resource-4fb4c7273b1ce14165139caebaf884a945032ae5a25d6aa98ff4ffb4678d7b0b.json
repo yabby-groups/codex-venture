@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "三维形状原型制作",
+      "3D Shape Prototyping"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-4fb4c7273b1ce14165139caebaf884a945032ae5a25d6aa98ff4ffb4678d7b0b",
+  "identity": "hf:vast-ai/triposg-scribble",
+  "name": "VAST-AI/TripoSG-scribble",
+  "site": "https://huggingface.co/VAST-AI/TripoSG-scribble",
+  "sourceSignature": "0d8f27f98fa3e111c5016346e155a03276b1f3c46106fbbc7f14d928b335201f",
+  "summary": [
+    "据发布方介绍，TripoSG-scribble 可将草图和文字提示转换为三维形状原型。使用方法见 VAST-AI-Research/TripoSG 仓库中的指南。模型需要支持 CUDA 且显存超过 8 GB 的 GPU。",
+    "The publisher describes TripoSG-scribble as a model for turning a rough sketch and a text prompt into a 3D shape prototype. Follow the usage guide in the VAST-AI-Research/TripoSG repository. The model requires a CUDA-capable GPU with more than 8 GB of VRAM."
+  ],
+  "tags": [
+    "image-to-3d"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/VAST-AI/TripoSG-scribble/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjE5LCJfaWQiOnsiJGd0IjoiNmE2N2ZkMzljNzAxMTJlMjNlNjQwM2VlIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjE5fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNQaVB1QUlhQ1NFQUFBQUFBR0JyUUJvT1dneHFaLzA1eHdFUzRqNWtBKzRpRGxvTWFtZjlPY2NCRXVJK1pBUHUifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjM1LCJfaWQiOnsiJGd0IjoiNjk0MjY5M2RkMmUxYmMyYWU1NWZiMDNjIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjM1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLNkJwZ0lhQ1NFQUFBQUFBR0J0UUJvT1dneHBRbWs5MHVHOEt1VmZzRHdpRGxvTWFVSnBQZExodkNybFg3QTgifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-05"
+}
