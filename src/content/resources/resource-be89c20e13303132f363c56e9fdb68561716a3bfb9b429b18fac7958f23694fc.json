@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "图像分析 SDK 集成",
+      "Image Analysis SDK Integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-be89c20e13303132f363c56e9fdb68561716a3bfb9b429b18fac7958f23694fc",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-java/skills/azure-ai-vision-imageanalysis-java/SKILL.md",
+  "name": "azure-ai-vision-imageanalysis-java",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-vision-imageanalysis-java/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-java/skills/azure-ai-vision-imageanalysis-java/SKILL.md",
+  "sourceSignature": "630a301c39e3b8e3869acc8d6b5cb8c3d4e8a8b321dac0916c8e44fadc0d77f5",
+  "summary": [
+    "微软的这份 Java 技能指南提供 Maven 依赖 `com.azure:azure-ai-vision-imageanalysis`，可通过 Azure AI Vision 为 Java 应用添加 OCR、图像描述或物体检测。指南要求输入图像小于 20 MB，尺寸介于 50 × 50 和 16,000 × 16,000 像素之间。",
+    "Microsoft’s Java skill points to the Maven dependency `com.azure:azure-ai-vision-imageanalysis` for adding OCR, image captions, or object detection to a Java application through Azure AI Vision. The guide specifies that input images must be under 20 MB and between 50 × 50 and 16,000 × 16,000 pixels."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-vision-imageanalysis-java/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}
