@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "Wiki 文档迁移",
+      "Wiki documentation migration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-ba3d05626a21eef418dc847bf80b1541ccfe3df7ebd15c63658ff2fd090253b0",
+  "identity": "github-skill:1135891523:.github/plugins/deep-wiki/skills/wiki-ado-convert/SKILL.md",
+  "name": "wiki-ado-convert",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-ado-convert/SKILL.md",
+  "sourcePath": ".github/plugins/deep-wiki/skills/wiki-ado-convert/SKILL.md",
+  "sourceSignature": "32bf027f5f7befaee2831fb8ddc73c1dd41dee252eeb564c5456ed63981020f6",
+  "summary": [
+    "据技能文档介绍，可根据 VitePress 或 GitHub Flavored Markdown 的 Wiki 源文档生成可重复使用的 Node.js 脚本。用 Node.js 运行后，脚本会调整 Mermaid 语法、移除文档头部元数据并修正链接，以适配 Azure DevOps Wiki。转换后的副本写入 `dist/ado-wiki/`，原始文档可继续供现有站点使用。",
+    "The skill documentation describes generating a reusable Node.js script from VitePress or GitHub Flavored Markdown wiki sources. Run it with Node.js to adapt Mermaid syntax, remove front matter, and fix links for Azure DevOps Wiki. It writes converted copies to `dist/ado-wiki/`, keeping the original docs available for their existing site."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-ado-convert/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}

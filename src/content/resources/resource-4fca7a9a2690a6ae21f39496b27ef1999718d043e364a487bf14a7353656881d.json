@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "文本生成视频",
+      "Text-to-video generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-4fca7a9a2690a6ae21f39496b27ef1999718d043e364a487bf14a7353656881d",
+  "identity": "hf:h3-tiny/minimax-h3-tiny-comfyui",
+  "name": "H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+  "site": "https://huggingface.co/H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+  "sourceSignature": "813ee0a124c3f8a1c0a37401ad88250e04444ee1c6bcd150793ce4f08a6c1c45",
+  "summary": [
+    "据模型卡介绍，这套 MiniMax H3 衍生权重可在 ComfyUI 中根据文本生成视频。将模型文件放入 `ComfyUI/models/diffusion_models/`，并从 `Comfy-Org/MiniMax-H3` 另行获取所需的文本编码器和 VAE。模型卡注明，使用须遵守 MiniMax H3 社区许可，包括适用地域和可接受使用限制。",
+    "The model card describes MiniMax H3 derivative weights for generating video from text in ComfyUI. Place the model file in `ComfyUI/models/diffusion_models/` and obtain the required text encoder and VAEs separately from `Comfy-Org/MiniMax-H3`. The card states that use is subject to the MiniMax H3 Community License, including its territorial and acceptable-use restrictions."
+  ],
+  "tags": [
+    "text-to-video"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/H3-Tiny/MiniMax-H3-Tiny-ComfyUI/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTY2NTAsIl9pZCI6eyIkZ3QiOiI2ODA5ZjkxZjE0OWIyYTBiYTA4ZDI5MDAifX0seyJkb3dubG9hZHMiOnsiJGx0IjoxNjY1MH19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTkNDbEFJYUNTRUFBQUFBZ0VMUVFCb09XZ3hvQ2ZrZkZKc3FDNkNOS1FBaURsb01hQW41SHhTYktndWdqU2tBIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-05"
+}
