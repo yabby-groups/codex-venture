@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-05",
+  "categories": [
+    [
+      "云端浏览器测试",
+      "Cloud browser testing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-b797f884c6918a97f2a569f427bcc6ead4dbd41989e196db7bc8f7f7e85dd84f",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-microsoft-playwright-testing-ts/SKILL.md",
+  "name": "azure-microsoft-playwright-testing-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-microsoft-playwright-testing-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-microsoft-playwright-testing-ts/SKILL.md",
+  "sourceSignature": "ba95822c46bc4fb8995be2b23ef346a2dadbc9ae904124053738fbd5fa29a655",
+  "summary": [
+    "微软的 TypeScript 指南介绍如何通过 Azure Playwright Workspaces 在云端浏览器上批量运行 Playwright 测试，并将结果发布到 Azure 门户。运行 `npm init @azure/playwright@latest` 可生成服务配置。文档中的手动配置使用 Playwright Test `^1.47` 和 `@azure/identity`，服务默认通过 Microsoft Entra ID 进行身份验证。",
+    "Microsoft’s TypeScript guide shows how to run Playwright tests across cloud-hosted browsers in Azure Playwright Workspaces and publish results to the Azure portal. Run `npm init @azure/playwright@latest` to generate the service configuration. The documented manual setup uses Playwright Test `^1.47` and `@azure/identity`, and service authentication defaults to Microsoft Entra ID."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-microsoft-playwright-testing-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-05"
+}
