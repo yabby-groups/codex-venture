@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "事件流开发",
+      "Event streaming development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-ca0f2119047a24e41503ca9fe877e9a2803693f314f0c0d73014e172d16fcc80",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-rust/skills/azure-eventhub-rust/SKILL.md",
+  "name": "azure-eventhub-rust",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-eventhub-rust/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-rust/skills/azure-eventhub-rust/SKILL.md",
+  "sourceSignature": "bb5e60d35dffa6e2e67c1c7b4cc9edfd71a14ea11b7dc160ea1c3430f11d8320",
+  "summary": [
+    "Microsoft 的 Rust 配置参考提供一条 Cargo 命令，可一次添加 Azure Event Hubs SDK、Azure Identity、Tokio 和 Futures，为通过 Azure Event Hubs 收发事件的 Rust 项目配置依赖。所给摘录仅涵盖依赖配置。",
+    "Microsoft’s Rust setup reference shows how to add the Azure Event Hubs SDK, Azure Identity, Tokio, and Futures in one Cargo command. Use it to set up a Rust project that sends and receives events through Azure Event Hubs. The excerpt covers dependency setup only."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-eventhub-rust/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-06"
+}
