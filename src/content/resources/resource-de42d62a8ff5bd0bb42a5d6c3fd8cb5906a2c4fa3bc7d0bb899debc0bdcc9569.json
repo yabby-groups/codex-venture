@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "Copilot 代理评估",
+      "Copilot agent evaluation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-de42d62a8ff5bd0bb42a5d6c3fd8cb5906a2c4fa3bc7d0bb899debc0bdcc9569",
+  "identity": "github-skill:1135891523:.github/plugins/microsoft-365-agents-toolkit/skills/m365-agent-evaluator/SKILL.md",
+  "name": "m365-agent-evaluator",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/m365-agent-evaluator/SKILL.md",
+  "sourcePath": ".github/plugins/microsoft-365-agents-toolkit/skills/m365-agent-evaluator/SKILL.md",
+  "sourceSignature": "da4b8df261e1d1bef855275b3a2b07662fbf39ab9a2edbd519c1e664461c0b27",
+  "summary": [
+    "据发布者介绍，这项技能可将测试提示和预期答案整理成可复用的评估数据集，用于测试 Microsoft 365 Copilot 声明式代理。可在 Agents Toolkit 项目中使用公开预览版 @microsoft/m365-copilot-eval 命令行工具，也可显式指定已部署代理的 ID。技能根据结果中实际返回的评分，帮助排查回答缺乏依据或引用有误等问题。依赖租户的评估需要配置租户、代理和 Azure OpenAI。",
+    "The publisher describes a skill for turning test prompts and expected answers into reusable evaluation datasets for Microsoft 365 Copilot declarative agents. Use the public-preview @microsoft/m365-copilot-eval CLI in an Agents Toolkit project or supply an explicit agent ID for a deployed agent. The skill uses the scores present in the results to help diagnose failures such as grounding or citation issues. Tenant-dependent runs require tenant, agent, and Azure OpenAI configuration."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/m365-agent-evaluator/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
