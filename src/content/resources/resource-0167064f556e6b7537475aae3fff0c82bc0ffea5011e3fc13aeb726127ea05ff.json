@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "AI 智能体工作流编排",
+      "AI agent workflow orchestration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-28",
+  "id": "resource-0167064f556e6b7537475aae3fff0c82bc0ffea5011e3fc13aeb726127ea05ff",
+  "identity": "github:1198882599",
+  "license": "Apache-2.0",
+  "name": "sensigo-hq/realm",
+  "repository": "https://github.com/sensigo-hq/realm",
+  "repositoryId": "1198882599",
+  "site": "https://github.com/sensigo-hq/realm",
+  "sourceSignature": "15ba2a50502c1f9ee996c9fa1bf11653b26c1f128ea2b2d2ebacaac98e847ea2",
+  "summary": [
+    "据项目说明，可通过 MCP 或 `realm agent` 命令行运行按顺序执行的智能体工作流。每个步骤都可声明用于校验模型回答的结构规范，已完成的步骤会被记录，便于回查。需要人工输入的步骤会暂停运行，直到有人回应。",
+    "The project describes running ordered agent workflows over MCP or with the `realm agent` CLI. Each step can declare a schema for validating the model’s answer, and completed steps are recorded for review. A step that requires human input pauses the run until someone responds."
+  ],
+  "tested": false,
+  "type": "workflows",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=14&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-06"
+}
