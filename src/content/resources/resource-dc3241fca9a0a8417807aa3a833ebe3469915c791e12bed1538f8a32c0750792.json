@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "Azure 身份验证",
+      "Azure Authentication"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-dc3241fca9a0a8417807aa3a833ebe3469915c791e12bed1538f8a32c0750792",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-java/skills/azure-identity-java/SKILL.md",
+  "name": "azure-identity-java",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-identity-java/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-java/skills/azure-identity-java/SKILL.md",
+  "sourceSignature": "8465360a437571ff97f55a8d27763887e992e4b48789f94bdbca943653c7dd57",
+  "summary": [
+    "微软的 Java 指南介绍如何添加 com.azure:azure-identity Maven 依赖，并配置 DefaultAzureCredential 以访问 Azure 服务。指南说明了如何指定用户分配的托管标识的客户端 ID。使用客户端机密的服务主体配置需要设置 AZURE_TENANT_ID、AZURE_CLIENT_ID 和 AZURE_CLIENT_SECRET。",
+    "Microsoft’s Java guide shows how to add the com.azure:azure-identity Maven dependency and configure DefaultAzureCredential to authenticate to Azure services. It shows where to supply the client ID for a user-assigned managed identity. The service principal setup that uses a secret requires AZURE_TENANT_ID, AZURE_CLIENT_ID, and AZURE_CLIENT_SECRET."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-identity-java/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
