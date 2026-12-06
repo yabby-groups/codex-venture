@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "AI 基础设施教学",
+      "AI Infrastructure Education"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-28",
+  "id": "resource-46ce66136c7280c60a8d44cb364962cc1f59e122bd6ad0c85f3252ba67cb00a4",
+  "identity": "github:1297692232",
+  "license": "CC-BY-4.0",
+  "name": "johnnyrobot/aiinfra-curriculum",
+  "repository": "https://github.com/johnnyrobot/aiinfra-curriculum",
+  "repositoryId": "1297692232",
+  "site": "https://github.com/johnnyrobot/aiinfra-curriculum",
+  "sourceSignature": "be4dd17c27aa3e218b8da0b139cfa987155282ba32aec2d647d259456c9a4717",
+  "summary": [
+    "在 aiinfra.johnnyphung.com 浏览发布者提供的 AI 基础设施与架构社区学院证书课程体系，共八门课。需要搭建课程时，可使用发布者提供的 IMSCC 导出包导入 Canvas。",
+    "Browse the publisher’s eight-course community-college certificate curriculum in AI infrastructure and architecture at aiinfra.johnnyphung.com. For course setup, the publisher supplies IMSCC exports for import into Canvas."
+  ],
+  "tested": false,
+  "type": "resources",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=15&per_page=30&q=topic%3Aai-education+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=16&per_page=30&q=topic%3Aai-education+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-06"
+}

@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "语音转写",
+      "Speech Transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-536fd60887c2940132d7f86dbb8f8e35e69757be25a95578ec7ee11f97fd2daa",
+  "identity": "hf:mpoyraz/wav2vec2-xls-r-300m-cv7-turkish",
+  "name": "mpoyraz/wav2vec2-xls-r-300m-cv7-turkish",
+  "site": "https://huggingface.co/mpoyraz/wav2vec2-xls-r-300m-cv7-turkish",
+  "sourceSignature": "72ba630aaa42268f7325e812c605c8507c4377ba33be321372131b1db53a4574",
+  "summary": [
+    "在 Hugging Face 自动语音识别管线中选用模型 `mpoyraz/wav2vec2-xls-r-300m-cv7-turkish`，将土耳其语音频转写为文本。发布者报告的词错误率为 8.62%，字符错误率为 2.26%，两项指标均来自 Common Voice 7 土耳其语测试集。",
+    "Transcribe Turkish audio using the Hugging Face automatic speech recognition pipeline with model ID `mpoyraz/wav2vec2-xls-r-300m-cv7-turkish`. The publisher reports a word error rate of 8.62% and a character error rate of 2.26% on the Common Voice 7 Turkish test split. These figures apply to that test split."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Mzc0MTI1LCJfaWQiOnsiJGd0IjoiNjZmYmMwZjAyNGZlNzE1ZmE5MTY2YWQ5In19LHsiZG93bmxvYWRzIjp7IiRsdCI6Mzc0MTI1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEszQUlhQ1NFQUFBQUF0TlVXUVJvT1dneG0rOER3SlA1eFg2a1dhdGtpRGxvTVp2dkE4Q1QrY1YrcEZtcloifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzgxNTU4LCJfaWQiOnsiJGd0IjoiNjkxZTJhYWZmMDdlZGY1ZmZmNTcwYWEyIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MzgxNTU4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEF0Z0lhQ1NFQUFBQUEyRWtYUVJvT1dneHBIaXF2OEg3ZlgvOVhDcUlpRGxvTWFSNHFyL0IrMzEvL1Z3cWkifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/mpoyraz/wav2vec2-xls-r-300m-cv7-turkish/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-06"
+}
