@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "语音转写与翻译",
+      "Speech Transcription and Translation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-54688b9f2abf21917c7a06738557e08d65e5c72c78647f6b622680b7587e9f82",
+  "identity": "hf:openai/whisper-large-v3",
+  "name": "openai/whisper-large-v3",
+  "site": "https://huggingface.co/openai/whisper-large-v3",
+  "sourceSignature": "fc0e8b8bf300b7b892a22a4e000e40af76811a261629d4a10f8afc6225124297",
+  "summary": [
+    "安装 Hugging Face Transformers 后，可用 Whisper large-v3 转写多种语言的语音，也可将语音翻译成英文。OpenAI 报告称，该模型比许多现有语音识别系统更能应对口音和背景噪声，但可能转写出音频里没有说过的内容，准确率也因语言和方言而异。",
+    "Install Hugging Face Transformers to run Whisper large-v3 on audio. It transcribes multilingual speech and can translate speech into English. OpenAI reports better robustness to accents and background noise than many existing speech recognition systems, but warns that the model can insert words that were never spoken and that accuracy varies by language and dialect."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzYsIl9pZCI6eyIkZ3QiOiI2MzdiNmM4NDViZDY0Y2NkYjE0NGVhNTcifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo3Nn19LHsiZG93bmxvYWRzIjpudWxsfV19&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/openai/whisper-large-v3/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-06"
+}

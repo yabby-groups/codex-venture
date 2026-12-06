@@ -2,8 +2,8 @@
   "addedAt": "2026-11-28",
   "categories": [
     [
-      "3D 模型检查",
-      "3D model inspection"
+      "三维模型检查",
+      "3D Model Inspection"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,16 +15,17 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/zovo/3d-model-viewer",
-  "sourceSignature": "bc35bf4f980920f84bbc6b4ce58bd3e8850c2b6bd4edd53235add2281117a159",
+  "sourceSignature": "3498c497b6179ea5c65c47aa6028b132a2d52bd1904546b40a257460fe2998a0",
   "summary": [
-    "从 Open VSX 获取此扩展，即可在 VS Code 中检查 STL、OBJ 和 glTF/GLB 模型。据发布者介绍，扩展可离线运行，并支持点到点测距、线框视图和 glTF 动画播放。",
-    "Get the viewer from Open VSX to inspect STL, OBJ, and glTF/GLB models in VS Code. The publisher says it works offline and supports point-to-point measurements, wireframe views, and glTF animation playback."
+    "通过 Open VSX 获取此 VS Code 扩展，即可在编辑器内查看 STL、OBJ、GLB、glTF、PLY 和 3MF 文件。发布者称，场景树、两点间测量和 PNG 截图均可离线使用。动画播放功能列于 glTF 资产支持范围内。 https://open-vsx.org/extension/zovo/3d-model-viewer",
+    "Get this VS Code extension from Open VSX to inspect STL, OBJ, GLB, glTF, PLY and 3MF files in the editor. The publisher lists a scene tree, point-to-point measurements and PNG screenshots, all available offline. Animation playback is listed for glTF assets. https://open-vsx.org/extension/zovo/3d-model-viewer"
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-06",
   "verificationSources": [
     "https://open-vsx.org/api/-/search?offset=0&query=language+model&size=25"
   ],
-  "verifiedAt": "2026-11-28",
-  "version": "0.2.13"
+  "verifiedAt": "2026-12-06",
+  "version": "0.2.19"
 }
