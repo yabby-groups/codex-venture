@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "Teams 与 Microsoft 365 应用开发",
+      "Teams and Microsoft 365 app development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-dc5733843c50b399a2a3c1b683419f12b654b736580ed04e34ef092b646fa275",
+  "identity": "github-skill:1135891523:.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/SKILL.md",
+  "name": "teams-app-developer",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/SKILL.md",
+  "sourcePath": ".github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/SKILL.md",
+  "sourceSignature": "b184edc6cc9b953799c0686f79af91bf3e87a9b2b2976523a4b65704de3ec119",
+  "summary": [
+    "发布方的技能指南介绍如何使用 Agents Toolkit CLI 构建和测试 Teams 应用与 Microsoft 365 智能体。可先在 Agents Playground 中进行本地测试，无需 Microsoft 365 环境。遇到配置错误时，可检查 `m365agentstoolkit*.yml` 引用的变量和本地配置文件，并用 `atk auth list` 查看登录状态。项目若引用 Azure OpenAI 设置，需配置相应的值。",
+    "The publisher’s skill guides you through building and testing Teams apps and Microsoft 365 agents with the Agents Toolkit CLI. Start in Agents Playground for local testing without a Microsoft 365 environment. For configuration failures, the guide points to variables referenced in `m365agentstoolkit*.yml`, local configuration files, and `atk auth list`. Projects that reference Azure OpenAI settings need those values configured."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
