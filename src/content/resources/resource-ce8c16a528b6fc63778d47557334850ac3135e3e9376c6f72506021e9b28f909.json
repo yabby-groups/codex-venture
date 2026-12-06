@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "机器人服务管理",
+      "Bot Service Administration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-ce8c16a528b6fc63778d47557334850ac3135e3e9376c6f72506021e9b28f909",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-mgmt-botservice-py/SKILL.md",
+  "name": "azure-mgmt-botservice-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-botservice-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-mgmt-botservice-py/SKILL.md",
+  "sourceSignature": "2948044d6c1a6d82af7bcd67d14d1beca17481205774e398f1d530fc95a118e7",
+  "summary": [
+    "微软的 Python SDK 参考资料介绍如何通过同一个管理客户端创建 Azure Bot Service 资源，并配置 Microsoft Teams 等渠道。其安装说明列出了 azure-mgmt-botservice 和 azure-identity 两项依赖。",
+    "Microsoft’s Python SDK reference covers creating Azure Bot Service resources and configuring channels such as Microsoft Teams through the same management client. Its setup lists both azure-mgmt-botservice and azure-identity as dependencies."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-botservice-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-06"
+}
