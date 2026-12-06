@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "代码库入门文档",
+      "Codebase onboarding documentation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-cfc7f8d4aa149ed30105ff404902390580c58fcab61196f972aa70c22d82cdb8",
+  "identity": "github-skill:1135891523:.github/plugins/deep-wiki/skills/wiki-onboarding/SKILL.md",
+  "name": "wiki-onboarding",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-onboarding/SKILL.md",
+  "sourcePath": ".github/plugins/deep-wiki/skills/wiki-onboarding/SKILL.md",
+  "sourceSignature": "8b3c732f57d8d75727493e36073697bb71815028c1f9547d90a2484e0aaa7958",
+  "summary": [
+    "将需要编写文档的代码库交给 wiki-onboarding。发布者的模板会在 `onboarding/` 目录中生成四份指南，分别面向贡献者、资深工程师、管理层和产品经理，并按角色提供架构图、用户旅程图等内容。对于 Python 或 JavaScript 仓库，模板会跳过语言与框架基础章节。",
+    "Give wiki-onboarding a codebase to document. The publisher’s template produces four guides in `onboarding/` for contributors, staff engineers, executives, and product managers, with role-specific material such as architecture diagrams and user journey maps. For Python or JavaScript repositories, the template skips the language and framework foundations section."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-onboarding/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-06"
+}
