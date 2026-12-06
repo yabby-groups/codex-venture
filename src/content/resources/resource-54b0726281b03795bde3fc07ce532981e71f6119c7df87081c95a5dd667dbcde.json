@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-06",
+  "categories": [
+    [
+      "语音转写",
+      "Speech Transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-54b0726281b03795bde3fc07ce532981e71f6119c7df87081c95a5dd667dbcde",
+  "identity": "hf:onnx-community/whisper-tiny.en",
+  "name": "onnx-community/whisper-tiny.en",
+  "site": "https://huggingface.co/onnx-community/whisper-tiny.en",
+  "sourceSignature": "fb055c24ef8a79d0c8a7d94f9a6eeb6a6eac3ae294ab2e170ee7827d148ca41e",
+  "summary": [
+    "在 Transformers.js 中加载 `onnx-community/whisper-tiny.en`，将英语语音转写为文本。发布方已在 `onnx` 目录中提供转换好的权重，可省去自行转换原模型的步骤。此版本仅支持英语。",
+    "Load `onnx-community/whisper-tiny.en` in Transformers.js to turn English speech into text. The publisher provides converted ONNX weights in the `onnx` folder, so you can skip converting the original model. This variant is limited to English."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Mzc0MTI1LCJfaWQiOnsiJGd0IjoiNjZmYmMwZjAyNGZlNzE1ZmE5MTY2YWQ5In19LHsiZG93bmxvYWRzIjp7IiRsdCI6Mzc0MTI1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEszQUlhQ1NFQUFBQUF0TlVXUVJvT1dneG0rOER3SlA1eFg2a1dhdGtpRGxvTVp2dkE4Q1QrY1YrcEZtcloifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzgxNTU4LCJfaWQiOnsiJGd0IjoiNjkxZTJhYWZmMDdlZGY1ZmZmNTcwYWEyIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MzgxNTU4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEF0Z0lhQ1NFQUFBQUEyRWtYUVJvT1dneHBIaXF2OEg3ZlgvOVhDcUlpRGxvTWFSNHFyL0IrMzEvL1Z3cWkifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/onnx-community/whisper-tiny.en/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-06"
+}
