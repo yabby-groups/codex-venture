@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "文生图",
+      "Text-to-image generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-57d918838e3273ff2922095b26bad802c7fa212d74bbf1cb7768a515b4cb1b33",
+  "identity": "hf:unsloth/minimax-h3-image-gguf",
+  "name": "unsloth/MiniMax-H3-Image-GGUF",
+  "site": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF",
+  "sourceSignature": "3bb5e7ba3682afa6094767396eda8b9eb0da9b99494b726ca32b7ecd42b96c3f",
+  "summary": [
+    "Unsloth 的模型卡给出了文生图的启动方式，可在 stable-diffusion.cpp 的 sd-cli 中加载经过剪枝和量化的 MiniMax-H3-Image GGUF 权重。模型卡注明适用 MiniMax 社区许可，并提供第 IV 节所述单独书面授权的申请入口。",
+    "Unsloth’s model card shows how to start generating images from text with a pruned, quantized MiniMax-H3-Image GGUF checkpoint in stable-diffusion.cpp’s sd-cli. The card points to the MiniMax community license and links to a form for requesting the separate written authorization described in Section IV."
+  ],
+  "tags": [
+    "text-to-image"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Mzg4NjUwLCJfaWQiOnsiJGd0IjoiNjZhYWE5MDhmYzM1ZTA3OWE5NDE0NzBkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6Mzg4NjUwfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNUHJ5UUlhQ1NFQUFBQUFxTGdYUVJvT1dneG1xcWtJL0RYZ2VhbEJSdzBpRGxvTVpxcXBDUHcxNEhtcFFVY04ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NDI3NTc2LCJfaWQiOnsiJGd0IjoiNjMwMGUwZjU4YTRkYjZlOTA1Mjk1M2E4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6NDI3NTc2fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNV0gwd0lhQ1NFQUFBQUE0QmdhUVJvT1dneGpBT0QxaWsyMjZRVXBVNmdpRGxvTVl3RGc5WXBOdHVrRktWT28ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}

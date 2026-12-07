@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "云容量管理",
+      "Cloud capacity management"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-ead799f287daa090951391a80b5b7fc6aa96c98daecddf6c54428bbd3523d7bd",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-mgmt-fabric-py/SKILL.md",
+  "name": "azure-mgmt-fabric-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-fabric-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-mgmt-fabric-py/SKILL.md",
+  "sourceSignature": "e95150a3aca17b9d9186b78dd616ad43d085602210943439e39c1b7503f7f632",
+  "summary": [
+    "微软发布的技能条目面向需要用 Python 管理 Microsoft Fabric 容量的用户，指向专用的 FabricMgmtClient，并列出创建容量这一操作。安装说明列出的依赖包括 azure-mgmt-fabric 和 azure-identity。",
+    "Microsoft’s skill points Python users to the dedicated FabricMgmtClient for managing Microsoft Fabric capacities, including creation. The setup lists both azure-mgmt-fabric and azure-identity as dependencies."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-fabric-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
