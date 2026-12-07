@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "应用配置与功能开关",
+      "Application configuration and feature flags"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-ecc57e06a62badb2a9e48cb7e9e515d4d7c46e7884acdaa49673232365ca6d2b",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/azure-appconfiguration-ts/SKILL.md",
+  "name": "azure-appconfiguration-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-appconfiguration-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/azure-appconfiguration-ts/SKILL.md",
+  "sourceSignature": "2c72d411e892f8567cc4eb007969a3fb61e904cdd96b5937ef0bfca664bd0df5",
+  "summary": [
+    "微软的这项 TypeScript 技能介绍如何用 Azure App Configuration 集中管理应用设置和功能开关，并使用动态刷新。基本配置操作从安装 `@azure/app-configuration` 和 `@azure/identity` 开始。加载设置的示例使用单独的 `@azure/app-configuration-provider` 包，并通过 `DefaultAzureCredential` 进行身份验证。",
+    "Microsoft’s TypeScript skill shows how to centralize application settings and feature flags in Azure App Configuration and use dynamic refresh. Start with `@azure/app-configuration` and `@azure/identity` for basic configuration operations. The example for loading settings uses a separate package, `@azure/app-configuration-provider`, and uses `DefaultAzureCredential` for authentication."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-appconfiguration-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
