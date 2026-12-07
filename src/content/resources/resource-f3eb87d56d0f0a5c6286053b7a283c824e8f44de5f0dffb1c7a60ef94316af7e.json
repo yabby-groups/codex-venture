@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-08",
+  "categories": [
+    [
+      "Copilot SDK 集成",
+      "Copilot SDK integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-f3eb87d56d0f0a5c6286053b7a283c824e8f44de5f0dffb1c7a60ef94316af7e",
+  "identity": "github-skill:1135891523:.github/skills/copilot-sdk/SKILL.md",
+  "name": "copilot-sdk",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/skills/copilot-sdk/SKILL.md",
+  "sourcePath": ".github/skills/copilot-sdk/SKILL.md",
+  "sourceSignature": "e4bc0e69f23a18d8130c688c84454d80bc4541d150ff0550d427a1cefa993c77",
+  "summary": [
+    "用这项技能将 GitHub Copilot 集成到 Node.js 应用。发布者给出了起步命令 `npm install @github/copilot-sdk`，并介绍如何通过 SDK 管理 Copilot 会话、流式接收回复和注册自定义工具。摘录列出的前置条件包括 Node.js 18+ 和 Copilot CLI。常规接入需要完成 CLI 身份验证并拥有订阅。使用自带密钥（BYOK）时可免除订阅要求。",
+    "Use this skill to add GitHub Copilot to a Node.js app. The publisher shows how to start with `npm install @github/copilot-sdk` and describes using the SDK to manage Copilot sessions, stream responses, and register custom tools. The excerpt lists Node.js 18+ and the Copilot CLI as prerequisites. Standard Copilot access requires CLI authentication and a subscription. Bring-your-own-key (BYOK) access waives the subscription requirement."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/skills/copilot-sdk/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-08"
+}
