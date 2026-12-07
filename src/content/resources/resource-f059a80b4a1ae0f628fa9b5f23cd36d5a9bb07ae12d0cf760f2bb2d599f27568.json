@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "MCP 交互组件开发",
+      "MCP widget development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-f059a80b4a1ae0f628fa9b5f23cd36d5a9bb07ae12d0cf760f2bb2d599f27568",
+  "identity": "github-skill:1135891523:.github/plugins/microsoft-365-agents-toolkit/skills/ui-widget-developer/SKILL.md",
+  "name": "ui-widget-developer",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/ui-widget-developer/SKILL.md",
+  "sourcePath": ".github/plugins/microsoft-365-agents-toolkit/skills/ui-widget-developer/SKILL.md",
+  "sourceSignature": "9d7cc046340056bd4e702791ea55d59546eeffea713b1a4d9fd998db548300cf",
+  "summary": [
+    "发布者提供的技能可指导你为 Microsoft 365 Copilot Chat 的新建或现有 MCP 服务器添加交互组件。选择 OpenAI Apps SDK 或 MCP Apps SDK，再用 MCP Inspector 从运行中的服务器获取工具定义，写入可复用的 `mcpPlugin.json` 清单。工具返回 `structuredContent` 供 Copilot Chat 渲染，检查工具定义时服务器必须处于运行状态。",
+    "The publisher’s skill guides you through adding interactive widgets to a new or existing MCP server for Microsoft 365 Copilot Chat. Choose the OpenAI Apps SDK or MCP Apps SDK, then use MCP Inspector to retrieve tool definitions from the running server for the reusable `mcpPlugin.json` manifest. The tools return `structuredContent` for Copilot Chat to render, and the workflow requires a running server for inspection."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/microsoft-365-agents-toolkit/skills/ui-widget-developer/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
