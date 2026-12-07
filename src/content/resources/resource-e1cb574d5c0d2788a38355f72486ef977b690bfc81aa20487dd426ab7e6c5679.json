@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "云资源盘点",
+      "Cloud Resource Inventory"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-e1cb574d5c0d2788a38355f72486ef977b690bfc81aa20487dd426ab7e6c5679",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/azure-resource-lookup/SKILL.md",
+  "name": "azure-resource-lookup",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-resource-lookup/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/azure-resource-lookup/SKILL.md",
+  "sourceSignature": "c1647dd3fe83845cab9791c03cf80c6e6013b65bca39c7a701f247a9a19c1e09",
+  "summary": [
+    "按资源类型或标签跨订阅、跨资源组盘点 Azure 资源。微软文档说明，专用 MCP 工具未覆盖的资源类型可通过 Azure Resource Graph 查询。用 `az graph query` 运行生成的 KQL，再用 `--query` 整理出包含名称、类型和资源组的表格。该技能仅用于 Azure 资源盘点与查找。",
+    "Ask for an Azure inventory by resource type or tag across subscriptions or resource groups. Microsoft documents an Azure Resource Graph fallback for types that dedicated MCP tools do not cover. Run the generated KQL with `az graph query` and use `--query` to shape a table of names, types, and resource groups. The skill is limited to Azure inventory and discovery."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-resource-lookup/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
