@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "Java SDK 身份验证",
+      "Java SDK authentication"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-eed00c41e9e789999c17833052f13ea84c07f770b2491ec8bf6f732984a24143",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-java/skills/azure-communication-common-java/SKILL.md",
+  "name": "azure-communication-common-java",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-common-java/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-java/skills/azure-communication-common-java/SKILL.md",
+  "sourceSignature": "86eb0e530ab249aa239d932c25127938582deeef86829e13a0d0abec0585ef9e",
+  "summary": [
+    "微软的 Java 参考资料介绍了如何着手为 Azure Communication Services 聊天功能配置令牌身份验证。它列出 Maven 依赖 `com.azure:azure-communication-common`，并给出 `ChatClient` 初始化示例的入口，需要已有令牌和服务端点。",
+    "Microsoft’s Java reference shows where to start when setting up token-based authentication for Azure Communication Services Chat. It identifies the Maven dependency `com.azure:azure-communication-common` and outlines a `ChatClient` setup that takes an existing token and a service endpoint."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-common-java/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
