@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "云架构绘图",
+      "Cloud Architecture Diagramming"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-e7336651b6b2b4ca2ef51a2fb47c6700abc4c14b11050f08364fb56a489eea30",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md",
+  "name": "azure-resource-visualizer",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md",
+  "sourceSignature": "403b76f4268da192fab7d2a38eba4a0f50c0b85d16634944a418dbbf536aadba",
+  "summary": [
+    "根据 Azure 资源组的资源清单生成 Mermaid 架构图，查看各项资源之间的关系，省去手工整理清单的步骤。微软的技能文档从使用 Azure MCP Search 查找资源组并列出其中的资源开始。该流程依赖 Azure MCP Search 能够列出目标组内的资源。",
+    "Turn an Azure resource group into a Mermaid diagram showing how its resources relate, using the group’s inventory in place of a manually assembled list. Microsoft’s skill documentation starts with Azure MCP Search to find the group and list its resources. The workflow depends on Azure MCP Search being able to list those resources."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}

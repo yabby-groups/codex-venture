@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-07",
+  "categories": [
+    [
+      "文本转语音",
+      "Text-to-Speech"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-57caa8652d35f65158b34c12dce2f47a59956ed2592249035ae1895dc0135102",
+  "identity": "hf:hexgrad/kokoro-82m",
+  "name": "hexgrad/Kokoro-82M",
+  "site": "https://huggingface.co/hexgrad/Kokoro-82M",
+  "sourceSignature": "b9c56921c0aebb0fb09ddf5f81808f389b4f2894157d195ca7f159e7d0115d3d",
+  "summary": [
+    "用拥有 8200 万参数的 Kokoro-82M 将英文文本转成语音。发布者提供了音频样本，可先试听再试用。可从模型卡的 Google Colab 示例入手，示例使用 `kokoro` 0.9.2 或更高版本以及 `soundfile`。模型卡列出的语言是英语，其他语言请参阅高级用法。",
+    "Use Kokoro-82M to turn English text into speech with an 82-million-parameter model. The publisher provides audio samples so you can hear the output before trying it. Start with the model card’s Google Colab example, which uses `kokoro` ≥ 0.9.2 and `soundfile`. The card lists English and refers readers to Advanced Usage for other languages."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NDQsIl9pZCI6eyIkZ3QiOiI2YWZiNDY2OGY1OTY5NTg0YzhlYWU5NmQifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo0NH19LHsiZG93bmxvYWRzIjpudWxsfV19&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-07"
+}
