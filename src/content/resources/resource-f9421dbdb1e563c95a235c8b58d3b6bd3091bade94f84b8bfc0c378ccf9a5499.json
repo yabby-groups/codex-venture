@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-08",
+  "categories": [
+    [
+      "事件流开发",
+      "Event Streaming Development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-f9421dbdb1e563c95a235c8b58d3b6bd3091bade94f84b8bfc0c378ccf9a5499",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-eventhub-py/SKILL.md",
+  "name": "azure-eventhub-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-eventhub-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-eventhub-py/SKILL.md",
+  "sourceSignature": "ea672d940c8788987ff34b9c73827492b97ffe62eadb198a322708e6b5545180",
+  "summary": [
+    "微软的 Python 技能节选给出了 Azure Event Hubs SDK 的上手步骤。安装 `azure-eventhub` 和 `azure-identity` 后，可用 `producer.create_batch()` 将待发送的事件打包，批次大小限制由 SDK 处理。",
+    "Microsoft’s Python skill excerpt shows how to start with the Azure Event Hubs SDK by installing `azure-eventhub` and `azure-identity`, then use `producer.create_batch()` to group events before sending. The SDK handles batch size limits."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-eventhub-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-08"
+}
