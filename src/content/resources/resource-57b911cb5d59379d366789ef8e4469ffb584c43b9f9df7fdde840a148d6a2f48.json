@@ -14,16 +14,16 @@
   "repositoryId": "1137388347",
   "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-studio/SKILL.md",
   "sourcePath": "skills/remotion-studio/SKILL.md",
-  "sourceSignature": "64c08713d57f55df2f6845be97951cb7c146c341c54bc2ec24ca27b322b12c75",
+  "sourceSignature": "3c6a8268cc10155ed87c30acd9451f8d1f12b67584de956d1d55b6db938bc988",
   "summary": [
-    "remotion-studio 技能说明如何在 Cursor 中运行 `npx remotion studio` 打开浏览器预览，方便协作者在剪辑过程中查看改动。Remotion 项目须已能运行。",
-    "The remotion-studio skill shows how to open a browser preview from Cursor with `npx remotion studio`, so collaborators can review video edits while work is in progress. The Remotion project must already be runnable."
+    "该技能说明如何在 Cursor 中使用 `npx remotion studio` 打开 Remotion Studio。项目须已能运行，命令会自动打开浏览器预览，方便在继续编辑前检查视频改动。",
+    "The skill documents how to open Remotion Studio from Cursor with `npx remotion studio`. Once the Remotion project can run, the command opens a browser preview so you can review video edits before continuing."
   ],
   "tested": false,
   "type": "skills",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-08",
   "verificationSources": [
     "https://github.com/remotion-dev/skills/blob/main/skills/remotion-studio/SKILL.md"
   ],
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-08"
 }
