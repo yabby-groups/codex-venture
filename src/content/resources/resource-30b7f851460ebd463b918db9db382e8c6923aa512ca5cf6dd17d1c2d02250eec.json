@@ -2,8 +2,8 @@
   "addedAt": "2026-11-27",
   "categories": [
     [
-      "程序化视频制作",
-      "Programmatic Video Creation"
+      "视频制作",
+      "Video creation"
     ]
   ],
   "firstDiscoveredAt": "2026-11-26",
@@ -14,15 +14,16 @@
   "repositoryId": "1137388347",
   "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-best-practices/SKILL.md",
   "sourcePath": "skills/remotion-best-practices/SKILL.md",
-  "sourceSignature": "a5c867255f1813515cbf02c4b113b5e5e2edd7e77aa605075c90ecb3122912f5",
+  "sourceSignature": "7e4b5fb8b429beb87e42f8e9416f47b5aef919d795db936ab3b3e88422a2e6c9",
   "summary": [
-    "技能摘录显示，它可在编程智能体创建 Remotion 视频或合成项目时，引导智能体查阅相应参考文档。",
-    "The skill excerpt shows how it directs coding agents to the relevant Remotion reference when creating a video or composition."
+    "收到创建 Remotion 视频或合成的请求时，发布方提供的技能会引导助手查阅 `remotion-create/REFERENCE.md`，即使尚未建立 Remotion 项目也可以从这里开始。新项目和现有项目共用同一入口，具体制作步骤依赖该参考文件。",
+    "For requests to create a Remotion video or composition, the publisher’s skill points the assistant to `remotion-create/REFERENCE.md`, even when no Remotion project exists yet. It gives new and existing projects the same starting point. The router depends on that reference for the creation steps."
   ],
   "tested": false,
   "type": "skills",
+  "updatedAt": "2026-12-08",
   "verificationSources": [
     "https://github.com/remotion-dev/skills/blob/main/skills/remotion-best-practices/SKILL.md"
   ],
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-08"
 }
