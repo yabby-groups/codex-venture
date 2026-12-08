@@ -2,8 +2,8 @@
   "addedAt": "2026-11-27",
   "categories": [
     [
-      "多媒体处理",
-      "Multimedia processing"
+      "音频元数据提取",
+      "Audio Metadata Extraction"
     ]
   ],
   "firstDiscoveredAt": "2026-11-26",
@@ -14,15 +14,16 @@
   "repositoryId": "1137388347",
   "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-multimedia/SKILL.md",
   "sourcePath": "skills/remotion-multimedia/SKILL.md",
-  "sourceSignature": "d9450da10240f96732638f3b816823c8885284f42fc7cb25d489e272a0b0df12",
+  "sourceSignature": "ae912eb75bdf82d33df8d4cadc78916f2b361b1772f6c21cc061d4e544269f31",
   "summary": [
-    "这份指南介绍如何在浏览器中用 Mediabunny 读取音频文件的时长，单位为秒。",
-    "The guide shows how to use Mediabunny to read an audio file’s duration in seconds in the browser."
+    "使用 Remotion 的多媒体技能在浏览器中读取音频文件的时长，结果以秒为单位。发布方提供了技能内的 get-audio-duration.md 指南，这项操作依赖 Mediabunny。",
+    "Use Remotion’s multimedia skill to read an audio file’s duration in seconds in the browser. The publisher points to the skill’s get-audio-duration.md guide for this task, which depends on Mediabunny."
   ],
   "tested": false,
   "type": "skills",
+  "updatedAt": "2026-12-08",
   "verificationSources": [
     "https://github.com/remotion-dev/skills/blob/main/skills/remotion-multimedia/SKILL.md"
   ],
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-08"
 }

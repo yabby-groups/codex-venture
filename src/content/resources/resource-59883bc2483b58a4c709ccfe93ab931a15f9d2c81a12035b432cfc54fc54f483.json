@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-08",
+  "categories": [
+    [
+      "语音转文字",
+      "Speech-to-Text Transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-59883bc2483b58a4c709ccfe93ab931a15f9d2c81a12035b432cfc54fc54f483",
+  "identity": "hf:openai/whisper-base.en",
+  "name": "openai/whisper-base.en",
+  "site": "https://huggingface.co/openai/whisper-base.en",
+  "sourceSignature": "315dd6ea66adc0d098bc2965374ed2aa9e912591a30cc34719cc37b4baff7a27",
+  "summary": [
+    "在 Transformers 中将 Whisper Base 英语模型与 WhisperProcessor 搭配使用，即可把英语音频转成文字。此模型仅支持英语语音识别。OpenAI 报告称，Whisper 系列对背景噪声和口音有一定的适应性，但转录结果可能包含录音中未说出的词句。",
+    "Pair the Whisper Base English checkpoint with WhisperProcessor in Transformers to turn English audio into text. This checkpoint supports English speech recognition only. OpenAI reports robustness to background noise and accents across the Whisper family, but warns that transcripts can contain words absent from the recording."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTc2NzMyLCJfaWQiOnsiJGd0IjoiNjMzMTRkNmQ0OWE5NTYzOTE1NDRjOTRkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTc2NzMyfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNK1cwQUlhQ1NFQUFBQUE0SklGUVJvT1dneGpNVTF0U2FsV09SVkV5VTBpRGxvTVl6Rk5iVW1wVmprVlJNbE4ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTg2NTExLCJfaWQiOnsiJGd0IjoiNjYyYWVhZDQ5NDhiOTA4YTAwODZjYzU5In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTg2NTExfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLVFMyd0VhQ1NFQUFBQUFlTVFHUVJvT1dneG1LdXJVbEl1UWlnQ0d6RmtpRGxvTVppcnExSlNMa0lvQWhzeFoifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/openai/whisper-base.en/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-08"
+}
