@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "Python 数据库开发",
+      "Python database development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-fcd033bbf0769d4bc0a83bf359b0a836d315ccde4fdc564065b9e2e9455efc5a",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-cosmos-py/SKILL.md",
+  "name": "azure-cosmos-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-cosmos-py/SKILL.md",
+  "sourceSignature": "8fa1cdfaf9b03b53f90dc4226db4e37212e45c14cbc7e416ce94a8578007a1ad",
+  "summary": [
+    "微软的 Azure Cosmos DB NoSQL 技能演示如何在 Python 中用 `container.read_item` 直接读取单条文档。按示例安装 `azure-cosmos` 和 `azure-identity`。点读取必须同时提供文档 ID 和分区键值。",
+    "Microsoft’s Azure Cosmos DB NoSQL skill shows how to read a single document directly with Python’s `container.read_item`. Its setup installs `azure-cosmos` and `azure-identity`. A point read requires both the document ID and its partition key value."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-10"
+}
