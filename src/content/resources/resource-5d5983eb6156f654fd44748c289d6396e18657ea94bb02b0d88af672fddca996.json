@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-09",
+  "categories": [
+    [
+      "文生视频风格控制",
+      "Text-to-video styling"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-5d5983eb6156f654fd44748c289d6396e18657ea94bb02b0d88af672fddca996",
+  "identity": "hf:vrgamedevgirl84/ltx_2.3_cinematic_sci-fi-cyberpunk_style_lora",
+  "name": "vrgamedevgirl84/LTX_2.3_Cinematic_Sci-fi-Cyberpunk_Style_LoRa",
+  "site": "https://huggingface.co/vrgamedevgirl84/LTX_2.3_Cinematic_Sci-fi-Cyberpunk_Style_LoRa",
+  "sourceSignature": "af7b9a7e8e8f8ce806d210878b05eec86a9d087777f46bcec38b175aaa85c97f",
+  "summary": [
+    "模型卡将此 LoRA 用于 Diffusers 文生视频，并将 Lightricks/LTX-Video 列为基础模型。在提示词中加入“cinematic cyberpunk neo-noir aesthetic”等触发词，可引导视频呈现赛博朋克风格。LoRA 依赖基础模型。",
+    "The model card lists this LoRA for text-to-video in Diffusers with Lightricks/LTX-Video as the base model. Add a trigger such as “cinematic cyberpunk neo-noir aesthetic” to a prompt to steer the clip toward a cyberpunk look. The LoRA depends on a base model."
+  ],
+  "tags": [
+    "text-to-video"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTcxOCwiX2lkIjp7IiRndCI6IjZhN2I2YWExYWY5NTc0ZGJjYjU3ODk5NCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjU3MTh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ05EbXhRSWFDU0VBQUFBQUFGYTJRQm9PV2d4cWUycWhyNVYwMjh0WGlaUWlEbG9NYW50cW9hK1ZkTnZMVjRtVSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODk1OCwiX2lkIjp7IiRndCI6IjY4MDliNDEzOWZiZTAxNGEwMzRmODcwMiJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjg5NTh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0lqbHVBSWFDU0VBQUFBQUFIL0JRQm9PV2d4b0NiUVRuNzRCU2dOUGh3SWlEbG9NYUFtMEU1KytBVW9EVDRjQyJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads",
+    "https://huggingface.co/vrgamedevgirl84/LTX_2.3_Cinematic_Sci-fi-Cyberpunk_Style_LoRa/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-09"
+}
