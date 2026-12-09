@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-09",
+  "categories": [
+    [
+      "音频转写",
+      "Audio transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-5cf0c4391138f7c9dbd22cddbe6d62c35ff17a67b50d4eeb67707e5a252cd1c1",
+  "identity": "hf:xenova/whisper-base",
+  "name": "Xenova/whisper-base",
+  "site": "https://huggingface.co/Xenova/whisper-base",
+  "sourceSignature": "f00031521306379385801c42faa11f5f7243f2f791aa8e8822b491f798aebc5b",
+  "summary": [
+    "发布者提供 ONNX 格式的 Whisper Base 权重，可通过 Transformers.js 在 JavaScript 项目中将音频转写为文本。文档中的用法依赖 npm 包 @huggingface/transformers。",
+    "The publisher provides Whisper Base in ONNX format so you can transcribe audio in a JavaScript project with Transformers.js. The documented setup uses the @huggingface/transformers npm package."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Xenova/whisper-base/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTEzMzI0LCJfaWQiOnsiJGd0IjoiNmE2YTM5N2VjNTdiNDM2MzJjNjQ0ZWI4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTEzMzI0fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNOMkR4QUlhQ1NFQUFBQUF3S3I3UUJvT1dneHFhamwreFh0RFl5eGtUcmdpRGxvTWFtbzVmc1Y3UTJNc1pFNjQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTc2NzMyLCJfaWQiOnsiJGd0IjoiNjMzMTRkNmQ0OWE5NTYzOTE1NDRjOTRkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTc2NzMyfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNK1cwQUlhQ1NFQUFBQUE0SklGUVJvT1dneGpNVTF0U2FsV09SVkV5VTBpRGxvTVl6Rk5iVW1wVmprVlJNbE4ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-09"
+}
