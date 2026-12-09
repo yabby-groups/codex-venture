@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-09",
+  "categories": [
+    [
+      "FastAPI 路由开发",
+      "FastAPI route development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-fb21846208a10bfa6dda2e4ed5cf338138d04be5c72971f7fdb903847424010f",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/fastapi-router-py/SKILL.md",
+  "name": "fastapi-router-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/fastapi-router-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/fastapi-router-py/SKILL.md",
+  "sourceSignature": "2d43f3ec6e3f22119c790c46498d5baf1d0270bcc84a1288b5596dda6d694716",
+  "summary": [
+    "该技能摘录给出了一种在 FastAPI 应用中编写带响应模型的 CRUD 路由的模式。示例通过 FastAPI 的 `Depends` 调用 `get_current_user_required`，让未认证请求收到 HTTP 401。使用这一模式需要应用提供该认证依赖。",
+    "The skill excerpt outlines a pattern for adding CRUD routes with response models to a FastAPI app. Its example uses FastAPI’s `Depends` with `get_current_user_required` to return HTTP 401 for unauthenticated requests. The pattern requires the app to provide that authentication dependency."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/fastapi-router-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-09"
+}
