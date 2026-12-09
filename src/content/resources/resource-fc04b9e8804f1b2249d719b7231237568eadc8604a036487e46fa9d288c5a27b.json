@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-09",
+  "categories": [
+    [
+      "应用配置管理",
+      "Application Configuration Management"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-fc04b9e8804f1b2249d719b7231237568eadc8604a036487e46fa9d288c5a27b",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-python/skills/azure-appconfiguration-py/SKILL.md",
+  "name": "azure-appconfiguration-py",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-appconfiguration-py/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-python/skills/azure-appconfiguration-py/SKILL.md",
+  "sourceSignature": "fb34f6000ea2a2c19486ad4391733a46a0013aba273e5aeae01676917c352d26",
+  "summary": [
+    "微软发布的这项技能演示如何在 Python 中按键读取由 Azure App Configuration 集中管理的配置项。先安装 `azure-appconfiguration` 包。示例需要已配置的客户端。",
+    "Microsoft’s skill shows how to read a centrally managed Azure App Configuration setting by key from Python. Install the `azure-appconfiguration` package to get started. The example assumes an already configured client."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-appconfiguration-py/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-09"
+}
