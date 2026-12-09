@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-09",
+  "categories": [
+    [
+      "动漫图像生成",
+      "Anime image generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-5d2697aba0c97be92fef9a89713da0f29cbe82dd3b7e79bebb152363d0538a18",
+  "identity": "hf:cagliostrolab/animagine-xl-3.1",
+  "name": "cagliostrolab/animagine-xl-3.1",
+  "site": "https://huggingface.co/cagliostrolab/animagine-xl-3.1",
+  "sourceSignature": "34b36caac263c6a73a64270569e2964634f6a338414a827c91b66fbe28ee59f0",
+  "summary": [
+    "用 Animagine XL 3.1 根据结构化标签提示词生成动漫风格图像。模型卡列出的使用依赖包括 diffusers、transformers、accelerate 和 safetensors。发布者指出，生成理想效果可能需要较详细的提示词，模型的适用范围限于动漫风格图像。",
+    "Generate anime-style images from structured tag prompts with Animagine XL 3.1. The model card lists diffusers, transformers, accelerate, and safetensors for setup. The publisher says detailed prompts may be needed and recommends using the model for anime imagery only."
+  ],
+  "tags": [
+    "text-to-image"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjExNTMzLCJfaWQiOnsiJGd0IjoiNjZiZDY4MzRmNGYwMjFkY2U2NGIyMGQzIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjExNTMzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNKYlYzQUlhQ1NFQUFBQUFhTklKUVJvT1dneG12V2cwOVBBaDNPWkxJTk1pRGxvTVpyMW9OUFR3SWR6bVN5RFQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Mzg4NjUwLCJfaWQiOnsiJGd0IjoiNjZhYWE5MDhmYzM1ZTA3OWE5NDE0NzBkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6Mzg4NjUwfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNUHJ5UUlhQ1NFQUFBQUFxTGdYUVJvT1dneG1xcWtJL0RYZ2VhbEJSdzBpRGxvTVpxcXBDUHcxNEhtcFFVY04ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/cagliostrolab/animagine-xl-3.1/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-09"
+}

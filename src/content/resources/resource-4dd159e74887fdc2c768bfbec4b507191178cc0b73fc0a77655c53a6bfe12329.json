@@ -2,8 +2,8 @@
   "addedAt": "2026-11-25",
   "categories": [
     [
-      "模型与数据集管理",
-      "Model and dataset management"
+      "Hugging Face 文件管理",
+      "Hugging Face file management"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -14,15 +14,16 @@
   "repositoryId": "1102903896",
   "site": "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md",
   "sourcePath": "skills/hf-cli/SKILL.md",
-  "sourceSignature": "ce8859f7b3d4ba9221f8b8e4e4b3163834fec46982c962d3a95f1534f912130f",
+  "sourceSignature": "8b5d0ee10114d41ddded2085cc1b698d6e3f934ded4b4795d5c59a2fb6b4bcb0",
   "summary": [
-    "Hugging Face 的 CLI 技能介绍如何使用 `hf` 上传和下载模型与数据集、在仓库和存储桶之间复制文件，以及管理身份验证和本地缓存。",
-    "Hugging Face's CLI skill documents how to use `hf` to upload and download models and datasets, copy files between repositories and storage buckets, and manage authentication and the local cache."
+    "用 hf 命令行工具在本地路径、Hugging Face Hub 仓库和存储桶之间复制文件。技能文档介绍了 `hf cp`，建议先用 `hf --help` 查看用法，并说明认证命令现统一归在 `hf auth` 下。",
+    "Use the hf CLI to copy files between local paths, Hugging Face Hub repositories, and buckets with one command. The skill excerpt documents `hf cp`, points to `hf --help` to get started, and notes that authentication commands now use `hf auth`."
   ],
   "tested": false,
   "type": "skills",
+  "updatedAt": "2026-12-09",
   "verificationSources": [
     "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md"
   ],
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-09"
 }
