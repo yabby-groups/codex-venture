@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-09",
+  "categories": [
+    [
+      "智能体开发",
+      "Agent development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-fb4bcd008a7b49739e39b66bbb838e7c5d8493928c2aeeaa100bc56f8d9ca8d8",
+  "identity": "github-skill:1135891523:.github/plugins/azure-sdk-typescript/skills/m365-agents-ts/SKILL.md",
+  "name": "m365-agents-ts",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/m365-agents-ts/SKILL.md",
+  "sourcePath": ".github/plugins/azure-sdk-typescript/skills/m365-agents-ts/SKILL.md",
+  "sourceSignature": "7ba4c0b4f5326aed74f504d1a9d6472ccfce3bd9e0c57e60b4f364482de2bae5",
+  "summary": [
+    "微软的这项技能列出了在 Node.js 上构建 TypeScript 智能体所需的 npm 包。据微软介绍，可用 AgentApplication 路由活动、用 Express 托管智能体，并向 Teams 和 Microsoft 365 流式发送回复。连接 Copilot Studio 需另装一个 npm 包。",
+    "Microsoft’s skill lists the npm packages for building a TypeScript agent on Node.js. Microsoft describes using AgentApplication to route activities, Express to host the agent, and streaming to send replies to Teams and Microsoft 365. The setup lists a separate npm package for connecting to Copilot Studio."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/m365-agents-ts/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-09"
+}
