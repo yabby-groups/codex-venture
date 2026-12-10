@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "会议准备",
+      "Meeting preparation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-22b7abd3ffd528ef4018eaa96621e79e783eaf46ebcf70ff3fd2f3160216ba7c",
+  "identity": "github-skill:1103643573:skills/.curated/notion-meeting-intelligence/SKILL.md",
+  "name": "notion-meeting-intelligence",
+  "platforms": [
+    "Codex"
+  ],
+  "repository": "https://github.com/openai/skills",
+  "repositoryId": "1103643573",
+  "site": "https://github.com/openai/skills/blob/main/skills/.curated/notion-meeting-intelligence/SKILL.md",
+  "sourcePath": "skills/.curated/notion-meeting-intelligence/SKILL.md",
+  "sourceSignature": "312bc6d97df5deea285258ce6bc7c642f4aed65c24671c8213aa79c058095f74",
+  "summary": [
+    "在 Codex 中使用这项技能，结合 Notion 中的背景资料和 Codex 调研，为参会者起草有针对性的议程和会前阅读材料。先明确会议目标、参会者、日期和时间，以及需要作出的决定。发布者列出了决策会议、冲刺规划和复盘等可复用模板。引用 Notion 资料需要能访问相关页面。",
+    "Use this Codex skill to draft an attendee-specific agenda and pre-read using Notion context and Codex research. Start with the meeting goal, attendees, date and time, and decisions needed. The publisher lists reusable templates for decision meetings, sprint planning, and retrospectives. Using Notion context requires access to the relevant pages."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/openai/skills/blob/main/skills/.curated/notion-meeting-intelligence/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-10"
+}
