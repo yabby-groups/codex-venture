@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "AWS 配置核查",
+      "AWS configuration checks"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-295de8342c3de3e46d3867012b6465ac25887501214c4711fcbfc14f7c0a622a",
+  "identity": "github-skill:1102903896:skills/hf-cloud-aws-context-discovery/SKILL.md",
+  "name": "hf-cloud-aws-context-discovery",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/skills/hf-cloud-aws-context-discovery/SKILL.md",
+  "sourcePath": "skills/hf-cloud-aws-context-discovery/SKILL.md",
+  "sourceSignature": "518a3db42880326a41a1d96498ecb5d2dd9413fad48470f72cffe35b49c4b79f",
+  "summary": [
+    "部署前核查将使用的 AWS 账户、调用者身份和区域。该技能提供两项 AWS CLI 检查：`aws configure list` 显示生效的配置档案和区域，`aws sts get-caller-identity` 返回账户 ID 和调用者身份。身份检查需要有效的 AWS 凭证，并且能够访问 AWS STS。",
+    "Check which AWS account, identity, and region a deployment would use. The skill documents two AWS CLI checks: `aws configure list` shows the effective profile and region, and `aws sts get-caller-identity` returns the account ID and caller identity. The identity check requires usable AWS credentials and access to AWS STS."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/skills/hf-cloud-aws-context-discovery/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-10"
+}
