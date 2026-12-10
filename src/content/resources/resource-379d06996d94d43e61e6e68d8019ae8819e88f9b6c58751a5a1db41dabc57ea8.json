@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "实施规划",
+      "Implementation planning"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-379d06996d94d43e61e6e68d8019ae8819e88f9b6c58751a5a1db41dabc57ea8",
+  "identity": "github-skill:1103643573:skills/.curated/notion-spec-to-implementation/SKILL.md",
+  "name": "notion-spec-to-implementation",
+  "platforms": [
+    "Codex"
+  ],
+  "repository": "https://github.com/openai/skills",
+  "repositoryId": "1103643573",
+  "site": "https://github.com/openai/skills/blob/main/skills/.curated/notion-spec-to-implementation/SKILL.md",
+  "sourcePath": "skills/.curated/notion-spec-to-implementation/SKILL.md",
+  "sourceSignature": "1e1cba2e63fc5d2b16af2e7e1f3a2dbc5864d982995eaad98587c76e44da6f97",
+  "summary": [
+    "据发布者文档，这项 Codex 技能可将 Notion 中的产品需求文档或功能规格转为相互关联的实施计划和任务，并在 Notion 中持续更新进度。使用时需通过 Notion 的搜索和读取工具找到并读取规格文档。技能提供可复用的计划与任务模板，以及界面组件、API 功能和数据库迁移的完整示例。",
+    "The publisher documents a Codex skill that turns a Notion PRD or feature spec into a linked implementation plan and tasks in Notion, with ongoing status updates. It requires access to Notion search and fetch tools to locate and read the spec. The skill includes reusable plan and task templates and walkthroughs for UI components, API features, and database migrations."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/openai/skills/blob/main/skills/.curated/notion-spec-to-implementation/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-10"
+}
