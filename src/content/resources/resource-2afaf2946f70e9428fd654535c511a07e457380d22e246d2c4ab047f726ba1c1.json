@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "位图生成与编辑",
+      "Raster image generation and editing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-2afaf2946f70e9428fd654535c511a07e457380d22e246d2c4ab047f726ba1c1",
+  "identity": "github-skill:1103643573:skills/.system/imagegen/SKILL.md",
+  "name": "imagegen",
+  "platforms": [
+    "Codex"
+  ],
+  "repository": "https://github.com/openai/skills",
+  "repositoryId": "1103643573",
+  "site": "https://github.com/openai/skills/blob/main/skills/.system/imagegen/SKILL.md",
+  "sourcePath": "skills/.system/imagegen/SKILL.md",
+  "sourceSignature": "6f6fde4b0bfb2af03915adb61d57d08f286c474178934307498a877256662ac6",
+  "summary": [
+    "发布者的指南演示了如何向 Codex 提供需求说明，生成落地页的位图主视觉，或替换现有产品照片的背景。默认使用 Codex 内置的 `image_gen` 工具，无需 API 密钥。备用脚本 `scripts/image_gen.py` 仅在明确要求使用命令行时启用，且需要 `OPENAI_API_KEY`。",
+    "The publisher’s guide shows how to brief Codex to generate a raster hero image for a landing page or replace the background in an existing product photo. The default path uses Codex’s built-in `image_gen` tool without an API key. The `scripts/image_gen.py` fallback requires an explicit request to use the CLI and an `OPENAI_API_KEY`."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/openai/skills/blob/main/skills/.system/imagegen/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-10"
+}
