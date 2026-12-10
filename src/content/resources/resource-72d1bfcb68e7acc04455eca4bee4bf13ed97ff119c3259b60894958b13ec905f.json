@@ -2,8 +2,8 @@
   "addedAt": "2026-11-27",
   "categories": [
     [
-      "AI 编程辅助",
-      "AI Coding Assistance"
+      "编辑器内编程辅助",
+      "Editor-based coding assistance"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,18 +15,25 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/watta-ai/watta-ai-vscode",
-  "sourceSignature": "1acc17936b9b081bc69dee155367b0152e3469d18c1a7e23d5a694409df12b0e",
+  "sourceSignature": "aa35c5f3d3cadc39d5bff0d35b7de9fab8985b34bc531b5212c61b9cfcea342f",
   "summary": [
-    "据发布者介绍，Watta 是一款面向 VS Code 的编程代理和聊天扩展，可编辑多个文件、提供行内代码补全、审查和重构代码，以及编写测试。",
-    "The publisher describes Watta as a coding agent and chat extension for VS Code that can edit multiple files, suggest inline completions, review and refactor code, and write tests."
+    "在 VS Code 中使用 Watta 跨文件重构代码或编写测试。据发布方介绍，通过一个 Watta 账号即可使用多个模型，无需分别配置各模型供应商的 API 密钥。[Open VSX 扩展页面](https://open-vsx.org/extension/watta-ai/watta-ai-vscode)",
+    "Use Watta in VS Code to refactor code across multiple files or write tests. The publisher says one Watta account gives you access to multiple models without separate provider API keys. [Open VSX listing](https://open-vsx.org/extension/watta-ai/watta-ai-vscode)"
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-10",
   "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=100&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=1400&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=1475&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=1500&query=Claude&size=25",
     "https://open-vsx.org/api/-/search?offset=25&query=coding+assistant&size=25",
     "https://open-vsx.org/api/-/search?offset=50&query=coding+assistant&size=25",
-    "https://open-vsx.org/api/-/search?offset=75&query=AI+assistant&size=25"
+    "https://open-vsx.org/api/-/search?offset=75&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=825&query=Copilot&size=25",
+    "https://open-vsx.org/api/-/search?offset=850&query=Copilot&size=25"
   ],
-  "verifiedAt": "2026-11-27",
-  "version": "0.19.25"
+  "verifiedAt": "2026-12-10",
+  "version": "0.19.66"
 }
