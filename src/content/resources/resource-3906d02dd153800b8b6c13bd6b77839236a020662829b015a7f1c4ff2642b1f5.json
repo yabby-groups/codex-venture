@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "应用部署",
+      "Application deployment"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-3906d02dd153800b8b6c13bd6b77839236a020662829b015a7f1c4ff2642b1f5",
+  "identity": "github-skill:1103643573:skills/.curated/vercel-deploy/SKILL.md",
+  "name": "vercel-deploy",
+  "platforms": [
+    "Codex"
+  ],
+  "repository": "https://github.com/openai/skills",
+  "repositoryId": "1103643573",
+  "site": "https://github.com/openai/skills/blob/main/skills/.curated/vercel-deploy/SKILL.md",
+  "sourcePath": "skills/.curated/vercel-deploy/SKILL.md",
+  "sourceSignature": "a4b667f9a5f34182227d9377bab2a01f8878b3e74f0e6132a4965f0d2df90777",
+  "summary": [
+    "据发布者说明，使用 vercel-deploy 技能时，可以让 Codex 将应用或网站部署到 Vercel，并获取用于审阅的预览链接。该技能依赖 Vercel CLI，默认创建预览部署。部署到生产环境需要明确提出。",
+    "The publisher’s vercel-deploy skill lets you ask Codex to deploy an app or website to Vercel and get a preview link for review. It uses the Vercel CLI and defaults to a preview deployment. Production deployment requires an explicit request."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/openai/skills/blob/main/skills/.curated/vercel-deploy/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
