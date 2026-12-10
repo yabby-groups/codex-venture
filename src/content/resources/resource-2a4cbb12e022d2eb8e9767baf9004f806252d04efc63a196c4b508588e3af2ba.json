@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "Python 交互式演示开发",
+      "Interactive Python demo development"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-2a4cbb12e022d2eb8e9767baf9004f806252d04efc63a196c4b508588e3af2ba",
+  "identity": "github-skill:1102903896:skills/huggingface-gradio/SKILL.md",
+  "name": "huggingface-gradio",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md",
+  "sourcePath": "skills/huggingface-gradio/SKILL.md",
+  "sourceSignature": "f1c03bf8326c18f9f8e98657e18cce008e2529be50767893aa54f50a71037811",
+  "summary": [
+    "使用 Hugging Face 的 Gradio 技能，借助 Gradio 构建或调试 Python 交互式网页演示。可先从 `references/examples.md` 的示例代码入手，再查阅组件与事件监听器的签名，核对输入和回调的连接方式。",
+    "Use the Hugging Face Gradio skill to build or debug interactive Python web demos with Gradio. Start with `references/examples.md` for example code, then use the component and event-listener signature references to check how inputs and callbacks are wired."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-10"
+}

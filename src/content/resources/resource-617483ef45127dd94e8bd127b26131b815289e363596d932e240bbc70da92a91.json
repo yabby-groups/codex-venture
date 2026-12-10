@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "标签式图像生成",
+      "Tag-based image generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-617483ef45127dd94e8bd127b26131b815289e363596d932e240bbc70da92a91",
+  "identity": "hf:laxhar/noobai-xl-vpred-1.0",
+  "name": "Laxhar/noobai-XL-Vpred-1.0",
+  "site": "https://huggingface.co/Laxhar/noobai-XL-Vpred-1.0",
+  "sourceSignature": "4335760576c2bf45c5b57530cfc5f36e213fdcbb3fc331838984f7f062e33445",
+  "summary": [
+    "使用 Hugging Face 上的文生图模型 NoobAI XL Vpred 1.0，通过结构化标签指定角色和系列。可按发布者给出的提示词顺序起步，先写主体数量和类型，再写角色、系列、艺术家及其他标签。模型卡禁止有害或违法用途，包括骚扰和威胁。",
+    "Use NoobAI XL Vpred 1.0, a text-to-image model listed on Hugging Face, to prompt for characters and series using structured tags. Start with the publisher’s caption order, which places subject count and type before character, series, artist, and other tags. The model card prohibits harmful or illegal uses, including harassment and threats."
+  ],
+  "tags": [
+    "text-to-image"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Laxhar/noobai-XL-Vpred-1.0/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTA3ODQzLCJfaWQiOnsiJGd0IjoiNjllYzg3NmRiMjE4ZWU3MDJkMDE5NzM4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTA3ODQzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNJejV3UUlhQ1NFQUFBQUFNRlQ2UUJvT1dneHA3SWR0c2hqdWNDMEJsemdpRGxvTWFleUhiYklZN25BdEFaYzQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Nzc5OTksIl9pZCI6eyIkZ3QiOiI2YWQ3NzFkNDY2NjU4MDI2ZTFjMGQ3ZjYifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo3Nzk5OX19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDUDM2elFJYUNTRUFBQUFBOEFyelFCb09XZ3hxMTNIVVptV0FKdUhBMS9ZaURsb01hdGR4MUdabGdDYmh3TmYyIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-10"
+}

@@ -1,0 +1,34 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "AI 编程用量监控",
+      "AI coding usage monitoring"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-00cf39655650a1ea45e89aea12ae6c6e33f9ac0f505333359f7beeb99e9d2532",
+  "identity": "openvsx:optimaizr.optimaizr-vscode",
+  "install": "https://open-vsx.org/extension/optimAIzr/optimaizr-vscode",
+  "name": "optimAIzr: Claude Code, Codex & opencode savings",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/optimAIzr/optimaizr-vscode",
+  "sourceSignature": "bbc4adec5ac444d8c602a648bb4ccdc238896dcdcf1dd7fb1f87a4b97d1233b8",
+  "summary": [
+    "在 Open VSX 获取 optimAIzr，查看 Claude Code、Codex 和 opencode 的使用成本与预计节省金额。发布者称数据处理在本机完成，并将缓存到期提醒、上下文大小和五小时用量窗口列为 Claude Code 专属功能。https://open-vsx.org/extension/optimAIzr/optimaizr-vscode",
+    "Find optimAIzr on Open VSX to review usage costs and estimated savings for Claude Code, Codex, and opencode. The publisher says processing stays on your machine and lists cache expiry alerts, context size, and a five-hour usage window specifically for Claude Code. https://open-vsx.org/extension/optimAIzr/optimaizr-vscode"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=150&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=175&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=2525&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=775&query=coding+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=800&query=coding+assistant&size=25"
+  ],
+  "verifiedAt": "2026-12-10",
+  "version": "0.1.4"
+}
