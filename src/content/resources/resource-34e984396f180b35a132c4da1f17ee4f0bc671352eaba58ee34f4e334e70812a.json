@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "界面调试与测试",
+      "UI Debugging and Testing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-34e984396f180b35a132c4da1f17ee4f0bc671352eaba58ee34f4e334e70812a",
+  "identity": "github-skill:1103643573:skills/.curated/playwright-interactive/SKILL.md",
+  "name": "playwright-interactive",
+  "platforms": [
+    "Codex"
+  ],
+  "repository": "https://github.com/openai/skills",
+  "repositoryId": "1103643573",
+  "site": "https://github.com/openai/skills/blob/main/skills/.curated/playwright-interactive/SKILL.md",
+  "sourcePath": "skills/.curated/playwright-interactive/SKILL.md",
+  "sourceSignature": "6634a9d196d8f14cefa0e20ceecb3f49c1aa50f364794799e2ea5e75837d6159",
+  "summary": [
+    "据技能文档，可在 Codex 中使用持久的 Playwright 会话，对本地 Web 或 Electron 应用执行功能检查并查看截图，在多轮调试中复用同一批浏览器句柄。开始前需启用 `js_repl`，并确认目标工作区能导入 Playwright。切换工作区后需重新设置。",
+    "The skill documentation describes using a persistent Playwright session in Codex to run functional checks and review screenshots of local web or Electron apps while keeping the same browser handles across iterations. Start by enabling `js_repl` and checking that Playwright imports in the target workspace. Repeat setup when switching workspaces."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/openai/skills/blob/main/skills/.curated/playwright-interactive/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-10"
+}
