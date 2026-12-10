@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "开发者文档检索",
+      "Developer Documentation Lookup"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-38f61ef53eee6c3df2056fe0b1253989fbc85e8a5035f4f8d19c50e16c107230",
+  "identity": "github-skill:1103643573:skills/.curated/openai-docs/SKILL.md",
+  "name": "openai-docs",
+  "platforms": [
+    "Codex"
+  ],
+  "repository": "https://github.com/openai/skills",
+  "repositoryId": "1103643573",
+  "site": "https://github.com/openai/skills/blob/main/skills/.curated/openai-docs/SKILL.md",
+  "sourcePath": "skills/.curated/openai-docs/SKILL.md",
+  "sourceSignature": "b9159181b9ca4293298ffed9437b27fd5a7ec92e2913e2faec65caddc586e45a",
+  "summary": [
+    "据发布者介绍，openai-docs 是一项可复用的 Codex 技能，可根据用户提出的 OpenAI API、模型或 Codex 问题，给出附有官方出处的指导。API 问题先通过 OpenAI 开发者文档 MCP 服务检索，可在规范工具可用时查阅 OpenAPI 规范以核实必填字段。关于 Codex 的宽泛问题先查手册辅助工具，备用网页搜索仅限 OpenAI 官方域名。",
+    "The publisher describes openai-docs as a reusable Codex skill that takes questions about OpenAI APIs, models, or Codex and returns guidance with official citations. For API questions, it starts with the OpenAI Developer Docs MCP server and can check the OpenAPI spec for required fields when the spec tool is available. Broad Codex questions start with the manual helper, and fallback web searches are limited to official OpenAI domains."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/openai/skills/blob/main/skills/.curated/openai-docs/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
