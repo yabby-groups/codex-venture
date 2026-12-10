@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-10",
+  "categories": [
+    [
+      "编程代理会话可视化",
+      "Coding agent session visualization"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-00751d09eaf9d248351941ca1dd1bcb0a5027412e7c05f456c10364747573b30",
+  "identity": "openvsx:hieuv0711.cozy-agent-office-claude",
+  "install": "https://open-vsx.org/extension/hieuv0711/cozy-agent-office-claude",
+  "name": "Agent Office",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/hieuv0711/cozy-agent-office-claude",
+  "sourceSignature": "69ded9e3b0f2fb818e17036e16aa87c0c5d8bff3c02892ca766191403f25b8db",
+  "summary": [
+    "从 Open VSX 安装 Agent Office，即可在 3D 房间里查看以角色呈现的 Claude Code 会话。据发布者介绍，扩展会读取本机的 Claude Code 会话文件，并保持 Claude Code 本身的安装不变。https://open-vsx.org/extension/hieuv0711/cozy-agent-office-claude",
+    "Install Agent Office from Open VSX to see your Claude Code sessions as characters in a 3D room. The publisher says the extension reads Claude Code’s local session files and leaves the Claude Code installation untouched. https://open-vsx.org/extension/hieuv0711/cozy-agent-office-claude"
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=150&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-12-10",
+  "version": "0.1.1"
+}
