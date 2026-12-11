@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "静态网站发布",
+      "Static Website Publishing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-e26ec14b7eb82cf2fa72328408d6a7a15aca8f450a4e22823134f83817ae2e48",
+  "identity": "github-skill:1102903896:mcp-skills/ptc/hf-space-static/SKILL.md",
+  "name": "hf-space-static",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/ptc/hf-space-static/SKILL.md",
+  "sourcePath": "mcp-skills/ptc/hf-space-static/SKILL.md",
+  "sourceSignature": "7f730079e2bda21eaa18b598f11d955e902bdc102f36b164a8826bcc2ebec594",
+  "summary": [
+    "通过 MCP 将可直接提供访问的 HTML/CSS/JS 网站或报告发布到 Hugging Face Spaces，或更新已有页面。发布方指南从检查登录状态入手，并说明了可复用的发布文件：配置静态 SDK 的 README 和默认名为 index.html 的页面入口文件。此流程需要仓库写入权限。指南指出，创建 Space 时需选定可见性，之后无法通过 MCP 更改。",
+    "Publish or update a ready-to-serve HTML/CSS/JS site or report on Hugging Face Spaces over MCP. The publisher’s guide starts with an authentication check and documents the reusable files: a README configured for the static SDK and a page entry file, which defaults to index.html. This workflow requires repository write access. The guide says to choose visibility when creating the Space because MCP cannot change it afterward."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/ptc/hf-space-static/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
