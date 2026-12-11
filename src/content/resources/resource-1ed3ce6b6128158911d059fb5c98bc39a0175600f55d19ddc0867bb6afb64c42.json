@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "交互式演示部署",
+      "Interactive Demo Deployment"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-1ed3ce6b6128158911d059fb5c98bc39a0175600f55d19ddc0867bb6afb64c42",
+  "identity": "github-skill:1102903896:mcp-skills/review/legacy/hf-space-artifact/SKILL.md",
+  "name": "hf-space-artifact",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/review/legacy/hf-space-artifact/SKILL.md",
+  "sourcePath": "mcp-skills/review/legacy/hf-space-artifact/SKILL.md",
+  "sourceSignature": "2bf28013f028d958af067c4a87e7a40c79944e89ddcf43a41f8aa31184257a4b",
+  "summary": [
+    "发布者提供了一套工作流，可将静态 HTML 和 JavaScript 或 Python Gradio 应用发布为可通过链接分享的 Hugging Face Space。工作流以应用文件为输入，通过 `create_repo` 创建 Space，用 `hf_fs_write` 写入文件，再用 `hub_repo_details` 检查仓库。该流程以已认证的 Hugging Face MCP 连接为前提。",
+    "The publisher describes a workflow for turning static HTML and JavaScript or a Python Gradio app into a shareable Hugging Face Space. It takes app files, creates the Space with `create_repo`, writes the files with `hf_fs_write`, and checks the repository with `hub_repo_details`. The workflow assumes an authenticated Hugging Face MCP connection."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/review/legacy/hf-space-artifact/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
