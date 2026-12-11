@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "云端批处理",
+      "Cloud batch computing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-32a4b64668f380fd237d90d1f1908f256d19efd9190c7b74566384fa5c08ee43",
+  "identity": "github-skill:1102903896:mcp-skills/review/legacy/hf-jobs/SKILL.md",
+  "name": "hf-jobs",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/review/legacy/hf-jobs/SKILL.md",
+  "sourcePath": "mcp-skills/review/legacy/hf-jobs/SKILL.md",
+  "sourceSignature": "de00a84b1003c8ca28fcf30a9f9c7cf56cc24d01580ce9ba13422191dc1582a8",
+  "summary": [
+    "通过 `hf_jobs` MCP 工具提交 Python uv 脚本或 Docker 命令，在 Hugging Face 云端 CPU 或 GPU 上批量处理数据集或评估模型。发布方文档说明，可用 `{}` 调用 `hf_jobs` 查看用法。作业可无人值守运行，完整任务须写入提交的脚本或命令，且发布方说明作业运行期间会向作业所有者计费。",
+    "Submit a Python uv script or Docker command through the `hf_jobs` MCP tool to run dataset processing or model evaluation on Hugging Face cloud CPUs or GPUs. The publisher documents calling `hf_jobs` with `{}` for usage. Jobs can run unattended. The entire workload must be in the submitted script or command, and the publisher says the job owner is billed while it runs."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/review/legacy/hf-jobs/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
