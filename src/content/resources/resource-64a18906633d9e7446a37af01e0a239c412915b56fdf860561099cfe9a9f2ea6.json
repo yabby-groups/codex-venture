@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "视频生成",
+      "Video Generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-64a18906633d9e7446a37af01e0a239c412915b56fdf860561099cfe9a9f2ea6",
+  "identity": "hf:oliviarossi/minimax-h3-hybrid-dmad-pdmd",
+  "name": "OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD",
+  "site": "https://huggingface.co/OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD",
+  "sourceSignature": "4f9910b4fa83a8b2a1777161c001c6c5fd11f54eab01ec7746981808651c2a1a",
+  "summary": [
+    "模型卡介绍了如何在 ComfyUI 中通过文本或图像生成视频，并提供 W6A8 和 INT8 两种权重。在 Load Diffusion Model 节点中选择任一权重文件。文档所示流程还要求在 Dual VAE Loader 中同时加载 MiniMax Video VAE 和 Audio VAE。",
+    "The model card describes generating video from text or images in ComfyUI with a choice of W6A8 or INT8 weights. Select either weight file in Load Diffusion Model. The documented workflow also requires both the MiniMax Video VAE and Audio VAE in Dual VAE Loader."
+  ],
+  "tags": [
+    "text-to-video"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzgzOTcsIl9pZCI6eyIkZ3QiOiI2N2JlYWM3OTljMGY0MTFhY2I1YjcyZGIifX0seyJkb3dubG9hZHMiOnsiJGx0IjozODM5N319LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTE9xOWdFYUNTRUFBQUFBb0wvaVFCb09XZ3hudnF4NW5BOUJHc3RiY3RzaURsb01aNzZzZVp3UFFSckxXM0xiIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NjE0MDIsIl9pZCI6eyIkZ3QiOiI2NzRiZmI4MjdkNjc0OGRlZjJlODBlZjkifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo2MTQwMn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTGFuNFFJYUNTRUFBQUFBUVB2dFFCb09XZ3huUy91Q2ZXZEkzdkxvRHZraURsb01aMHY3Z24xblNON3k2QTc1In0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-11"
+}

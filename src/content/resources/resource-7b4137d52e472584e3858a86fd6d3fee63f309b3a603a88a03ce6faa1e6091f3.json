@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "静态网站部署",
+      "Static Site Deployment"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-7b4137d52e472584e3858a86fd6d3fee63f309b3a603a88a03ce6faa1e6091f3",
+  "identity": "github-skill:1102903896:mcp-skills/legacy/hf-space-static/SKILL.md",
+  "name": "hf-space-static",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/legacy/hf-space-static/SKILL.md",
+  "sourcePath": "mcp-skills/legacy/hf-space-static/SKILL.md",
+  "sourceSignature": "b249a5d45d3471af7f0366ba7426c2c9dac22e3e0c8c30a486adac038639add7",
+  "summary": [
+    "该技能文档提供了一套 MCP 流程，可将可直接托管的 HTML、CSS 和 JavaScript 发布到 Hugging Face Spaces，或更新已有的静态网站和报告。先用 `hf_whoami` 检查登录状态。该流程需要仓库写入权限，且文档指出，必须在创建时选定可见性，因为此 MCP 接口之后无法修改。",
+    "The skill documents an MCP workflow for publishing or updating ready-to-serve HTML, CSS, and JavaScript as a static site or report on Hugging Face Spaces. Start by checking sign-in with `hf_whoami`. The workflow requires repository write access, and the guide says to choose visibility at creation because its MCP interface cannot change it later."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/legacy/hf-space-static/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
