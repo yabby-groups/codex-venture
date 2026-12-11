@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "智能体会话记录分享",
+      "Agent Trace Sharing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-ba8498c31655ba182447ceee30448ad1512edce32a007ff742cfb7f133f77ac2",
+  "identity": "github-skill:1102903896:mcp-skills/legacy/hf-share-trace/SKILL.md",
+  "name": "hf-share-trace",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/legacy/hf-share-trace/SKILL.md",
+  "sourcePath": "mcp-skills/legacy/hf-share-trace/SKILL.md",
+  "sourceSignature": "2a70999bb6d5b6bbcd13f0ec67bbcfe1668068b737b5c2c8af6f4ffa260ef8b5",
+  "summary": [
+    "发布方说明了如何将智能体会话记录上传到 Hugging Face Hub。Hub 可直接渲染 Claude Code、Codex 等工具的受支持格式。单份记录可存入 Storage Bucket，整理好的基准测试记录可发布为 Dataset。上传需要登录 Hugging Face，并拥有目标位置的写入权限。由于记录可能包含密钥和私有代码，文档将私有可见性设为默认。",
+    "The publisher documents how to upload agent session traces to Hugging Face Hub, which can render supported formats from tools such as Claude Code and Codex. The skill uses Storage Buckets for individual traces and Datasets for curated benchmarks. Uploading requires Hugging Face authentication and write access to the destination. The documented default is private because traces can contain secrets and private code."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/legacy/hf-share-trace/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
