@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-12",
+  "categories": [
+    [
+      "远程代码运行与调试",
+      "Remote code execution and debugging"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-ef75a9649823a8ac41ddfccc41937a67c2f3837364b376a1a3f81979f9dc4367",
+  "identity": "github-skill:1102903896:mcp-skills/review/ptc/hf-sandbox/SKILL.md",
+  "name": "hf-sandbox",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/review/ptc/hf-sandbox/SKILL.md",
+  "sourcePath": "mcp-skills/review/ptc/hf-sandbox/SKILL.md",
+  "sourceSignature": "24c1ccf03ef54594cdc79b9d63fdd0220f2a4935eb4d8d084e4b8d8024b900d4",
+  "summary": [
+    "用 `hf_sandbox_create` 在 Hugging Face 上启动 CPU 或 GPU Linux 沙盒，再通过 MCP 工具运行命令和编辑文件，逐步调试脚本或迭代实验。据发布方介绍，文件和已安装的软件包会在多次调用之间保留，直到沙盒结束，沙盒运行期间每分钟都向所有者计费。",
+    "Start a CPU or GPU Linux sandbox on Hugging Face with `hf_sandbox_create`, then use the MCP tools to run commands and edit files while debugging a script or iterating on an experiment. The publisher says files and installed packages persist between calls until the sandbox ends, and the owner is billed for every minute it stays up."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/review/ptc/hf-sandbox/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-12"
+}
