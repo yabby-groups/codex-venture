@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "智能体运行记录分享",
+      "Agent trace sharing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-d3a5024d9fe2573f221f1d6ae95e5443125d7e999f0b48ab95d1c59e1002a2d8",
+  "identity": "github-skill:1102903896:mcp-skills/ptc/hf-share-trace/SKILL.md",
+  "name": "hf-share-trace",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/ptc/hf-share-trace/SKILL.md",
+  "sourcePath": "mcp-skills/ptc/hf-share-trace/SKILL.md",
+  "sourceSignature": "b165e6e648cd12c8965f44caba42b7942ffe081cb1d2d330f5ca307b6b1e708f",
+  "summary": [
+    "hf-share-trace 的发布者说明了如何将 Claude Code 或 Codex 的会话 JSONL 文件上传到 Hugging Face Hub，由 Hub 原生渲染。单次或持续更新的记录可存入存储桶，整理后的基准测试记录可存入数据集。开始前需确认已登录 Hub，并拥有目标位置的写入权限。记录可能包含提示词、工具输入输出、本地路径、私有代码和密钥，因此流程默认设为私有。公开前需移除敏感内容。",
+    "The hf-share-trace publisher documents how to upload a Claude Code or Codex session JSONL file to Hugging Face Hub for native rendering. Use a storage bucket for individual or rolling traces, or a dataset for a curated benchmark. Start by checking Hub sign-in and write access to the destination. The workflow defaults to private visibility because traces can contain prompts, tool inputs and outputs, local paths, private code, and secrets. Redact sensitive content before publishing."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/ptc/hf-share-trace/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
