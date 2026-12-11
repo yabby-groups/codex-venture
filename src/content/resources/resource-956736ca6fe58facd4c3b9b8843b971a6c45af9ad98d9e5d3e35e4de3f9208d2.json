@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "远程开发与实验",
+      "Remote Development and Experimentation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-956736ca6fe58facd4c3b9b8843b971a6c45af9ad98d9e5d3e35e4de3f9208d2",
+  "identity": "github-skill:1102903896:mcp-skills/review/legacy/hf-sandbox/SKILL.md",
+  "name": "hf-sandbox",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/review/legacy/hf-sandbox/SKILL.md",
+  "sourcePath": "mcp-skills/review/legacy/hf-sandbox/SKILL.md",
+  "sourceSignature": "7ba0857c836450aa6408cb368efee146053ac2837310d045dbdb5c15227143df",
+  "summary": [
+    "技能文档介绍，可用 `hf_sandbox` 在 Hugging Face 上启动 CPU 或 GPU Linux 沙箱，再通过 `hf_sandbox_exec` 和 `hf_sandbox_fs` 分多次调用调试脚本和处理文件。文件和已安装的软件包会保留到沙箱结束。文档注明，沙箱运行期间按分钟向所有者计费。",
+    "The skill documentation describes using `hf_sandbox` to start a CPU or GPU Linux sandbox on Hugging Face, then `hf_sandbox_exec` and `hf_sandbox_fs` to debug scripts and work with files across calls. Files and installed packages persist until the sandbox ends. The documentation says the owner is billed for every minute it stays up."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/review/legacy/hf-sandbox/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}

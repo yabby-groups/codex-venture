@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "语言模型评估与微调",
+      "Language Model Evaluation and Fine-Tuning"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-65154e64b737373aab05d30b6bfd0a46bfd49c540a259bb4784d7d02107be686",
+  "identity": "hf:facebook/opt-125m",
+  "name": "facebook/opt-125m",
+  "site": "https://huggingface.co/facebook/opt-125m",
+  "sourceSignature": "9ee2b2a3e595434edfdc7b6879e11d858103f7e57b4f1dcb5b709c5d622fb2a0",
+  "summary": [
+    "Meta 的模型卡介绍，可将英文预训练检查点 OPT-125M 用作提示词评估或文本生成的基线，再利用 Transformers 的因果语言建模示例针对下游任务微调。模型卡提醒，未经筛选的互联网训练数据使模型存在明显偏见。",
+    "Meta’s model card describes OPT-125M as an English pretrained checkpoint you can use as a baseline for prompt-based evaluation or text generation, then fine-tune on a downstream task using the Transformers causal language modeling example. The card warns that unfiltered internet training data makes the model strongly biased."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzIzMSwiX2lkIjp7IiRndCI6IjY3YzMyYWExOWVkZjEwYTVhNTJkOGQxNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjMyMzF9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/facebook/opt-125m/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
