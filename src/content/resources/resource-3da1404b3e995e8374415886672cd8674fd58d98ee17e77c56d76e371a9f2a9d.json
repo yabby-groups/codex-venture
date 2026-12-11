@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-12",
+  "categories": [
+    [
+      "设计转代码",
+      "Design-to-code implementation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-3da1404b3e995e8374415886672cd8674fd58d98ee17e77c56d76e371a9f2a9d",
+  "identity": "github-skill:1103643573:skills/.curated/figma-implement-design/SKILL.md",
+  "name": "figma-implement-design",
+  "platforms": [
+    "Codex"
+  ],
+  "repository": "https://github.com/openai/skills",
+  "repositoryId": "1103643573",
+  "site": "https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md",
+  "sourcePath": "skills/.curated/figma-implement-design/SKILL.md",
+  "sourceSignature": "1fbc461dc328bf1bb6e415376fb323fa02dda8d1e5cf46dba1cfc5f7988069ff",
+  "summary": [
+    "发布者提供的 Codex 技能以带节点 ID 的 Figma 设计链接为输入，引导 Codex 使用设计令牌和 Figma MCP 服务器返回的素材，在你的代码仓库中实现对应组件或布局。该流程需要访问 Figma MCP 服务器，操作范围限于仓库代码。",
+    "The publisher’s Codex skill takes a Figma design URL with a node ID and guides Codex in implementing that component or layout in your repository using design tokens and assets returned by the Figma MCP server. It requires access to that server and is limited to repository code changes."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/openai/skills/blob/main/skills/.curated/figma-implement-design/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-12"
+}
