@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-11",
+  "categories": [
+    [
+      "云端批处理",
+      "Cloud batch computing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-70c308bbe98ee7fa74eb7c7e5f5844eeb699b43f144801e2919a4bcdc4d43b3b",
+  "identity": "github-skill:1102903896:mcp-skills/review/ptc/hf-jobs/SKILL.md",
+  "name": "hf-jobs",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/review/ptc/hf-jobs/SKILL.md",
+  "sourcePath": "mcp-skills/review/ptc/hf-jobs/SKILL.md",
+  "sourceSignature": "7efdbc0f76b161752e0fff6b93c705b76e766f4d1edc6e315fb2596604dc540a",
+  "summary": [
+    "通过 `hf_job_run` 提交 Python `uv` 脚本或 Docker 工作负载，再用 `hf_job_logs` 查看运行日志。据发布方说明，可用云端 CPU 或 GPU 无人值守地执行数据集处理、评估和批量推理等任务。作业在 Hugging Face 基础设施上的容器内运行，费用按运行时长向作业所有者收取。",
+    "Submit a Python `uv` script or a Docker workload through `hf_job_run`, then inspect its output with `hf_job_logs`. The publisher documents cloud CPU and GPU execution for unattended tasks such as dataset processing, evaluation, and batch inference. The job runs in a container on Hugging Face infrastructure and bills the owner for its runtime."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/review/ptc/hf-jobs/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-11"
+}
