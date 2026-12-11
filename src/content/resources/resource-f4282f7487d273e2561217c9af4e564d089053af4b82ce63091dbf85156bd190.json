@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-12",
+  "categories": [
+    [
+      "应用与演示发布",
+      "App and Demo Publishing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-11",
+  "id": "resource-f4282f7487d273e2561217c9af4e564d089053af4b82ce63091dbf85156bd190",
+  "identity": "github-skill:1102903896:mcp-skills/review/ptc/hf-space-artifact/SKILL.md",
+  "name": "hf-space-artifact",
+  "repository": "https://github.com/huggingface/skills",
+  "repositoryId": "1102903896",
+  "site": "https://github.com/huggingface/skills/blob/main/mcp-skills/review/ptc/hf-space-artifact/SKILL.md",
+  "sourcePath": "mcp-skills/review/ptc/hf-space-artifact/SKILL.md",
+  "sourceSignature": "3884c2adfb285b3f0ed057cf6dedd63fe9a98b7b84259175459e62a6d48e338c",
+  "summary": [
+    "hf-space-artifact 技能说明如何将静态 HTML/JS 文件或 Python Gradio 应用发布为可分享的 Hugging Face Space。该流程依赖已通过身份验证的 Hugging Face MCP 连接来创建 Space、一次性提交应用文件并检查仓库。Hugging Face 会构建应用，并通过 Space 链接提供访问。",
+    "The hf-space-artifact skill documents how to turn static HTML/JS or a Python Gradio app into a shareable Hugging Face Space. It uses an authenticated Hugging Face MCP connection to create the Space, commit the app files together, and check the repository. Hugging Face builds and serves the app at a Space URL."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/huggingface/skills/blob/main/mcp-skills/review/ptc/hf-space-artifact/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-12"
+}
