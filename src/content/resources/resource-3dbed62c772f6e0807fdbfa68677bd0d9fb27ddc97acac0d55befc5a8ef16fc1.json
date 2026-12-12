@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-12",
+  "categories": [
+    [
+      "文档协作撰写",
+      "Document Co-authoring"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-3dbed62c772f6e0807fdbfa68677bd0d9fb27ddc97acac0d55befc5a8ef16fc1",
+  "identity": "github-skill:1061953414:skills/doc-coauthoring/SKILL.md",
+  "name": "doc-coauthoring",
+  "platforms": [
+    "Claude"
+  ],
+  "repository": "https://github.com/anthropics/skills",
+  "repositoryId": "1061953414",
+  "site": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
+  "sourcePath": "skills/doc-coauthoring/SKILL.md",
+  "sourceSignature": "c5a8bfcdb52c0b619ea56f0d5e713be1c4765ae9f4ebfaf89cfead759d48e8fc",
+  "summary": [
+    "在 Claude 中说明你要写的提案、技术规格或决策文档，即可启动 doc-coauthoring 流程。该技能引导你收集背景信息并完善草稿，再让 Claude 以读者身份审阅，以便修改它误解或难以读懂的段落。",
+    "Start the doc-coauthoring workflow in Claude by describing a proposal, specification, or decision document you want to write. The skill guides you from gathering context to refining a draft, then asks Claude to review it as a reader so you can revise sections it misunderstands or struggles to follow."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-12"
+}

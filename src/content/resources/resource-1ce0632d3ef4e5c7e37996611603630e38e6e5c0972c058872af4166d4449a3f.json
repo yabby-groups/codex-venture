@@ -2,8 +2,8 @@
   "addedAt": "2026-11-26",
   "categories": [
     [
-      "编码任务跟踪",
-      "Coding task tracking"
+      "编程代理任务管理",
+      "Coding Agent Task Management"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,18 +15,19 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/xnervwang/claude-code-plus",
-  "sourceSignature": "278150dd7bbdc6aaaf1561119c94711cd67e166e27c75ed7185f2b81cc886891",
+  "sourceSignature": "25f054b89418db8b8b5c1de9e17a109332c7d7d021b2fadce0e63bee44a01c12",
   "summary": [
-    "从 Open VSX 获取 Claude Code Plus。发布者称，扩展会安装 Agent Plus，并在 Claude Code 面板旁显示计划，方便在切换话题或压缩上下文后继续跟踪未完成的工作。你可以在一条消息里按行号更新多个事项。提议事项会保持讨论状态，直到你确认将其列为待办。",
-    "Get Claude Code Plus from Open VSX. The publisher says the extension installs Agent Plus and displays a plan beside the Claude Code panel so you can track open work across topics and context compaction. Reply by row number to update multiple items in one message. Proposed rows stay in discussion until you approve them as to-dos."
+    "从 Open VSX 获取 Claude Code Plus，在切换话题或压缩上下文后继续跟踪未完成的工作。据发布者介绍，扩展附带的 Agent Plus 会在 Claude Code 面板旁显示计划，你可以在一条消息里按行号回复多个条目。建议条目会留在讨论状态，直到你确认将其列为待办。",
+    "Get Claude Code Plus from Open VSX to review open work across topics and context compaction. The publisher says the extension bundles Agent Plus, which shows the plan beside the Claude Code panel and lets you reply to several items by row number in one message. Proposed items stay in discussion until you approve them as to-dos."
   ],
   "tested": false,
   "type": "plugins",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-12",
   "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25",
     "https://open-vsx.org/api/-/search?offset=2900&query=language+model&size=25",
     "https://open-vsx.org/api/-/search?offset=50&query=Claude&size=25"
   ],
-  "verifiedAt": "2026-12-04",
-  "version": "1.20.0"
+  "verifiedAt": "2026-12-12",
+  "version": "1.28.2"
 }

@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-12",
+  "categories": [
+    [
+      "文本转语音",
+      "Text-to-Speech"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-664661ff8a60deccdd508e5f031300fb63a43754d3384fa827f233324195ebef",
+  "identity": "hf:k2-fsa/omnivoice",
+  "name": "k2-fsa/OmniVoice",
+  "site": "https://huggingface.co/k2-fsa/OmniVoice",
+  "sourceSignature": "c5ba5d36872ec24c171560a686a361dac9768a9120e968cd1867e8565c3f5454",
+  "summary": [
+    "用 k2-fsa/OmniVoice 将文本转成语音，评估它在 Hugging Face 模型卡所列语言中的表现。发布者建议在新建的虚拟环境中安装 PyTorch 和 omnivoice 库。发布者注明预训练权重采用 CC BY-NC 许可，并禁止未经授权的声音克隆或身份冒充。",
+    "Use k2-fsa/OmniVoice to turn written text into speech and evaluate it for languages listed in the Hugging Face model card. The publisher directs users to install PyTorch and the omnivoice library, preferably in a fresh virtual environment. The publisher lists the pretrained weights under CC BY-NC and prohibits unauthorized voice cloning or impersonation."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NDQsIl9pZCI6eyIkZ3QiOiI2YWZiNDY2OGY1OTY5NTg0YzhlYWU5NmQifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo0NH19LHsiZG93bmxvYWRzIjpudWxsfV19&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/k2-fsa/OmniVoice/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-12"
+}
