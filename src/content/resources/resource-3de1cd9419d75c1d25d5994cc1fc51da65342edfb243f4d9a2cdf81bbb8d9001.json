@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-12",
+  "categories": [
+    [
+      "技能编写与评估",
+      "Skill authoring and evaluation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-3de1cd9419d75c1d25d5994cc1fc51da65342edfb243f4d9a2cdf81bbb8d9001",
+  "identity": "github-skill:1061953414:skills/skill-creator/SKILL.md",
+  "name": "skill-creator",
+  "platforms": [
+    "Claude"
+  ],
+  "repository": "https://github.com/anthropics/skills",
+  "repositoryId": "1061953414",
+  "site": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+  "sourcePath": "skills/skill-creator/SKILL.md",
+  "sourceSignature": "b7839fcc9ec704044e3c0b8501c000fe202c6f8e4426648f00f5329301aa9f53",
+  "summary": [
+    "据发布方介绍，可先起草 Claude 技能，再用示例提示词试跑。根据评估输出的 JSON 建议更新 `SKILL.md` 中的技能描述，并比较修改前后的评分，判断触发是否更准确。试跑要求 Claude 能访问技能草稿。",
+    "The publisher describes a workflow for drafting a Claude skill and trying it on sample prompts. Use the evaluator’s JSON recommendation to revise the description in `SKILL.md`, then compare before-and-after scores to see whether the skill triggers more accurately. Test runs require Claude to have access to the draft skill."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-12"
+}
