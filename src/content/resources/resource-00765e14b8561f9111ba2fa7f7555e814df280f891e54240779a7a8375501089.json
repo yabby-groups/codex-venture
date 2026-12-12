@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-12",
+  "categories": [
+    [
+      "Web 应用部署",
+      "Web application deployment"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-12",
+  "id": "resource-00765e14b8561f9111ba2fa7f7555e814df280f891e54240779a7a8375501089",
+  "identity": "github-skill:1135891523:.github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
+  "name": "azure-appservice-deploy",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
+  "sourcePath": ".github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
+  "sourceSignature": "15e6bb2950c851d32bdbf1ca19612efdf6c8208711286ac62e3f25df486990a8",
+  "summary": [
+    "使用此技能将 Python、Node.js、.NET、Java 或 PHP 应用代码部署到 Linux 版 Azure App Service。微软称，该技能会按需创建资源组、App Service 计划和 Web 应用，默认使用 P0v3。虚拟网络、Key Vault、数据库和基础设施即代码需交由单独的 azure-prepare 技能处理。",
+    "Use this skill to deploy Python, Node.js, .NET, Java, or PHP application code to Azure App Service on Linux. Microsoft says the skill creates the resource group, App Service plan, and web app if they are missing, using P0v3 by default. Virtual networks, Key Vault, databases, and infrastructure as code require the separate azure-prepare skill."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-12"
+}
