@@ -2,8 +2,8 @@
   "addedAt": "2026-12-03",
   "categories": [
     [
-      "AI 编程活动统计",
-      "AI Coding Activity Reporting"
+      "AI 编程活动报告",
+      "AI coding activity reporting"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,17 +15,19 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/haitham72/claude-report",
-  "sourceSignature": "3aef80cf04f0856cd8eff461df5e4d51a3eadb00388bbc7af185cf71971be946",
+  "sourceSignature": "efe40139e95bc3ce2156de1d223959b69aa8b0112fb37e5121ee383c31c72d5d",
   "summary": [
-    "从 Open VSX 安装 Claude Report，即可在同一个编辑器面板中分别查看 Claude Code、Codex、Antigravity 和 Cursor 的活动，并按项目生成月报。发布者称，该扩展依赖本地会话记录，不发送遥测数据。 https://open-vsx.org/extension/haitham72/claude-report",
-    "Install Claude Report from Open VSX to view per-agent activity for Claude Code, Codex, Antigravity, and Cursor in one editor panel and generate monthly reports by project. The publisher says the extension relies on local transcripts and sends no telemetry. https://open-vsx.org/extension/haitham72/claude-report"
+    "据发布者介绍，Claude Report 读取 Claude Code、Codex、Antigravity 和 Cursor 的本地会话记录，按智能体展示指标，并按项目生成月报，不发送遥测数据。统计依赖本地可用的会话记录。扩展可在 Open VSX 获取。https://open-vsx.org/extension/haitham72/claude-report",
+    "The publisher says Claude Report reads local transcripts from Claude Code, Codex, Antigravity, and Cursor to show per-agent metrics and monthly reports by project, without sending telemetry. It relies on locally available transcripts. The extension is listed on Open VSX. https://open-vsx.org/extension/haitham72/claude-report"
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-13",
   "verificationSources": [
     "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25",
-    "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25"
+    "https://open-vsx.org/api/-/search?offset=25&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=2625&query=AI+assistant&size=25"
   ],
-  "verifiedAt": "2026-12-03",
-  "version": "0.12.9"
+  "verifiedAt": "2026-12-13",
+  "version": "0.13.1"
 }
