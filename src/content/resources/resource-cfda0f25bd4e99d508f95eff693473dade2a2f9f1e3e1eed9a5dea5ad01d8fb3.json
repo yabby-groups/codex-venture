@@ -3,7 +3,7 @@
   "categories": [
     [
       "小说编辑与出版",
-      "Novel editing and publishing"
+      "Fiction editing and publishing"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,18 +15,19 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/nonahisa/novel-ai-assistant",
-  "sourceSignature": "3df9995f9b6032a5ab9df542786c6db1609ca690adeeb3ff7971e4445554e022",
+  "sourceSignature": "475be687b044dbe1f9ce27e9f9e1f0f44df21690f3ed4b81c02da71b4df0dd2a",
   "summary": [
-    "从 Open VSX 安装这款 VS Code 扩展，即可梳理小说情节、从原稿提取设定资料、校对、准备投稿，并导出 EPUB 或 PDF。据发布者介绍，AI 仅提供建议，原稿修改由作者自行完成。https://open-vsx.org/extension/nonahisa/novel-ai-assistant",
-    "Install this VS Code extension from Open VSX to outline a novel, extract setting notes from the manuscript, proofread, prepare submissions, and export EPUB or PDF. The publisher says the AI only offers suggestions, so authors apply manuscript edits themselves. https://open-vsx.org/extension/nonahisa/novel-ai-assistant"
+    "从 Open VSX 安装这款 VS Code 扩展，即可在同一编辑器中梳理情节、提取设定资料、校对并导出 EPUB 或 PDF。据发布者介绍，AI 可在本地运行，仅提供修改建议，稿件改动由作者自行应用。",
+    "Install this VS Code extension from Open VSX to outline plots, extract setting notes, proofread, and export EPUB or PDF from the same editor. The publisher says the AI can run locally and only suggests edits, so authors apply manuscript changes themselves."
   ],
   "tested": false,
   "type": "plugins",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-13",
   "verificationSources": [
     "https://open-vsx.org/api/-/search?offset=0&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=25&query=coding+assistant&size=25",
     "https://open-vsx.org/api/-/search?offset=50&query=coding+assistant&size=25"
   ],
-  "verifiedAt": "2026-12-09",
-  "version": "1.12.4"
+  "verifiedAt": "2026-12-13",
+  "version": "1.17.1"
 }
