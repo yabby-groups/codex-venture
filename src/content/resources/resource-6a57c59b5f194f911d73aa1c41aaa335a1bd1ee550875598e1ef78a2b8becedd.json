@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-13",
+  "categories": [
+    [
+      "本地文本生成",
+      "Local text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-6a57c59b5f194f911d73aa1c41aaa335a1bd1ee550875598e1ef78a2b8becedd",
+  "identity": "hf:kujira/underdog-saluki-27b-1.0-mtp-abliterated-gguf",
+  "name": "Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+  "site": "https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF",
+  "sourceSignature": "ef1f32e34f342e73353cb08aae38df4d737cbe50d47347475d896f49e05dfc8b",
+  "summary": [
+    "发布者提供用于本地文本生成的 270 亿参数 GGUF 模型，并列出英语和日语。用 llama.cpp 的 `llama-server` 加载 GGUF 文件，通过 `--spec-type draft-mtp` 启用推测式草稿生成。此模式需要支持 MTP 的 llama.cpp 构建版本。",
+    "The publisher provides a 27B GGUF model for local text generation and lists English and Japanese. Load the GGUF file with `llama-server` in llama.cpp and use `--spec-type draft-mtp` to enable speculative drafting. That mode requires a llama.cpp build with MTP support."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-Abliterated-GGUF/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTk3NDM1LCJfaWQiOnsiJGd0IjoiNjk4ZDZkYTRlN2UyMDk3ZDAzZTRkYmJhIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTk3NDM1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLcjh0UUlhQ1NFQUFBQUFkanNpUVJvT1dneHBqVzJrNStJSmZRUGsyN29pRGxvTWFZMXRwT2ZpQ1gwRDVOdTYifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzUxODI5LCJfaWQiOnsiJGd0IjoiNjZlOThhNGFlM2UzOTkxNjEwYjU0ZDAwIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NzUxODI5fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNQL0QyQUlhQ1NFQUFBQUFxdkVtUVJvT1dneG02WXBLNCtPWkZoQzFUUUFpRGxvTVp1bUtTdVBqbVJZUXRVMEEifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-13"
+}
