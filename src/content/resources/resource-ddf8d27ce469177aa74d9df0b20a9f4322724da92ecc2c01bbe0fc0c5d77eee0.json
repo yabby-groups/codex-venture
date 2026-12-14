@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-15",
+  "categories": [
+    [
+      "部署工作流",
+      "Deployment workflows"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-ddf8d27ce469177aa74d9df0b20a9f4322724da92ecc2c01bbe0fc0c5d77eee0",
+  "identity": "github-skill:1112540808:skills/deploy-to-vercel/SKILL.md",
+  "name": "deploy-to-vercel",
+  "repository": "https://github.com/vercel-labs/agent-skills",
+  "repositoryId": "1112540808",
+  "site": "https://github.com/vercel-labs/agent-skills/blob/main/skills/deploy-to-vercel/SKILL.md",
+  "sourcePath": "skills/deploy-to-vercel/SKILL.md",
+  "sourceSignature": "2f691f3023739664cfa3da48328e65d35fdde16fd853d1bc1d8e8b08f89b67ed",
+  "summary": [
+    "用于部署应用或网站并获取预览链接的 Vercel 技能。它会检查 CLI 身份验证和团队访问情况；发布方规定默认部署为预览版本，除非用户明确要求生产部署。",
+    "A Vercel deployment skill for deploying an application or website and obtaining a preview link. It checks CLI authentication and team access; the publisher specifies preview deployments by default unless production is explicitly requested."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/vercel-labs/agent-skills/blob/main/skills/deploy-to-vercel/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-15"
+}
