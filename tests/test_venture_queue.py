@@ -11,6 +11,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import collection_budget
 import venture_queue as queue
+import venture
 
 
 class QueueTests(unittest.TestCase):
@@ -55,6 +56,19 @@ class QueueTests(unittest.TestCase):
         self.db.execute('UPDATE tasks SET lease_expires_at=0')
         self.assertIsNone(queue.claim(self.db, 'editor', 'replacement'))
         self.assertEqual(self.db.execute('SELECT status FROM tasks').fetchone()[0], 'blocked')
+
+    def test_settlement_counts_later_batches_after_unstarted_batch(self):
+        with queue.transaction(self.db):
+            self.assertTrue(queue.reserve(self.db, 17, '2026-12-14', 100, None, 100, None))
+        receipt = {'batches': [
+            {'sessions': 0, 'usage': None},
+            {'sessions': 1, 'model': 'gpt-6-luna',
+             'usage': {'input_tokens': 12, 'output_tokens': 3}},
+        ]}
+        with patch.object(venture, 'configured_price', return_value=None):
+            self.assertTrue(venture.settle(self.db, 17, receipt))
+        row = self.db.execute('SELECT tokens,cost FROM model_usage WHERE task=17').fetchone()
+        self.assertEqual(tuple(row), (15, None))
 
     def test_regular_tasks_age_past_repeated_high_priority_work(self):
         queue.enqueue(self.db, 'collector', 'resource-sync', 'resources', priority=5)

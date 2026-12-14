@@ -223,8 +223,12 @@ def prepare(task, queued=False, excluded=(), demand_only=False, feedback=None):
     unlimited = os.environ.get('VENTURE_DAILY_TOKEN_LIMIT') == 'unlimited'
     daily_tokens = None if unlimited else number('VENTURE_DAILY_TOKEN_LIMIT', 100000, 0, 10000000)
     reserved = 40000 if task == 'smoke-test' else RUN_BUDGET
-    model = route(task)['model']
-    price = configured_price('venture', model, day)
+    models = {route(task)['model'], route(task, 'editorial-selection')['model']}
+    prices = [configured_price('venture', model, day) for model in models]
+    currency = os.getenv('VENTURE_COST_CURRENCY')
+    price = (max(prices, key=lambda row: worst_case(row, 1))
+             if all(row and row['currency'] == currency and row['cache_in_input']
+                    and row['reasoning_in_output'] for row in prices) else None)
     root = store()
     slots = BATCH_SLOTS if resource_task else 1
     remaining = dict(items)

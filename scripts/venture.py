@@ -458,13 +458,10 @@ def reserve(db, task, payload):
 def settle(db, task, receipt):
     if not receipt.get('batches'):
         return False
-    row = receipt['batches'][0]
-    if row['sessions'] == 0:
+    batches = receipt['batches']
+    if not any(batch.get('sessions') for batch in batches):
         db.execute('DELETE FROM model_usage WHERE task=?', (task,))
         return True
-    if row['usage'] is None:
-        db.execute('UPDATE model_usage SET receipt=? WHERE task=?', (json.dumps(receipt), task))
-        return False
     day = db.execute('SELECT day FROM model_usage WHERE task=?', (task,)).fetchone()[0]
     stages = [stage for batch in receipt['batches'] for stage in (batch.get('stages') or [batch])
               if stage.get('sessions')]
