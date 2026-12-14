@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-14",
+  "categories": [
+    [
+      "文本转语音",
+      "Text-to-speech"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-6e1826f7740f7086ff71527fa8a877f6767f23019ecef40b5dedee15440fce95",
+  "identity": "hf:facebook/mms-tts-tir",
+  "name": "facebook/mms-tts-tir",
+  "site": "https://huggingface.co/facebook/mms-tts-tir",
+  "sourceSignature": "d89f1df06437e934bfa9fa88ff09a67f9ba51e4dfdf710b38505c04650c88088",
+  "summary": [
+    "使用 Facebook 的提格里尼亚语 MMS 模型检查点，在 Transformers 4.33 或更高版本中将提格里尼亚语文本转换为语音。该检查点采用 CC BY-NC 4.0 许可，限制商业使用。",
+    "Use Facebook’s Tigrigna MMS checkpoint with Transformers 4.33 or later to generate speech from Tigrigna text. The checkpoint is licensed under CC BY-NC 4.0, limiting commercial use."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTc4ODgsIl9pZCI6eyIkZ3QiOiI2YWIyNzhjMjhlZGY1YjRiOTYxN2EwMzkifX0seyJkb3dubG9hZHMiOnsiJGx0IjoxNzg4OH19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSy9YeVFJYUNTRUFBQUFBQUhqUlFCb09XZ3hxc25qQ2p0OWJTNVlYb0RraURsb01hcko0d283ZlcwdVdGNkE1In0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTk2MTIsIl9pZCI6eyIkZ3QiOiI2NGI2OThiNjgwN2VmNjNjYmI1YWIxNTkifX0seyJkb3dubG9hZHMiOnsiJGx0IjoxOTYxMn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSVhsMXdJYUNTRUFBQUFBQUNmVFFCb09XZ3hrdHBpMmdINzJQTHRhc1ZraURsb01aTGFZdG9CKzlqeTdXckZaIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/facebook/mms-tts-tir/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-14"
+}
