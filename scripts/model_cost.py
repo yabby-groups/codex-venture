@@ -61,3 +61,13 @@ def worst_case(price, tokens):
     rate = max(Decimal(str(price[key])) for key in
                ('input_per_million', 'cached_input_per_million', 'output_per_million'))
     return rate * tokens / 1_000_000
+
+
+def stage_cost(stages, provider, day):
+    """Sum only independently priced sessions; missing prices stay unknown."""
+    prices = [estimate(row.get('usage'), configured_price(provider, row.get('model'), day))
+              for row in stages if row.get('sessions')]
+    if not prices or not all(prices) or len({p['currency'] for p in prices}) != 1:
+        return None
+    return {'amount': str(sum((Decimal(p['amount']) for p in prices), Decimal(0))),
+            'currency': prices[0]['currency']}

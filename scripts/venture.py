@@ -441,12 +441,13 @@ def reserve(db, task, payload):
     day = datetime.now(DATE_ZONE).date().isoformat()
     limit = os.getenv('VENTURE_DAILY_TOKEN_LIMIT') or '100000'
     cost_limit = os.getenv('VENTURE_DAILY_COST_LIMIT')
-    model = (os.getenv('CODEX_ADVANCED_MODEL') if batch['task'] == 'weekly' else None) or os.getenv('CODEX_MODEL')
-    price = configured_price('venture', model, day)
-    compatible = price and price['cache_in_input'] and price['reasoning_in_output']
-    if cost_limit and (not compatible or price['currency'] != os.getenv('VENTURE_COST_CURRENCY')):
+    from model_router import route
+    models = {route(batch['task'])['model'], route(batch['task'], 'editorial-selection')['model']}
+    prices = [configured_price('venture', model, day) for model in models]
+    compatible = all(price and price['cache_in_input'] and price['reasoning_in_output'] for price in prices)
+    if cost_limit and (not compatible or any(price['currency'] != os.getenv('VENTURE_COST_CURRENCY') for price in prices)):
         return False
-    cost = worst_case(price, batch['reservation']) if compatible else None
+    cost = max(worst_case(price, batch['reservation']) for price in prices) if compatible else None
     return queue.reserve(db, task, day, batch['reservation'], cost,
                          None if limit == 'unlimited' else int(limit),
                          Decimal(cost_limit) if cost_limit else None,
@@ -465,12 +466,18 @@ def settle(db, task, receipt):
         db.execute('UPDATE model_usage SET receipt=? WHERE task=?', (json.dumps(receipt), task))
         return False
     day = db.execute('SELECT day FROM model_usage WHERE task=?', (task,)).fetchone()[0]
-    price = configured_price('venture', row.get('model'), day)
-    priced = estimate(row['usage'], price)
-    tokens = row['usage']['input_tokens'] + row['usage']['output_tokens']
-    db.execute("""
-        UPDATE model_usage SET tokens=?,cost=?,receipt=? WHERE task=?
-    """, (tokens, priced['amount'] if priced else None, json.dumps(receipt), task))
+    stages = [stage for batch in receipt['batches'] for stage in (batch.get('stages') or [batch])
+              if stage.get('sessions')]
+    if not stages or any(stage.get('usage') is None for stage in stages):
+        db.execute('UPDATE model_usage SET receipt=? WHERE task=?', (json.dumps(receipt), task))
+        return False
+    prices = [estimate(stage.get('usage'), configured_price('venture', stage.get('model'), day)) for stage in stages]
+    currencies = {price['currency'] for price in prices if price}
+    cost = (str(sum((Decimal(price['amount']) for price in prices), Decimal(0)))
+            if prices and all(prices) and len(currencies) == 1 else None)
+    tokens = sum(stage['usage']['input_tokens'] + stage['usage']['output_tokens'] for stage in stages)
+    db.execute("UPDATE model_usage SET tokens=?,cost=?,receipt=? WHERE task=?",
+               (tokens, cost, json.dumps(receipt), task))
     return True
 
 

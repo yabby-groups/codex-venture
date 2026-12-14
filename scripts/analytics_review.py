@@ -13,6 +13,7 @@ from editor import DATE_ZONE
 import hosted
 from editorial import thresholds
 from model_cost import configured_price, estimate, event_usage
+from model_router import route
 
 DEFAULT = Path('config/editorial-strategy.json')
 
@@ -69,7 +70,7 @@ def reserve():
     allowance = ledger.setdefault(day, {'calls': 0, 'tokens': 0})
     unlimited = os.getenv('VENTURE_DAILY_TOKEN_LIMIT') == 'unlimited'
     tokens = None if unlimited else hosted.number('VENTURE_DAILY_TOKEN_LIMIT', 100000, 0, 10000000)
-    price = configured_price('venture', os.getenv('CODEX_MODEL'), day)
+    price = configured_price('venture', route('analytics-review')['model'], day)
     if ((tokens is not None and allowance['tokens'] + 25000 > tokens)
             or not hosted.cost_allows(root, day, 25000, price, allowance['calls'])):
         return
@@ -82,17 +83,18 @@ def reserve():
 
 def main():
     root, today, stamp, data = context()
-    if root is None or not all(os.getenv(k) for k in ('CODEX_API_KEY', 'CODEX_MODEL', 'CODEX_BASE_URL')):
+    if root is None or not all(os.getenv(k) for k in ('CODEX_API_KEY', 'CODEX_BASE_URL')):
         return
     if not load(hosted.WORK / 'analytics-reservation.json', {}):
         return
     output = root / 'reports/analysis' / (stamp + '.json')
     receipt_path = root / 'operations' / today.isoformat() / (
         os.environ['GITHUB_RUN_ID'] + '-' + os.environ['GITHUB_RUN_ATTEMPT'] + '-review.json')
-    price = configured_price('venture', os.environ['CODEX_MODEL'], today.isoformat())
+    selection = route('analytics-review')
+    price = configured_price('venture', selection['model'], today.isoformat())
     current = strategy()
-    receipt = {'status': 'failed', 'sessions': 1, 'provider': 'venture', 'model': os.environ['CODEX_MODEL'],
-               'effort': os.getenv('CODEX_REASONING_EFFORT') or 'low', 'usage': None,
+    receipt = {'status': 'failed', 'sessions': 1, 'provider': 'venture', 'model': selection['model'],
+               'effort': selection['effort'], 'usage': None,
                'estimated_cost': None, 'billed_cost': None}
     started = time.monotonic()
     with tempfile.TemporaryDirectory(prefix='venture-review-') as temporary:

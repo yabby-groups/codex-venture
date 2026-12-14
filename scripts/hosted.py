@@ -21,7 +21,8 @@ import operations_queue
 import original
 import editorial
 from editor import ITEMS, DATE_ZONE, RUN_BUDGET, choose, evidence_revision, metadata, output_schema, sync, write_articles
-from model_cost import configured_price, event_usage, worst_case
+from model_cost import configured_price, event_usage, worst_case, stage_cost
+from model_router import route
 from release import PROBE_HEADERS, probe
 
 WORK = Path(os.environ.get('RUNNER_TEMP', '.venture-runtime')) / 'venture'
@@ -222,7 +223,7 @@ def prepare(task, queued=False, excluded=(), demand_only=False, feedback=None):
     unlimited = os.environ.get('VENTURE_DAILY_TOKEN_LIMIT') == 'unlimited'
     daily_tokens = None if unlimited else number('VENTURE_DAILY_TOKEN_LIMIT', 100000, 0, 10000000)
     reserved = 40000 if task == 'smoke-test' else RUN_BUDGET
-    model = (os.getenv('CODEX_ADVANCED_MODEL') if task == 'weekly' else None) or os.getenv('CODEX_MODEL')
+    model = route(task)['model']
     price = configured_price('venture', model, day)
     root = store()
     slots = BATCH_SLOTS if resource_task else 1
@@ -268,8 +269,8 @@ def prepare(task, queued=False, excluded=(), demand_only=False, feedback=None):
                      candidates=batches[0]['candidates']))
 
 
-def config(smoke, instructions, directory=None, *, yolo=False):
-    required = ('CODEX_BASE_URL', 'CODEX_MODEL', 'CODEX_API_KEY')
+def config(smoke, instructions, directory=None, *, yolo=False, task=None, stage=None):
+    required = ('CODEX_BASE_URL', 'CODEX_API_KEY')
     missing = [name for name in required if not os.environ.get(name)]
     if missing:
         raise ValueError('Missing GitHub Actions configuration: ' + ', '.join(missing))
@@ -278,12 +279,8 @@ def config(smoke, instructions, directory=None, *, yolo=False):
     if (parts.scheme != 'https' or not parts.hostname or parts.username or parts.password
             or parts.query or parts.fragment or parts.hostname.lower() == 'api.openai.com'):
         raise ValueError('CODEX_BASE_URL must be a third-party HTTPS API base URL')
-    advanced = load(BATCH, {})['task'] == 'weekly' and os.environ.get('CODEX_ADVANCED_MODEL')
-    model = os.environ.get('CODEX_ADVANCED_MODEL' if advanced else 'CODEX_MODEL', '')
-    effort = (os.environ.get('CODEX_ADVANCED_REASONING_EFFORT' if advanced else
-                             'CODEX_REASONING_EFFORT') or 'low')
-    if not model or effort not in ('none', 'minimal', 'low', 'medium', 'high', 'xhigh'):
-        raise ValueError('Invalid Codex model or reasoning effort')
+    selection = route(task or load(BATCH, {})['task'], stage)
+    model, effort = selection['model'], selection['effort']
     home = directory if directory is not None else Path.home() / '.codex'
     home.mkdir(mode=0o700, exist_ok=True)
     if (home / 'auth.json').exists():
@@ -396,7 +393,10 @@ def run_model(batch, smoke, receipt, *, yolo=False, deadline=None):
                 receipt['usage'] = {field: sum(row['usage'][field] for row in attempted) for field in fields}
             else:
                 receipt['usage'] = None
+            receipt['estimated_cost'] = stage_cost(attempted, 'venture', batch['date']) if batch.get('date') else None
             usage = receipt['usage']
+            if usage and usage['input_tokens'] + usage['output_tokens'] > number('VENTURE_MAX_BATCH_TOKENS', 300000, 1, 10000000):
+                raise RuntimeError('Editorial stages exceeded the hard batch token limit')
             if ((not batch['unlimited'] or batch['enforce_cost_limit']) and usage and
                     usage['input_tokens'] + usage['output_tokens'] > batch['reservation']):
                 raise RuntimeError('Editorial stages exceeded the batch reservation')
@@ -557,11 +557,9 @@ def model_call(batch, smoke, receipt, *, yolo=False, stage=None, schema_override
                            'ops/resource-editor.md' if batch['task'].startswith('resource-') else 'ops/editor.md')).read_text()
         )
         receipt['sessions'] = 0
-        config(smoke, instructions, workspace / '.codex', yolo=yolo)
-        advanced = batch['task'] == 'weekly' and os.getenv('CODEX_ADVANCED_MODEL')
-        receipt['model'] = os.environ['CODEX_ADVANCED_MODEL' if advanced else 'CODEX_MODEL']
-        receipt['effort'] = os.getenv('CODEX_ADVANCED_REASONING_EFFORT' if advanced else
-                                     'CODEX_REASONING_EFFORT') or 'low'
+        selection = route(batch['task'], stage)
+        config(smoke, instructions, workspace / '.codex', yolo=yolo, task=batch['task'], stage=stage)
+        receipt.update(selection, task=batch['task'], stage=stage or 'direct', status='failed', billed_cost=None)
         payload = {key: batch[key] for key in ('date', 'candidates', 'existingResources')}
         if batch['task'].startswith('resource-'):
             payload = dict(candidates=resource_ingest.editorial_input(batch['candidates']))
@@ -610,8 +608,12 @@ def model_call(batch, smoke, receipt, *, yolo=False, stage=None, schema_override
                 continue
         usage = event_usage(events)
         receipt['usage'] = usage
+        from model_cost import estimate
+        receipt['estimated_cost'] = estimate(usage, configured_price('venture', receipt['model'], batch['date']))
         if timed_out or process.returncode or not result.is_file() or usage is None:
             raise RuntimeError(f'Codex failed (exit={process.returncode}, timeout={timed_out})')
+        if usage['input_tokens'] + usage['output_tokens'] > number('VENTURE_MAX_CALL_TOKENS', 100000, 1, 10000000):
+            raise RuntimeError('Codex exceeded the hard per-call token limit')
         if (not batch['unlimited'] or batch['enforce_cost_limit']) and usage['input_tokens'] + usage['output_tokens'] > batch['reservation']:
             raise RuntimeError('Codex exceeded the reserved token budget')
         if result.stat().st_size > 160_000:
@@ -628,6 +630,7 @@ def model_call(batch, smoke, receipt, *, yolo=False, stage=None, schema_override
                           for item in [event.get('item', {})])
             if not tool_ok or response != {'marker': SMOKE_MARKER}:
                 raise RuntimeError('Responses API smoke test did not complete the tool round trip')
+        receipt['status'] = 'success'
         return response
 
 
