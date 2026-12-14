@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-14",
+  "categories": [
+    [
+      "文档 OCR",
+      "Document OCR"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-6d1dc8e42c9c51f0b2ee928155637d66668f8fd0f135aba2fa7bb53d9d70a65b",
+  "identity": "hf:baidu/unlimited-ocr",
+  "name": "baidu/Unlimited-OCR",
+  "site": "https://huggingface.co/baidu/Unlimited-OCR",
+  "sourceSignature": "c4b3efd39a8124004991d6db218b0e60ec7104dad63ca46868722c73b3c62e50",
+  "summary": [
+    "百度在 Hugging Face 上的示例演示了如何把一张或多张文档图片连同解析提示传给 `generate`，提取文档文本。单页可用 `gundam` 裁剪模式或 `base` 模式，多页仅支持 `base` 模式。",
+    "Baidu’s Hugging Face examples show how to pass one or more document images to `generate` with a parsing prompt to extract text. Single-page input can use either `gundam` cropping mode or `base` mode. Multi-page input requires `base` mode."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODg0LCJfaWQiOnsiJGd0IjoiNjlkOWRjMjY0NDA3MmRkNDZlZjVmYzcwIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6ODg0fX0seyJkb3dubG9hZHMiOm51bGx9XX0%3D&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/baidu/Unlimited-OCR/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-14"
+}

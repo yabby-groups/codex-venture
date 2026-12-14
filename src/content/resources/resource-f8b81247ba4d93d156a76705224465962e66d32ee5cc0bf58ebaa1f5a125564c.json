@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-14",
+  "categories": [
+    [
+      "技术文档编写",
+      "Technical Documentation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-f8b81247ba4d93d156a76705224465962e66d32ee5cc0bf58ebaa1f5a125564c",
+  "identity": "github-skill:1135891523:.github/plugins/deep-wiki/skills/wiki-page-writer/SKILL.md",
+  "name": "wiki-page-writer",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-page-writer/SKILL.md",
+  "sourcePath": ".github/plugins/deep-wiki/skills/wiki-page-writer/SKILL.md",
+  "sourceSignature": "fa057c3efca1a37a39b669c7b7f487358e290eb642a0aadd1c138add116aad4c",
+  "summary": [
+    "微软提供的这项可复用写作技能以组件或系统的源代码为输入，生成带 Mermaid 图的 VitePress Wiki 页面。它追踪实际代码路径，引用文件路径及函数或类名，并标明推断。页面须包含 VitePress frontmatter，并遵守技能规定的 Mermaid 语法限制。",
+    "Microsoft’s reusable writing skill takes a component or system’s source code and produces a VitePress wiki page with Mermaid diagrams. It traces implementation paths, cites file paths and function or class names, and labels inferences. Pages require VitePress frontmatter and must follow the skill’s Mermaid syntax restrictions."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/deep-wiki/skills/wiki-page-writer/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-14"
+}
