@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-14",
+  "categories": [
+    [
+      "云故障初筛与升级",
+      "Cloud incident triage and escalation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-14",
+  "id": "resource-8a5e4dffaf34f78ef77edc6e45984c38c2080f59d78b206ed1a39d38c546ba13",
+  "identity": "github-skill:1135891523:.github/plugins/azure-support/skills/azure-support/SKILL.md",
+  "name": "azure-support",
+  "repository": "https://github.com/microsoft/skills",
+  "repositoryId": "1135891523",
+  "site": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-support/skills/azure-support/SKILL.md",
+  "sourcePath": ".github/plugins/azure-support/skills/azure-support/SKILL.md",
+  "sourceSignature": "494b6fca05b62512f3f1469332379d0b2b23b7b3624e49439592f28f47e06c0a",
+  "summary": [
+    "对 Azure 故障进行初筛，并将排查结果整理为支持工单草稿。该技能先检查 Azure 服务运行状况和资源运行状况，将详细诊断交给 `azure-diagnostics` 和 `azure-quotas`，再根据会话记录或对话中收集的证据起草工单。按文档流程，提交前须补齐占位信息、处理工单扫描发现的问题，并获得用户批准。",
+    "Triage an Azure incident and turn the findings into a support-ticket draft. The skill begins with Azure Service Health and Resource Health, delegates detailed diagnosis to `azure-diagnostics` and `azure-quotas`, and drafts from the session record or conversation evidence. Its documented process requires filling in placeholders, resolving ticket scan findings, and obtaining user approval before filing."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-support/skills/azure-support/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-14"
+}

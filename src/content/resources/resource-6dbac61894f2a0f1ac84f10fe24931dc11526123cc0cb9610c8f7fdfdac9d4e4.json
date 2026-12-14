@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-14",
+  "categories": [
+    [
+      "本地多模态推理",
+      "Local multimodal inference"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-6dbac61894f2a0f1ac84f10fe24931dc11526123cc0cb9610c8f7fdfdac9d4e4",
+  "identity": "hf:prism-ml/ternary-bonsai-2-9b-gguf",
+  "name": "prism-ml/Ternary-Bonsai-2-9B-gguf",
+  "site": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-gguf",
+  "sourceSignature": "18280ce2a2ee00f7ab7d067c6c3713c93eaf81fc04198affca8c2cc834941bd0",
+  "summary": [
+    "在本地部署量化的 90 亿参数模型，通过兼容 OpenAI 的 API 提交图文请求。模型卡给出了用 llama.cpp 的 `llama-server` 加载 `PQ2_0` GGUF 权重的示例。处理图像输入还需单独加载 `Q8_0` 视觉投影文件。",
+    "Serve a quantized 9B model locally for image-and-text requests through an OpenAI-compatible API. The model card shows how to launch llama.cpp’s `llama-server` with the `PQ2_0` GGUF weights and the separate `Q8_0` vision projector required for image input."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjI2NTgwNiwiX2lkIjp7IiRndCI6IjZhN2YzMGNkZmM3MDJmOGNkZDMxNTM1NSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjIyNjU4MDZ9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0xyQjBBSWFDU0VBQUFBQVowbEJRUm9PV2d4cWZ6RE4vSEF2ak4weFUxVWlEbG9NYW44d3pmeHdMNHpkTVZOViJ9&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjM3OTk4NSwiX2lkIjp7IiRndCI6IjZhN2YzMDEwZTM2YjRjY2JkZTYxNzhkYiJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjIzNzk5ODV9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ01DanhnSWFDU0VBQUFDQWFDaENRUm9PV2d4cWZ6QVE0MnRNeTk1aGVOc2lEbG9NYW44d0VPTnJUTXZlWVhqYiJ9&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-gguf/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-14"
+}
