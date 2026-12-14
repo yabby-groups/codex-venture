@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-14",
+  "categories": [
+    [
+      "文生图",
+      "Text-to-image generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-6dcd59c7cd7c258506abecb39f5c314fe860d0082c6799c251ac17ec14b55d6d",
+  "identity": "hf:lesliemore/z-image-turbo-nsfw-v2-gguf",
+  "name": "lesliemore/z-image-turbo-nsfw-v2-GGUF",
+  "site": "https://huggingface.co/lesliemore/z-image-turbo-nsfw-v2-GGUF",
+  "sourceSignature": "046b93bac87beeb09430acb6d3fd504958da1f561292689727dc5a3dceca8e1e",
+  "summary": [
+    "发布方提供 Z-Image-Turbo 微调模型的 Q8_0 GGUF 量化版，可在 ComfyUI 中用于文生图。将 `.gguf` 文件放入 ComfyUI 的 `models/unet/` 或 `models/diffusion_models/` 目录。此用法依赖 ComfyUI-GGUF 自定义节点，并使用其中的 `Unet Loader (GGUF)` 替换常规扩散模型加载器。",
+    "The publisher provides a Q8_0 GGUF version of a Z-Image-Turbo fine-tune for text-to-image generation in ComfyUI. Put the `.gguf` file in `models/unet/` or `models/diffusion_models/` under ComfyUI. This setup requires the ComfyUI-GGUF custom node and uses its `Unet Loader (GGUF)` in place of the regular diffusion model loader."
+  ],
+  "tags": [
+    "text-to-image"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjAwMDIzLCJfaWQiOnsiJGd0IjoiNjRjNzQ0YjM1Njg4NDVkNzU2NTA0YzVmIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjAwMDIzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNOR1lnQUlhQ1NFQUFBQUF1R29JUVJvT1dneGt4MFN6Vm9oRjExWlFURjhpRGxvTVpNZEVzMWFJUmRkV1VFeGYifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjExNTMzLCJfaWQiOnsiJGd0IjoiNjZiZDY4MzRmNGYwMjFkY2U2NGIyMGQzIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjExNTMzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNKYlYzQUlhQ1NFQUFBQUFhTklKUVJvT1dneG12V2cwOVBBaDNPWkxJTk1pRGxvTVpyMW9OUFR3SWR6bVN5RFQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/lesliemore/z-image-turbo-nsfw-v2-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-14"
+}
