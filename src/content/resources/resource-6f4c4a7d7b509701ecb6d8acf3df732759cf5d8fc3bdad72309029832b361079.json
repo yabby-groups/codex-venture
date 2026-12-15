@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-15",
+  "categories": [
+    [
+      "语音转写",
+      "Speech transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-6f4c4a7d7b509701ecb6d8acf3df732759cf5d8fc3bdad72309029832b361079",
+  "identity": "hf:handy-computer/whisper-medium-gguf",
+  "name": "handy-computer/whisper-medium-gguf",
+  "site": "https://huggingface.co/handy-computer/whisper-medium-gguf",
+  "sourceSignature": "cf28da5f60d8a853daccee5ba1fab3b389955b8718cf3c00f48f862f942fa5e9",
+  "summary": [
+    "量化版 Whisper Medium 模型，可配合从源码构建的 transcribe.cpp 转写音频。模型卡提醒，转写可能出现音频中不存在的内容，且准确率因语言和口音而异。",
+    "A quantized Whisper Medium model for transcribing audio with transcribe.cpp, which must be built from source. The model card warns that transcriptions can contain hallucinated text and accuracy varies across languages and accents."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Mzc0MTI1LCJfaWQiOnsiJGd0IjoiNjZmYmMwZjAyNGZlNzE1ZmE5MTY2YWQ5In19LHsiZG93bmxvYWRzIjp7IiRsdCI6Mzc0MTI1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEszQUlhQ1NFQUFBQUF0TlVXUVJvT1dneG0rOER3SlA1eFg2a1dhdGtpRGxvTVp2dkE4Q1QrY1YrcEZtcloifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzgxNTU4LCJfaWQiOnsiJGd0IjoiNjkxZTJhYWZmMDdlZGY1ZmZmNTcwYWEyIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MzgxNTU4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEF0Z0lhQ1NFQUFBQUEyRWtYUVJvT1dneHBIaXF2OEg3ZlgvOVhDcUlpRGxvTWFSNHFyL0IrMzEvL1Z3cWkifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/handy-computer/whisper-medium-gguf/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-15"
+}
