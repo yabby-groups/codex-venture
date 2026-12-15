@@ -2,8 +2,8 @@
   "addedAt": "2026-11-25",
   "categories": [
     [
-      "Hugging Face 文件管理",
-      "Hugging Face file management"
+      "Hugging Face Hub 命令行指南",
+      "Hugging Face Hub CLI guidance"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -14,16 +14,16 @@
   "repositoryId": "1102903896",
   "site": "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md",
   "sourcePath": "skills/hf-cli/SKILL.md",
-  "sourceSignature": "8b5d0ee10114d41ddded2085cc1b698d6e3f934ded4b4795d5c59a2fb6b4bcb0",
+  "sourceSignature": "24164b43b050de2946487d819705121cdf470b9c9bc9026307a7e1bc65acd447",
   "summary": [
-    "用 hf 命令行工具在本地路径、Hugging Face Hub 仓库和存储桶之间复制文件。技能文档介绍了 `hf cp`，建议先用 `hf --help` 查看用法，并说明认证命令现统一归在 `hf auth` 下。",
-    "Use the hf CLI to copy files between local paths, Hugging Face Hub repositories, and buckets with one command. The skill excerpt documents `hf cp`, points to `hf --help` to get started, and notes that authentication commands now use `hf auth`."
+    "使用此技能通过 `hf` 命令行工具处理 Hugging Face Hub 任务，包括身份验证和仓库管理。它引导用户查阅各命令的内置帮助，获取参数和示例；需要能运行 `hf` 的终端。",
+    "Use this skill to guide Hugging Face Hub tasks with the `hf` CLI, including authentication and repository management. It directs users to each command’s built-in help for arguments and examples; it requires a terminal where `hf` can run."
   ],
   "tested": false,
   "type": "skills",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-16",
   "verificationSources": [
     "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md"
   ],
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-16"
 }
