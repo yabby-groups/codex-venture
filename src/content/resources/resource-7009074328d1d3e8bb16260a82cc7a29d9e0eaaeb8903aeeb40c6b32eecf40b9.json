@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-15",
+  "categories": [
+    [
+      "海地克里奥尔语文本转语音",
+      "Haitian Creole text-to-speech"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-7009074328d1d3e8bb16260a82cc7a29d9e0eaaeb8903aeeb40c6b32eecf40b9",
+  "identity": "hf:facebook/mms-tts-hat",
+  "name": "facebook/mms-tts-hat",
+  "site": "https://huggingface.co/facebook/mms-tts-hat",
+  "sourceSignature": "4071b9451bfb01e2bbe2f8f6c48a05e1f6de261e35657c4b6774adb4bfb8b885",
+  "summary": [
+    "可通过 Transformers 4.33 或更高版本使用此 MMS 模型检查点，将海地克里奥尔语文本转换为语音。模型卡说明该检查点采用 CC BY-NC 4.0 许可证，仅供非商业使用。",
+    "Use this MMS model checkpoint to generate Haitian Creole speech from text with Transformers 4.33 or later. The model card says the checkpoint is licensed for noncommercial use under CC BY-NC 4.0."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NDQsIl9pZCI6eyIkZ3QiOiI2YWZiNDY2OGY1OTY5NTg0YzhlYWU5NmQifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo0NH19LHsiZG93bmxvYWRzIjpudWxsfV19&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/facebook/mms-tts-hat/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-15"
+}
