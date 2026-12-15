@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-15",
+  "categories": [
+    [
+      "React 界面动画",
+      "React UI animation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-3b1ff79697dac01b4d0528b0fac15249aa5becf48d14b8327a367fcf78bca55b",
+  "identity": "github-skill:1112540808:skills/react-view-transitions/SKILL.md",
+  "name": "vercel-react-view-transitions",
+  "repository": "https://github.com/vercel-labs/agent-skills",
+  "repositoryId": "1112540808",
+  "site": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-view-transitions/SKILL.md",
+  "sourcePath": "skills/react-view-transitions/SKILL.md",
+  "sourceSignature": "3b84b17974c626efeb55f24c53359a6f7d3dfa707f714e3b2fffbae3ccf9d755",
+  "summary": [
+    "使用本指南结合 React 过渡机制和 CSS，通过浏览器的 View Transition API 为界面状态变化添加动画。指南涵盖 Next.js 集成；作者指出，当父级作为整体挂载或卸载时，嵌套过渡不会独立执行。",
+    "Use this guide to animate React UI changes with the browser’s View Transition API, combining React transitions with CSS. It covers Next.js integration; its authors note that nested transitions do not run independently when their parent mounts or unmounts as one unit."
+  ],
+  "tested": false,
+  "type": "skills",
+  "verificationSources": [
+    "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-view-transitions/SKILL.md"
+  ],
+  "verifiedAt": "2026-12-15"
+}
