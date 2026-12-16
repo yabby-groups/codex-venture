@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-16",
+  "categories": [
+    [
+      "人工智能素养教学",
+      "AI literacy teaching"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-12-14",
+  "id": "resource-8bb1a95be9b7015403e7f10691c090226f489948f2af65555bee0e0b81e0ac89",
+  "identity": "github:1491991216",
+  "license": "CC-BY-4.0",
+  "name": "uofthcdslab/pit-sovereign-ai",
+  "repository": "https://github.com/uofthcdslab/pit-sovereign-ai",
+  "repositoryId": "1491991216",
+  "site": "https://github.com/uofthcdslab/pit-sovereign-ai",
+  "sourceSignature": "e8128519e6184605d663458e76b95c9a4e012252b9280bf974c52c5557b70262",
+  "summary": [
+    "使用这套 90 分钟本科教学模块，让学生用生成式 AI 总结公共服务案例档案，并逐句对照原始记录核查。模块提供幻灯片、教师讲义、课堂反馈单和 QTI 测验，方便开展练习。",
+    "Use this 90-minute undergraduate teaching module to have students summarize a public-service case file with generative AI and check each sentence against the record. Slides, instructor notes, exit tickets and a QTI quiz support the exercise."
+  ],
+  "tested": false,
+  "type": "resources",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=20&per_page=30&q=topic%3Aai-education+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-16"
+}
