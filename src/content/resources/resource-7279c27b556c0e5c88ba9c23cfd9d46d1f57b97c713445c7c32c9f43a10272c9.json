@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-16",
+  "categories": [
+    [
+      "多模态模型",
+      "Multimodal models"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-7279c27b556c0e5c88ba9c23cfd9d46d1f57b97c713445c7c32c9f43a10272c9",
+  "identity": "hf:qwen/qwen3.5-9b",
+  "name": "Qwen/Qwen3.5-9B",
+  "site": "https://huggingface.co/Qwen/Qwen3.5-9B",
+  "sourceSignature": "ad3cbb0cd547c3a2656f59839f9850c212a01d767f1de4c648bcd7da6612edb4",
+  "summary": [
+    "使用 Qwen3.5-9B 处理图文任务，或通过发布方推荐的 Qwen-Agent 构建调用工具的智能体应用。示例指向 DashScope 的 OpenAI 兼容模型服务；可配置的视频帧采样目前仅受 vLLM 支持。",
+    "Use Qwen3.5-9B for image-and-text tasks or build agent applications with Qwen-Agent, which the publisher recommends for tool calling. The supplied example points to DashScope’s OpenAI-compatible model service; configurable video frame sampling is currently supported only in vLLM."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Qwen/Qwen3.5-9B/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODg0LCJfaWQiOnsiJGd0IjoiNjlkOWRjMjY0NDA3MmRkNDZlZjVmYzcwIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6ODg0fX0seyJkb3dubG9hZHMiOm51bGx9XX0%3D&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-16"
+}
