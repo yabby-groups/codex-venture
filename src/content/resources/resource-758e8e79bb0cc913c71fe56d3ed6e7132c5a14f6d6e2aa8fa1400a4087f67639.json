@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-17",
+  "categories": [
+    [
+      "智能体编程模型",
+      "Agentic coding models"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-758e8e79bb0cc913c71fe56d3ed6e7132c5a14f6d6e2aa8fa1400a4087f67639",
+  "identity": "hf:ornith-ai/ornith-1.0-35b-gguf",
+  "name": "ornith-ai/Ornith-1.0-35B-GGUF",
+  "site": "https://huggingface.co/ornith-ai/Ornith-1.0-35B-GGUF",
+  "sourceSignature": "f4eba73297c3eb07d5e2646ff64eb92d83e418846524e08c23dc8f14405fcc58",
+  "summary": [
+    "将 Ornith 35B GGUF 模型用于支持工具调用的编程智能体。发布者展示了通过 llama.cpp 启动模型服务，并将智能体框架连接到其 OpenAI 兼容端点的方法；该工作流需要运行模型服务。",
+    "Use the Ornith 35B GGUF model for coding agents with tool calling. The publisher shows serving it through llama.cpp and connecting an agent framework to the resulting OpenAI-compatible endpoint; this workflow requires a running model server."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTg4MzY3OCwiX2lkIjp7IiRndCI6IjZhM2NiNGVkYjllZjcwOTRjMGM4MGQzNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjE4ODM2Nzh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0lEdHNBSWFDU0VBQUFBQUhyNDhRUm9PV2d4cVBMVHR1ZTl3bE1ESURUVWlEbG9NYWp5MDdibnZjSlRBeUEwMSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTgwNzY1NSwiX2lkIjp7IiRndCI6IjZhM2NiNGVkYjllZjcwOTRjMGM4MGQzNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjE4MDc2NTV9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ051dnhBSWFDU0VBQUFBQUo1VTdRUm9PV2d4cVBMVHR1ZTl3bE1ESURUVWlEbG9NYWp5MDdibnZjSlRBeUEwMSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/ornith-ai/Ornith-1.0-35B-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-17"
+}
