@@ -1,0 +1,32 @@
+{
+  "addedAt": "2026-12-18",
+  "categories": [
+    [
+      "图像转三维生成",
+      "Image-to-3D generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-7a8d1dd10e5dd4c58fbf44eaf1d3b91f694b1ddbab9b0780c900b4dee2a11646",
+  "identity": "hf:pearsonkyle/sharp-coreml",
+  "name": "pearsonkyle/Sharp-coreml",
+  "site": "https://huggingface.co/pearsonkyle/Sharp-coreml",
+  "sourceSignature": "da2569ec05fbdfc9b9edb3981ff3c4935fb506fd5d19ec393d62045b96538e36",
+  "summary": [
+    "使用 Apple Sharp 模型的 Core ML 版本处理图像并生成 PLY 文件，还可选择降低输出密度。需先编译提供的 Swift 运行程序，并需要 Xcode 命令行工具。",
+    "Run a Core ML version of Apple’s Sharp model on an image and produce a PLY output, with optional output decimation. The supplied Swift runner must be compiled first and requires Xcode command-line tools."
+  ],
+  "tags": [
+    "image-to-3d"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTYwLCJfaWQiOnsiJGd0IjoiNmIwZjE3YjJiMzQwNWQ0ZDYwOTIxZGJhIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTYwfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNJNjlzUUlhQ1NFQUFBQUFBQUJrUUJvT1dneHJEeGV5czBCZFRXQ1NIYm9pRGxvTWF3OFhzck5BWFUxZ2toMjYifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjE5LCJfaWQiOnsiJGd0IjoiNmE2N2ZkMzljNzAxMTJlMjNlNjQwM2VlIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjE5fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNQaVB1QUlhQ1NFQUFBQUFBR0JyUUJvT1dneHFaLzA1eHdFUzRqNWtBKzRpRGxvTWFtZjlPY2NCRXVJK1pBUHUifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjM1LCJfaWQiOnsiJGd0IjoiNjk0MjY5M2RkMmUxYmMyYWU1NWZiMDNjIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjM1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLNkJwZ0lhQ1NFQUFBQUFBR0J0UUJvT1dneHBRbWs5MHVHOEt1VmZzRHdpRGxvTWFVSnBQZExodkNybFg3QTgifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjgzLCJfaWQiOnsiJGd0IjoiNjdlNjQwMGI4Y2M0NGIxNzQ0ZDA2NmJlIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjgzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNbkFyQUlhQ1NFQUFBQUFBTEJ4UUJvT1dneG41a0FMak1STEYwVFFacjRpRGxvTVorWkFDNHpFU3hkRTBHYSsifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/pearsonkyle/Sharp-coreml/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-18"
+}
