@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-19",
+  "categories": [
+    [
+      "少步数文生图",
+      "Few-step text-to-image generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-7c665f6f7e628869efaeabf2db41aa05b3f20c0d0683cabdfdf539214d7d398a",
+  "identity": "hf:bytedance/hyper-sd",
+  "name": "ByteDance/Hyper-SD",
+  "site": "https://huggingface.co/ByteDance/Hyper-SD",
+  "sourceSignature": "bc07c26f4849edc7436d440ff396b8ccd91a9598af5b55775bd6986dd6eb5443",
+  "summary": [
+    "参考提供的 Diffusers 示例，使用 Hyper-SD LoRA 检查点通过一步或少量推理步骤从文本生成图像。SDXL 示例使用 CUDA；FLUX.1-dev 和 SD3 示例需要访问受限基础模型的令牌。",
+    "Use the supplied Diffusers examples to generate images from text with Hyper-SD LoRA checkpoints in one or a few inference steps. The SDXL example uses CUDA; the FLUX.1-dev and SD3 examples require access tokens for gated base models."
+  ],
+  "tags": [
+    "text-to-image"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/ByteDance/Hyper-SD/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTA3ODQzLCJfaWQiOnsiJGd0IjoiNjllYzg3NmRiMjE4ZWU3MDJkMDE5NzM4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTA3ODQzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNJejV3UUlhQ1NFQUFBQUFNRlQ2UUJvT1dneHA3SWR0c2hqdWNDMEJsemdpRGxvTWFleUhiYklZN25BdEFaYzQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTA4MDM4LCJfaWQiOnsiJGd0IjoiNjkyNzY2NjVhYzE5NWUzNTI4NjkxMTk4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTA4MDM4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNOdlZ4UUlhQ1NFQUFBQUFZR0Q2UUJvT1dneHBKMlpsckJsZU5TaHBFWmdpRGxvTWFTZG1aYXdaWGpVb2FSR1kifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-19"
+}
