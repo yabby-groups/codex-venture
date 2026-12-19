@@ -2,8 +2,8 @@
   "addedAt": "2026-11-25",
   "categories": [
     [
-      "Hugging Face Hub 命令行指南",
-      "Hugging Face Hub CLI guidance"
+      "Hugging Face Hub 命令行",
+      "Hugging Face Hub CLI"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -14,16 +14,16 @@
   "repositoryId": "1102903896",
   "site": "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md",
   "sourcePath": "skills/hf-cli/SKILL.md",
-  "sourceSignature": "24164b43b050de2946487d819705121cdf470b9c9bc9026307a7e1bc65acd447",
+  "sourceSignature": "e5466f425d54e03609830e3013fb252342b1dff3f4c06544b40cd6b630554ce6",
   "summary": [
-    "使用此技能通过 `hf` 命令行工具处理 Hugging Face Hub 任务，包括身份验证和仓库管理。它引导用户查阅各命令的内置帮助，获取参数和示例；需要能运行 `hf` 的终端。",
-    "Use this skill to guide Hugging Face Hub tasks with the `hf` CLI, including authentication and repository management. It directs users to each command’s built-in help for arguments and examples; it requires a terminal where `hf` can run."
+    "使用此终端技能，通过 `hf` 命令行管理 Hugging Face Hub 资源，包括身份验证和账单。技能提示查阅各命令的帮助以获取参数和示例；需要能够安装并运行 `hf` 的终端。",
+    "Use this terminal-based skill to manage Hugging Face Hub resources with the `hf` CLI, including authentication and billing. It directs you to command-specific help for arguments and examples; it requires a terminal where `hf` can be installed and run."
   ],
   "tested": false,
   "type": "skills",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-19",
   "verificationSources": [
     "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md"
   ],
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-19"
 }
