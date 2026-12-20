@@ -1,0 +1,32 @@
+{
+  "addedAt": "2026-12-20",
+  "categories": [
+    [
+      "三维世界生成",
+      "3D world generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-80420d6b0dd6374ac9357357cf726e3d66f7f8742bc709241961dd59ce3abc8e",
+  "identity": "hf:tencent/hy-world-2.0",
+  "name": "tencent/HY-World-2.0",
+  "site": "https://huggingface.co/tencent/HY-World-2.0",
+  "sourceSignature": "50b09894456956b0c5275b153667700f311417c28bf3422e4f629969a6040b6b",
+  "summary": [
+    "腾讯介绍了一条将全景场景转换为可导航三维世界的流程，并提供用于全景生成的 Python API。世界生成需要在共享的重建环境之外安装额外依赖；发布方推荐使用 CUDA 12.8 和 Python 3.11 或更高版本。",
+    "Tencent describes a pipeline for turning a panorama into a navigable 3D world, alongside a Python API for panorama generation. World generation requires additional dependencies beyond the shared reconstruction environment; the publisher recommends CUDA 12.8 and Python 3.11 or later."
+  ],
+  "tags": [
+    "image-to-3d"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTg2MDMsIl9pZCI6eyIkZ3QiOiI2ODVlOTFhZDFjZTFmOTg0ZGU0YzE5MDcifX0seyJkb3dubG9hZHMiOnsiJGx0IjoxODYwM319LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDT25NeVFJYUNTRUFBQUFBd0NyU1FCb09XZ3hvWHBHdEhPSDVoTjVNR1FjaURsb01hRjZSclJ6aCtZVGVUQmtIIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTkxNjUsIl9pZCI6eyIkZ3QiOiI2ODVlOTFhZDFjZTFmOTg0ZGU0YzE5MDcifX0seyJkb3dubG9hZHMiOnsiJGx0IjoxOTE2NX19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTFhBdHdJYUNTRUFBQUFBUUxmU1FCb09XZ3hvWHBHdEhPSDVoTjVNR1FjaURsb01hRjZSclJ6aCtZVGVUQmtIIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjM4OTMsIl9pZCI6eyIkZ3QiOiI2OTNiZDgxM2M5YjJlYzNhYzc2MThiOWYifX0seyJkb3dubG9hZHMiOnsiJGx0IjoyMzg5M319LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTDN6dGdJYUNTRUFBQUFBUUZYWFFCb09XZ3hwTzlnVHliTHNPc2RoaTU4aURsb01hVHZZRThteTdEckhZWXVmIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjgxMDcsIl9pZCI6eyIkZ3QiOiI2OGJlNWM0NjMzMTRlY2E3ZmIwMTA1MmQifX0seyJkb3dubG9hZHMiOnsiJGx0IjoyODEwN319LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSTZ5c1FJYUNTRUFBQUFBd0hMYlFCb09XZ3hvdmx4R014VHNwL3NCQlMwaURsb01hTDVjUmpNVTdLZjdBUVV0In0%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/tencent/HY-World-2.0/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-20"
+}
