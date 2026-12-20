@@ -2,8 +2,8 @@
   "addedAt": "2026-11-27",
   "categories": [
     [
-      "软件许可证采购",
-      "Software License Purchasing"
+      "许可证与团队管理",
+      "License and team management"
     ]
   ],
   "firstDiscoveredAt": "2026-11-26",
@@ -14,16 +14,16 @@
   "repositoryId": "1137388347",
   "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-license/SKILL.md",
   "sourcePath": "skills/remotion-license/SKILL.md",
-  "sourceSignature": "7927747939a3fc9c2a3e9f66ba49ba9d732b457e20a2aae133271f40d5b9b891",
+  "sourceSignature": "92e1524fcca4f37dd0035714eeb2eb5f54ec0c1d5699d2f3b0e363f8a9c4217f",
   "summary": [
-    "用 remotion-license 查询 Remotion 的许可条款，并根据项目所需的席位和渲染额度生成 Stripe 结账链接。据发布方说明，MCP 结账要求项目采用新项目的标准账单设置，且用户已同意条款。采用定制定价、自动扣款或已关联 Stripe 的项目需前往项目的 Plan 页面。",
-    "Use remotion-license to look up Remotion’s licensing terms and turn a project’s seat and rendering requirements into a Stripe Checkout link. The publisher says MCP checkout requires the standard billing setup for a new project and the user’s acceptance of the terms. Projects with custom pricing, automatic billing, or an existing Stripe link use the project’s Plan page."
+    "查阅 Remotion 许可证文档，并通过其 MCP 服务器列出项目成员和待处理邀请。列出成员需要先安装 Remotion MCP。",
+    "Consult Remotion’s license documentation and list project members and pending invitations through its MCP server. Listing members requires Remotion MCP to be installed."
   ],
   "tested": false,
   "type": "skills",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-20",
   "verificationSources": [
     "https://github.com/remotion-dev/skills/blob/main/skills/remotion-license/SKILL.md"
   ],
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-20"
 }
