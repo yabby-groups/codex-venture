@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-20",
+  "categories": [
+    [
+      "动漫风格图像生成",
+      "Anime-style image generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-7ec84898c13cde18592ed921bcc00f496bc8e773c027786584db5750147929ac",
+  "identity": "hf:cagliostrolab/animagine-xl-4.0",
+  "name": "cagliostrolab/animagine-xl-4.0",
+  "site": "https://huggingface.co/cagliostrolab/animagine-xl-4.0",
+  "sourceSignature": "0c419ddfccb98a89cf8eb64c7a3cafe1083980f34b17ff3d17b6546bd5d7f52c",
+  "summary": [
+    "使用这款 SDXL 模型根据标签式提示词生成动漫风格图像；发布方提供了 Diffusers 示例，使用可处理较长加权提示词的管线。自然语言提示词可能效果不佳，模型也不支持可靠的图中文字渲染。",
+    "Generate anime-style images from tag-based prompts with this SDXL model; the publisher provides a Diffusers example using a pipeline for long, weighted prompts. Natural-language prompts may be ineffective, and the model does not support reliable text rendering."
+  ],
+  "tags": [
+    "text-to-image"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjAzLCJfaWQiOnsiJGd0IjoiNmEwMmE0ODk5NzI5ZjJhMGY5MzIxNTQxIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjAzfX0seyJkb3dubG9hZHMiOm51bGx9XX0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/cagliostrolab/animagine-xl-4.0/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-20"
+}
