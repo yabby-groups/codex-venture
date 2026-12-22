@@ -2,8 +2,8 @@
   "addedAt": "2026-11-27",
   "categories": [
     [
-      "Remotion 视频组件",
-      "Remotion video components"
+      "可复用视频组件",
+      "Reusable video components"
     ]
   ],
   "firstDiscoveredAt": "2026-11-26",
@@ -14,16 +14,16 @@
   "repositoryId": "1137388347",
   "site": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-elements/SKILL.md",
   "sourcePath": "skills/remotion-elements/SKILL.md",
-  "sourceSignature": "1b31e40e454843f2ba1f617a67e43881e7a6c8bc55a1885363f581fb743869cb",
+  "sourceSignature": "c839eed1cc4e24b3b17dd683464207681141cde8d680f0f91ec53846da0d9aab",
   "summary": [
-    "使用 Element 页面网址，向 Remotion 合成项目添加标题、图表等可复用的 React 视频组件。该技能会将组件源码复制到项目中供编辑；使用前需要已有 Remotion 项目及对应的 Element 库。",
-    "Use an Element page URL to add a reusable React video component, such as a title or chart, to a Remotion composition. The skill copies the component source into the project for editing; it requires an existing Remotion project and the Element's library."
+    "在 Remotion Studio 中浏览、预览共享的 React 视频组件，并将其加入合成项目。发布方称，安装会将可编辑的源代码复制到项目中；注册组件库为可选操作，应用组件前需审查文件改动和依赖。",
+    "Browse shared React video components in Remotion Studio, preview them, and add them to a composition. The publisher says installation copies editable source into your project; library registration is optional, and applying an element requires reviewing its file changes and dependencies."
   ],
   "tested": false,
   "type": "skills",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "verificationSources": [
     "https://github.com/remotion-dev/skills/blob/main/skills/remotion-elements/SKILL.md"
   ],
-  "verifiedAt": "2026-12-20"
+  "verifiedAt": "2026-12-22"
 }
