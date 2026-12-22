@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-22",
+  "categories": [
+    [
+      "文本转语音生成",
+      "Text-to-speech generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-85355dae2e96519bb6e5ddbbafb6c8cce83aea294792b875775962e802437ff5",
+  "identity": "hf:openmoss-team/moss-tts-v1.5",
+  "name": "OpenMOSS-Team/MOSS-TTS-v1.5",
+  "site": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5",
+  "sourceSignature": "dbaa0166aa886ed89892876f0fdf0ff153212114927440aded9156e6ab237f7b",
+  "summary": [
+    "通过模型的 `generate` 接口将中文、英文或多语言文本生成为语音，输入可包含语言标签、拼音或国际音标。发布方建议在已知语言时设置 `language`；FlashAttention 2 为可选项，需要兼容的硬件。",
+    "Generate speech from Chinese, English, or multilingual text using the model’s `generate` interface, including text with language tags, Pinyin, or IPA. The publisher recommends setting `language` when it is known; FlashAttention 2 is optional and requires compatible hardware."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTkyNDIzLCJfaWQiOnsiJGd0IjoiNjdkZDg2NDA0N2JiNmM4YWIzNjg2MjUxIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTkyNDIzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNQ0pxQUlhQ1NFQUFBQUFPSDBIUVJvT1dneG4zWVpBUjd0c2lyTm9ZbEVpRGxvTVo5MkdRRWU3YklxemFHSlIifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODM1NDYsIl9pZCI6eyIkZ3QiOiI2YWFjYWIzZTIyMjUyODEyMDIxMjkyYzEifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo4MzU0Nn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDUGlId1FJYUNTRUFBQUFBb0dYMFFCb09XZ3hxcktzK0lpVW9FZ0lTa3NFaURsb01hcXlyUGlJbEtCSUNFcExCIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODQ5NzYsIl9pZCI6eyIkZ3QiOiI2OWI4Y2Q3NTkzNjFkMjVjYzU1MGUyZmMifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo4NDk3Nn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTmlQdEFJYUNTRUFBQUFBQUwvMFFCb09XZ3hwdU0xMWsySFNYTVZRNHZ3aURsb01hYmpOZFpOaDBsekZVT0w4In0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-22"
+}
