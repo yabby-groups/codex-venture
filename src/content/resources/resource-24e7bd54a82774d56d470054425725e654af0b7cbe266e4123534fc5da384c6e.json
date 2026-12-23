@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "开发工具",
+      "Developer Tools"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-26",
+  "id": "resource-24e7bd54a82774d56d470054425725e654af0b7cbe266e4123534fc5da384c6e",
+  "identity": "openvsx:odss-videocode.odss-vscode-extension",
+  "install": "https://open-vsx.org/extension/odss-videocode/odss-vscode-extension",
+  "name": "Coding Session Recorder",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/odss-videocode/odss-vscode-extension",
+  "sourceSignature": "c9d0238d85f66e8de96a2ea98667941cff0a02b64ff8a02f6944678e17f32602",
+  "summary": [
+    "Coding Session Recorder 可在 VS Code 和 Cursor 中记录并回放编辑会话。可通过所给 Open VSX 扩展页面安装；其声明的宿主范围限于 VS Code 和 Cursor。",
+    "Coding Session Recorder records and replays editing sessions in VS Code and Cursor. Install it from Open VSX using the supplied extension page. Its stated host scope is limited to VS Code and Cursor."
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=100&query=coding+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=75&query=coding+assistant&size=25"
+  ],
+  "verifiedAt": "2026-12-24",
+  "version": "0.1.35"
+}

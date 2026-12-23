@@ -1,0 +1,36 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "AI 辅助编程",
+      "AI-Assisted Coding"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-6688756eaf10cfd34a98e2d67d76870a8fdce6e4c423d29f9ba65632fb94dbf6",
+  "identity": "openvsx:fedaykindev.openchamber",
+  "install": "https://open-vsx.org/extension/FedaykinDev/openchamber",
+  "name": "OpenChamber",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/FedaykinDev/openchamber",
+  "sourceSignature": "9f40a76df0a11cfe32d7b79a157d9550507dfcfef3e36679fc9ca5200344c212",
+  "summary": [
+    "OpenChamber 可让用户请求代理编辑选中的代码，或比较多个模型的方案，然后在 VS Code 中审阅改动。它通过 Open VSX 分发并要求 OpenCode，因此没有该依赖就无法采用。",
+    "OpenChamber lets a user ask an agent to edit a selected code portion or compare solutions from multiple models, then review the changes in VS Code. It is distributed through Open VSX and requires OpenCode, so it cannot be adopted without that dependency."
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=25&query=coding+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=375&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=400&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=450&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=50&query=coding+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=75&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=75&query=coding+assistant&size=25"
+  ],
+  "verifiedAt": "2026-12-24",
+  "version": "2.11.2"
+}
