@@ -2,8 +2,8 @@
   "addedAt": "2026-11-25",
   "categories": [
     [
-      "代码审查自动化",
-      "Code Review Automation"
+      "应用 AI 代码审查建议",
+      "Apply AI code review suggestions"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,16 +15,19 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/Veverke/copilot-reviewer-assistant",
-  "sourceSignature": "ed96de9f48a0f582ef38c654876dab852f135f13cd219fe4c1890bd05373ed9f",
+  "sourceSignature": "85821b980663a986015b7c3e6a16ca9ca5343d589c9307e233fa407c35b8900a",
   "summary": [
-    "发布方称，这款扩展可以获取 GitHub Copilot 尚待处理的审查评论，并批量应用建议的修复。",
-    "The publisher says this extension fetches pending GitHub Copilot review comments and applies the suggested fixes in bulk."
+    "从 Open VSX 安装 VS Code 扩展，获取待处理的 GitHub Copilot 审查评论并自动应用修复，包括没有“应用”按钮的建议。发布者称该扩展会自动应用所有修复。",
+    "Install the VS Code extension from Open VSX to fetch pending GitHub Copilot review comments and automatically apply fixes, including for suggestions without an Apply button. The publisher describes this as applying all fixes automatically."
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-23",
   "verificationSources": [
-    "https://open-vsx.org/api/-/search?offset=25&query=Copilot&size=25"
+    "https://open-vsx.org/api/-/search?offset=25&query=Copilot&size=25",
+    "https://open-vsx.org/api/-/search?offset=50&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=50&query=coding+assistant&size=25"
   ],
-  "verifiedAt": "2026-11-25",
-  "version": "1.0.2"
+  "verifiedAt": "2026-12-23",
+  "version": "1.0.3"
 }
