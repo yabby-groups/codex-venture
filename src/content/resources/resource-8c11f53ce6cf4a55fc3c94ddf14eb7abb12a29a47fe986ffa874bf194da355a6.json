@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "本地量化文本生成",
+      "Local quantized text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-8c11f53ce6cf4a55fc3c94ddf14eb7abb12a29a47fe986ffa874bf194da355a6",
+  "identity": "hf:empero-ai/qwen3.8-2b-distill-gguf",
+  "name": "empero-ai/Qwen3.8-2B-Distill-GGUF",
+  "site": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF",
+  "sourceSignature": "32fdd42447a54cff8f696a5fbf68296e380873619fd1471f89592838b59685ff",
+  "summary": [
+    "Qwen3.8-2B-Distill-GGUF 提供量化 GGUF 文本生成模型，可通过 llama.cpp 启动（条目展示了使用 Q4_K_M GGUF 文件的 llama-cli 命令）。模型元数据将语言标为英语，因此应通过 llama.cpp 接口用于英文文本生成。",
+    "Qwen3.8-2B-Distill-GGUF provides a quantized GGUF text-generation model that can be started with llama.cpp (the listing shows a llama-cli command using a Q4_K_M GGUF file). The model metadata identifies English as its language, so use it for English text generation through the llama.cpp interface."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTc1ODA4LCJfaWQiOnsiJGd0IjoiNjZlOWE4NGVjNDNkZWVkOWZmNTdjMzk4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTc1ODA4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNJVEYyQUlhQ1NFQUFBQUFnSkloUVJvT1dneG02YWhPeEQzdTJmOVh3NWdpRGxvTVp1bW9Uc1E5N3RuL1Y4T1kifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTk3NDM1LCJfaWQiOnsiJGd0IjoiNjk4ZDZkYTRlN2UyMDk3ZDAzZTRkYmJhIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTk3NDM1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLcjh0UUlhQ1NFQUFBQUFkanNpUVJvT1dneHBqVzJrNStJSmZRUGsyN29pRGxvTWFZMXRwT2ZpQ1gwRDVOdTYifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODAzNDkwLCJfaWQiOnsiJGd0IjoiNjcwZTg3YTJiNTBhYzIyNjFmMzQ0ZjdkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6ODAzNDkwfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLcjZtUUlhQ1NFQUFBQUFSSVVvUVJvT1dneG5Eb2VpdFFyQ0poODBUMzBpRGxvTVp3NkhvclVLd2lZZk5FOTkifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-24"
+}

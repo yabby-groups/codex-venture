@@ -2,8 +2,8 @@
   "addedAt": "2026-11-25",
   "categories": [
     [
-      "编程智能体管理",
-      "Coding Agent Management"
+      "AI 编程工作流管理",
+      "AI coding workflow management"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,16 +15,20 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/vishalguptax/claude-manager",
-  "sourceSignature": "29c0954ce909588ade1a34addda11bf1294882345e07c83256e17da4363ac476",
+  "sourceSignature": "370c01aed6eab99330908b82b12b0c0dc87703855117d914aa2231d4acdb844a",
   "summary": [
-    "据发布者介绍，这款扩展可让你在侧边栏浏览并恢复 Claude Code 会话、查看用量限额、切换账号和管理 MCP 服务器。",
-    "The publisher says the extension lets you browse and resume Claude Code sessions, track usage limits, switch accounts, and manage MCP servers from a sidebar."
+    "Claude Manager 是一个 Open VSX 扩展，可在 VS Code 侧栏浏览和恢复 Claude Code 会话、查看用量限制、切换账户，并管理 MCP 服务器、技能、钩子、代理、插件、检查点和提示历史。发布者称其完全本地运行且无遥测；需从 Open VSX 安装，功能面向 Claude Code。",
+    "Claude Manager is an Open VSX extension that lets you browse and resume Claude Code sessions, inspect usage limits, switch accounts, and manage MCP servers, skills, hooks, agents, plugins, checkpoints, and prompt history from a VS Code sidebar. It is described as local with zero telemetry; it requires the Open VSX installation and its features target Claude Code."
   ],
   "tested": false,
   "type": "plugins",
+  "updatedAt": "2026-12-24",
   "verificationSources": [
-    "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25"
+    "https://open-vsx.org/api/-/search?offset=0&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=1925&query=language+model&size=25",
+    "https://open-vsx.org/api/-/search?offset=2050&query=language+model&size=25",
+    "https://open-vsx.org/api/-/search?offset=2100&query=language+model&size=25"
   ],
-  "verifiedAt": "2026-11-25",
-  "version": "2.21.1"
+  "verifiedAt": "2026-12-24",
+  "version": "2.22.0"
 }
