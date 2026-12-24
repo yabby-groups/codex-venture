@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "本地 GGUF 文本生成",
+      "Local GGUF text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-8d77032b54282b12332122e73d32f63da84cfbf219a20e3d9b24c830bf7f9c87",
+  "identity": "hf:empero-ai/qwen3.8-35b-a3b-distill-gguf",
+  "name": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
+  "site": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
+  "sourceSignature": "ca9c3d1cdfd6fd507288698d5fc61cc02f6c04336e18696bdd700dfe1f339428",
+  "summary": [
+    "使用 llama.cpp 的 `llama-cli` 运行所列 Qwen3.8-35B-A3B-Distill GGUF 文件，例如 `llama-cli -m Qwen3.8-35B-A3B-Q4_K_M.gguf`，即可在本地进行文本生成。条目明确支持文本生成和 llama.cpp 接口；需要兼容的本地 GGUF 文件及 llama.cpp，未提供其他接口或模态的证据。",
+    "Run the listed Qwen3.8-35B-A3B-Distill GGUF file with llama.cpp’s `llama-cli`, for example `llama-cli -m Qwen3.8-35B-A3B-Q4_K_M.gguf`, to generate text locally from the quantized model. The listing identifies text-generation and the llama.cpp interface; it requires a compatible local GGUF file and llama.cpp, and provides no evidence of other interfaces or modalities."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTg4MzY3OCwiX2lkIjp7IiRndCI6IjZhM2NiNGVkYjllZjcwOTRjMGM4MGQzNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjE4ODM2Nzh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0lEdHNBSWFDU0VBQUFBQUhyNDhRUm9PV2d4cVBMVHR1ZTl3bE1ESURUVWlEbG9NYWp5MDdibnZjSlRBeUEwMSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTgwNzY1NSwiX2lkIjp7IiRndCI6IjZhM2NiNGVkYjllZjcwOTRjMGM4MGQzNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjE4MDc2NTV9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ051dnhBSWFDU0VBQUFBQUo1VTdRUm9PV2d4cVBMVHR1ZTl3bE1ESURUVWlEbG9NYWp5MDdibnZjSlRBeUEwMSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODAzNDkwLCJfaWQiOnsiJGd0IjoiNjcwZTg3YTJiNTBhYzIyNjFmMzQ0ZjdkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6ODAzNDkwfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLcjZtUUlhQ1NFQUFBQUFSSVVvUVJvT1dneG5Eb2VpdFFyQ0poODBUMzBpRGxvTVp3NkhvclVLd2lZZk5FOTkifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-24"
+}
