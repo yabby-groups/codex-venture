@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "AI 代理控制",
+      "AI agent control"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-7c02537d1109981a6ac87241f3e06f883b17a7b8dc580e3c29cbcc9543f59ff0",
+  "identity": "github:1154348823",
+  "license": "MIT",
+  "name": "alexei-led/ccgram",
+  "repository": "https://github.com/alexei-led/ccgram",
+  "repositoryId": "1154348823",
+  "site": "https://github.com/alexei-led/ccgram",
+  "sourceSignature": "342638e5d9a4e630b802f960e63510dba764520a59835f1f4e2c7557aeb332c0",
+  "summary": [
+    "ccgram 将 Telegram 与 tmux、herdr 或 agterm 连接，让你通过手机监控输出、回答提示并管理并行的 Claude Code、Codex CLI 或 Pi Agent 会话。它依赖这些终端会话主机和 Telegram。",
+    "ccgram connects Telegram with tmux, herdr, or agterm so you can monitor output, answer prompts, and manage parallel Claude Code, Codex CLI, or Pi Agent sessions from a phone. It depends on those terminal session hosts and Telegram."
+  ],
+  "tested": false,
+  "type": "tools",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=7&per_page=30&q=topic%3Aai-coding+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=8&per_page=30&q=topic%3Aai-coding+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}

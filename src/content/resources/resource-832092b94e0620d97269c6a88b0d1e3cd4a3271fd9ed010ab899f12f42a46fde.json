@@ -1,0 +1,33 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "VS Code AI 集成",
+      "VS Code AI integration"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-832092b94e0620d97269c6a88b0d1e3cd4a3271fd9ed010ab899f12f42a46fde",
+  "identity": "openvsx:yantra-copilot-1.yantra-copilot",
+  "install": "https://open-vsx.org/extension/yantra-copilot-1/yantra-copilot",
+  "name": "Yantra Copilot",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/yantra-copilot-1/yantra-copilot",
+  "sourceSignature": "6a00c01d9a8db62c438f3226bfdc2e316dbcd8093383ca64fa3f1eb280056e04",
+  "summary": [
+    "Yantra Copilot 将 Yantra 频道消息桥接到 VS Code Copilot（@vscode）和 Claude Code（@claude），让你在 VS Code 中进行这些聊天交互。该扩展发布于 Open VSX，使用时依赖 Yantra 频道以及相应的 Copilot 或 Claude Code 访问权限。",
+    "Yantra Copilot bridges Yantra channel messages into VS Code Copilot (@vscode) and Claude Code (@claude), providing their chat interactions inside VS Code. The extension is published for Open VSX, and its use depends on Yantra channels plus the corresponding Copilot or Claude Code access."
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=0&query=Copilot&size=25",
+    "https://open-vsx.org/api/-/search?offset=1100&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=1275&query=Claude&size=25",
+    "https://open-vsx.org/api/-/search?offset=1300&query=Claude&size=25"
+  ],
+  "verifiedAt": "2026-12-25",
+  "version": "0.5.90"
+}

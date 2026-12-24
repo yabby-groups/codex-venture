@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "AI 会话管理",
+      "AI session management"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-7bb1eb4527bc1fddc9ba547d57e43a229357cbfc77fee12c8ef684f7add61f57",
+  "identity": "github:1244579680",
+  "license": "MIT",
+  "name": "jerrywu001/cc-sessions-viewer",
+  "repository": "https://github.com/jerrywu001/cc-sessions-viewer",
+  "repositoryId": "1244579680",
+  "site": "https://github.com/jerrywu001/cc-sessions-viewer",
+  "sourceSignature": "453697022555c58162713aeb8526de7019b210a965a9d6c0b95591396bffce8e",
+  "summary": [
+    "cc-sessions-viewer 可查看 cc、Codex、Grok Build、KimiCode、Pi、Antigravity CLI、OpenCode 等工具的会话，管理 skills、查看 token 用量、全局搜索、恢复会话并导出 HTML。它的适用范围取决于发布者列出的 CLI 会话格式支持。",
+    "cc-sessions-viewer lets you view sessions from cc, Codex, Grok Build, KimiCode, Pi, Antigravity CLI, OpenCode and related tools, manage skills, inspect token usage, search globally, resume sessions, and export HTML. Its coverage depends on the supported CLI session formats listed by the publisher."
+  ],
+  "tested": false,
+  "type": "tools",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=6&per_page=30&q=topic%3Aai-coding+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}

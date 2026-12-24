@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "图像元数据查看",
+      "Image metadata inspection"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-81b79560e8813a616716aacaa140f2e93c48c4c2ea8383febb0d830642eb93d4",
+  "identity": "github:618503555",
+  "license": "MIT",
+  "name": "receyuki/stable-diffusion-prompt-reader",
+  "repository": "https://github.com/receyuki/stable-diffusion-prompt-reader",
+  "repositoryId": "618503555",
+  "site": "https://github.com/receyuki/stable-diffusion-prompt-reader",
+  "sourceSignature": "c42b057479b51d6f4b8c31ce9842b114a7670fb5040739a7a679cf791c5c8a72",
+  "summary": [
+    "这个独立查看器可在 WebUI 之外读取 Stable Diffusion 生成图像中嵌入的提示词，适合从图像文件找回生成文本。它只能显示图像中已有的提示元数据，不能生成或编辑图像。",
+    "This standalone viewer reads prompts embedded in Stable Diffusion generated images outside the web UI, useful for recovering generation text from image files. It only displays available prompt metadata; it does not generate or edit images."
+  ],
+  "tested": false,
+  "type": "open-source",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=3&per_page=30&q=topic%3Aimage-generation+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}
