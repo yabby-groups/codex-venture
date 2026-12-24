@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "语音识别模型",
+      "Speech recognition models"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-8db70083a2718e526b3d48298506a843c82b163cf31dab8636885990a6cdccf4",
+  "identity": "hf:systran/faster-whisper-tiny.en",
+  "name": "Systran/faster-whisper-tiny.en",
+  "site": "https://huggingface.co/Systran/faster-whisper-tiny.en",
+  "sourceSignature": "944e4bd48449f8435b2e9fe740ec399f4f003cc12547a54959dafe00bd0e7d94",
+  "summary": [
+    "Systran 的 CTranslate2 Whisper tiny.en 模型可供 Python 用户使用 `faster_whisper.WhisperModel(\"tiny.en\")` 转录英语音频。该模型仅支持英语，其他语言需要更换模型。",
+    "Systran’s CTranslate2 Whisper tiny.en model lets Python users transcribe English audio with `faster_whisper.WhisperModel(\"tiny.en\")`. It is a compact English-only model, so other languages require a different model."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Systran/faster-whisper-tiny.en/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTA2ODU4MywiX2lkIjp7IiRndCI6IjY5ZWVjN2Y2NjA1Y2Q4MTdkY2MwMmMxMCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjEwNjg1ODN9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0ozQ3VnSWFDU0VBQUFBQUowNHdRUm9PV2d4cDdzZjJZRnpZRjl6QUxCQWlEbG9NYWU3SDltQmMyQmZjd0N3USJ9&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6OTIyMjA2LCJfaWQiOnsiJGd0IjoiNjIxZmZkYzEzNjQ2OGQ3MDlmMTdkMzdjIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6OTIyMjA2fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNPcTVpUUlhQ1NFQUFBQUF2Q1FzUVJvT1dneGlILzNCTmthTmNKOFgwM3dpRGxvTVloLzl3VFpHalhDZkY5TjgifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6OTU2MjkzLCJfaWQiOnsiJGd0IjoiNjIxZmZkYzEzNjQ2OGQ3MDlmMTdjZGJjIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6OTU2MjkzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNQKzAwZ0lhQ1NFQUFBQUFDaTh0UVJvT1dneGlILzNCTmthTmNKOFh6YndpRGxvTVloLzl3VFpHalhDZkY4MjgifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-24"
+}
