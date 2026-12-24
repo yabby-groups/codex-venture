@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "检索增强生成",
+      "Retrieval-Augmented Generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-7c9d52c4bec61b2224cd0403f8489887caaa7f3f23f329bc5c1f5195b91d39cf",
+  "identity": "github:812973394",
+  "license": "MPL-2.0",
+  "name": "superlinear-ai/raglite",
+  "repository": "https://github.com/superlinear-ai/raglite",
+  "repositoryId": "812973394",
+  "site": "https://github.com/superlinear-ai/raglite",
+  "sourceSignature": "4824574922b87245bbc6c495bcd779b7faeef1e21fdf9289740ad490523bc60e",
+  "summary": [
+    "RAGLite 是用于构建检索增强生成系统的 Python 工具包，使用 DuckDB 或 PostgreSQL 作为后端，适合希望在这两种数据库上实现检索存储的 Python 项目；条目未说明数据导入、查询 API 或部署限制。",
+    "RAGLite is a Python toolkit for building Retrieval-Augmented Generation systems with DuckDB or PostgreSQL backends. It is a fit for Python projects that want retrieval storage on either database; the listing does not describe ingestion, query APIs, or deployment constraints."
+  ],
+  "tested": false,
+  "type": "tools",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=10&per_page=30&q=topic%3Arag+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}

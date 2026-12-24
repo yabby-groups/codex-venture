@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "设计与原型",
+      "Design and Prototyping"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-281b55e6efe775753b35ebf16bd0b1f6546d4bda3c08431262c805ae4a51105c",
+  "identity": "mcp:ai.exceedloop/sketchpad",
+  "name": "ExceedLoop Sketchpad",
+  "registryId": "ai.exceedloop/sketchpad",
+  "site": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.exceedloop%2Fsketchpad/versions/0.1.1",
+  "sourceSignature": "46c6a13d9a567cca78001337b7933b85373054c05fa4e06c9e3796120847b56e",
+  "summary": [
+    "ExceedLoop Sketchpad 是一个通过可流式 HTTP 接口供代理创建、编辑、渲染和导出类 Figma 设计的 MCP 画布，适合需要程序化画布操作的代理工作流；条目未说明身份验证方式或导出格式。",
+    "ExceedLoop Sketchpad is an MCP design canvas for agents to create, edit, render, and export Figma-shaped designs through a streamable HTTP interface. It suits agent workflows that need programmatic canvas operations, while the listing does not specify authentication or export formats."
+  ],
+  "tested": false,
+  "transport": "streamable-http",
+  "type": "mcp",
+  "verificationSources": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers/ai.exceedloop%2Fsketchpad/versions/0.1.1"
+  ],
+  "verifiedAt": "2026-12-25",
+  "version": "0.1.1"
+}

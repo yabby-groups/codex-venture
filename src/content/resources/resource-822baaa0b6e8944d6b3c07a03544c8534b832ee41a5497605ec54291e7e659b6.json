@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "大模型推理优化",
+      "LLM Inference Optimization"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-822baaa0b6e8944d6b3c07a03544c8534b832ee41a5497605ec54291e7e659b6",
+  "identity": "github:1030673366",
+  "license": "Apache-2.0",
+  "name": "cloudrift-ai/emmy",
+  "repository": "https://github.com/cloudrift-ai/emmy",
+  "repositoryId": "1030673366",
+  "site": "https://github.com/cloudrift-ai/emmy",
+  "sourceSignature": "b5d63ea73155070298d910c6a1be11f54313357e564224ddd58b3f7df6759795",
+  "summary": [
+    "Cloudrift Emmy 是用于大模型推理的 GPU 编译器，可选择优化配方，或通过内核融合、自动调优和调度优化自有模型，并在不同 GPU 配置上基准测试和分享实验，适合调优跨 GPU 推理性能的团队；条目未说明支持的 GPU 或模型接口。",
+    "Cloudrift Emmy is a GPU compiler for LLM inference that lets users select optimized recipes or optimize a model with kernel fusion, autotuning, and scheduling, then benchmark configurations and share experiments. It is aimed at teams tuning inference across GPU types; the listing does not specify supported GPUs or model interfaces."
+  ],
+  "tested": false,
+  "type": "open-source",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=10&per_page=30&q=topic%3Allm-inference+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=9&per_page=30&q=topic%3Allm-inference+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}

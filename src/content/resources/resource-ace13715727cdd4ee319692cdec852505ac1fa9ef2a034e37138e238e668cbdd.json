@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "文档数据提取",
+      "Document Data Extraction"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-29",
+  "id": "resource-ace13715727cdd4ee319692cdec852505ac1fa9ef2a034e37138e238e668cbdd",
+  "identity": "github:1162448910",
+  "name": "shihjen/llm_DocumentExtractor",
+  "repository": "https://github.com/shihjen/llm_DocumentExtractor",
+  "repositoryId": "1162448910",
+  "site": "https://github.com/shihjen/llm_DocumentExtractor",
+  "sourceSignature": "409929214c71c422687fbd7c12bebb899e4b9bccc8f5e13f4c019d5d3e4381c2",
+  "summary": [
+    "llm_DocumentExtractor 结合 LangChain 与本地 Ollama 模型，将非结构化 PDF 转换为结构化表格数据，适合需要从 PDF 提取可入表数据且希望本地运行模型的工作流；条目未说明支持的 PDF 布局、模式控制或 Ollama 配置方式。",
+    "llm_DocumentExtractor uses LangChain and local Ollama models to transform unstructured PDFs into structured tabular data. It fits workflows that need table-ready extraction from PDFs while keeping model execution local; the listing does not specify supported PDF layouts, schema controls, or Ollama setup."
+  ],
+  "tested": false,
+  "type": "workflows",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=27&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=31&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}

@@ -2,8 +2,8 @@
   "addedAt": "2026-11-30",
   "categories": [
     [
-      "小说编辑与出版",
-      "Fiction editing and publishing"
+      "小说写作辅助",
+      "Novel Writing Assistance"
     ]
   ],
   "firstDiscoveredAt": "2026-11-25",
@@ -15,19 +15,19 @@
     "Open VSX"
   ],
   "site": "https://open-vsx.org/extension/nonahisa/novel-ai-assistant",
-  "sourceSignature": "475be687b044dbe1f9ce27e9f9e1f0f44df21690f3ed4b81c02da71b4df0dd2a",
+  "sourceSignature": "71c86de579539623f8c75000a2e2617a31c9876462652cb9a06bcfc36804264e",
   "summary": [
-    "从 Open VSX 安装这款 VS Code 扩展，即可在同一编辑器中梳理情节、提取设定资料、校对并导出 EPUB 或 PDF。据发布者介绍，AI 可在本地运行，仅提供修改建议，稿件改动由作者自行应用。",
-    "Install this VS Code extension from Open VSX to outline plots, extract setting notes, proofread, and export EPUB or PDF from the same editor. The publisher says the AI can run locally and only suggests edits, so authors apply manuscript changes themselves."
+    "統合小説執筆環境 是 Open VSX 扩展，可处理情节构思、设定资料提取、校对、投稿准备以及 EPUB/PDF 出版；它只提供 AI 建议、不改写原稿，并可使用免费的本地 AI，适合需要编辑与出版辅助的作者；条目未说明支持的本地模型或导出保真度。",
+    "統合小説執筆環境 is an Open VSX extension for plot development, extracting setting notes, proofreading, submission preparation, and EPUB/PDF publishing. It keeps the manuscript unchanged and can use free local AI, making it suitable for authors who want editorial and publishing assistance; the listing does not specify supported local models or export fidelity."
   ],
   "tested": false,
   "type": "plugins",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-25",
   "verificationSources": [
     "https://open-vsx.org/api/-/search?offset=0&query=AI+assistant&size=25",
     "https://open-vsx.org/api/-/search?offset=25&query=coding+assistant&size=25",
     "https://open-vsx.org/api/-/search?offset=50&query=coding+assistant&size=25"
   ],
-  "verifiedAt": "2026-12-13",
-  "version": "1.17.1"
+  "verifiedAt": "2026-12-25",
+  "version": "1.32.0"
 }

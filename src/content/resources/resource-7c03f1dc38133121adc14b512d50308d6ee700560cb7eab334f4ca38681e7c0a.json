@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "大模型评测",
+      "LLM Evaluation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-7c03f1dc38133121adc14b512d50308d6ee700560cb7eab334f4ca38681e7c0a",
+  "identity": "github:728528910",
+  "license": "Apache-2.0",
+  "name": "modelscope/evalscope",
+  "repository": "https://github.com/modelscope/evalscope",
+  "repositoryId": "728528910",
+  "site": "https://github.com/modelscope/evalscope",
+  "sourceSignature": "153eaa02adfc3e3516608ef53a6aafcfe5e2c4f043ea2043ed15945d0f222992",
+  "summary": [
+    "ModelScope EvalScope 提供可定制框架，用于评估和基准测试 LLM、VLM 与 AIGC 性能，适合需要统一评测流程的团队；条目未说明支持的运行时或基准任务启动方式。",
+    "ModelScope EvalScope provides a customizable framework to evaluate and benchmark LLM, VLM, and AIGC performance. It is useful when teams need a common evaluation workflow across these model types; the listing does not identify supported runtimes or how benchmark jobs are launched."
+  ],
+  "tested": false,
+  "type": "tools",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=6&per_page=30&q=topic%3Arag+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}

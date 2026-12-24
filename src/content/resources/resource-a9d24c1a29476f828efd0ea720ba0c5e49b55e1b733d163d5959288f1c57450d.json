@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "目标设定工作流",
+      "Goal-Setting Workflow"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-29",
+  "id": "resource-a9d24c1a29476f828efd0ea720ba0c5e49b55e1b733d163d5959288f1c57450d",
+  "identity": "github:1286737445",
+  "license": "MIT",
+  "name": "marcozhou26/problem-to-goal",
+  "repository": "https://github.com/marcozhou26/problem-to-goal",
+  "repositoryId": "1286737445",
+  "site": "https://github.com/marcozhou26/problem-to-goal",
+  "sourceSignature": "c0b0e651d71d7f79eaa59b6b773a6d96df540638dfe594abf50d4b3310b0a2b9",
+  "summary": [
+    "problem-to-goal 是一个 Codex 技能，用于把混乱的问题转化为清晰、可执行且可验证的目标，适合将含糊的问题陈述整理成可推进、可检查的目标；条目未说明输入模板或产出物格式。",
+    "problem-to-goal is a Codex skill for turning messy problems into clear, actionable, and verifiable goals. It is useful when an assistant or user needs to transform an ambiguous problem statement into a goal that can be pursued and checked; the listing does not document its input template or resulting artifact."
+  ],
+  "tested": false,
+  "type": "workflows",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=26&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=28&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-25"
+}
