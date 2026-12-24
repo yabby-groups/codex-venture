@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "AI 辅助网站发布",
+      "AI-assisted website publishing"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-27d5e91fecf7c6f0687f99dab39068e23107cbc4f839a6de1543962da4c633e6",
+  "identity": "mcp:ai.justcopy/justcopy",
+  "name": "JustCopy",
+  "registryId": "ai.justcopy/justcopy",
+  "site": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.justcopy%2Fjustcopy/versions/1.0.0",
+  "sourceSignature": "16fea9401afc1eb15ec2c1c84ee4c7686a41bf600932d35b841915f04895753d",
+  "summary": [
+    "JustCopy 让 AI 助手通过 MCP 连接创建、修改并发布商业网站。服务包含登录和保存数据，因此使用依赖已认证账户及存储的项目数据。",
+    "JustCopy lets an AI assistant build, change, and publish a business website through an MCP connection. Sign-in and saved data are part of the service, so use depends on an authenticated account and stored project data."
+  ],
+  "tested": false,
+  "transport": "streamable-http",
+  "type": "mcp",
+  "verificationSources": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers/ai.justcopy%2Fjustcopy/versions/1.0.0"
+  ],
+  "verifiedAt": "2026-12-24",
+  "version": "1.0.0"
+}

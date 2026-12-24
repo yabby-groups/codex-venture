@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "证据与服务推荐研究",
+      "Evidence and referral research"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-27d192b07ba69c1a3b2382190adafaecb508d4fc4901c481fc3bc9599fc1a9c3",
+  "identity": "mcp:ai.lrrk/agent-desk",
+  "name": "LrrK Agent Desk",
+  "registryId": "ai.lrrk/agent-desk",
+  "site": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.lrrk%2Fagent-desk/versions/1.1.0",
+  "sourceSignature": "72036f4b1a4039e71a817098faa9a4afe2bdb18816e15102b18fb8e9c7842503",
+  "summary": [
+    "LrrK Agent Desk 通过 streamable HTTP 提供只读 MCP 工具，用于获取带引文的 LrrK 证据、每周出版物变更和经审核的服务推荐。只读限制意味着它只能检索和审阅，不能修改源数据。",
+    "LrrK Agent Desk provides read-only MCP tools for cited LrrK evidence, weekly publication changes, and reviewed service referrals through streamable HTTP. Its read-only design limits it to retrieval and review, not modifying source data."
+  ],
+  "tested": false,
+  "transport": "streamable-http",
+  "type": "mcp",
+  "verificationSources": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers/ai.lrrk%2Fagent-desk/versions/1.1.0"
+  ],
+  "verifiedAt": "2026-12-24",
+  "version": "1.1.0"
+}

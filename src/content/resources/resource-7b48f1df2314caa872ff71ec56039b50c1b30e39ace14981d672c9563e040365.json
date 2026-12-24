@@ -1,0 +1,28 @@
+{
+  "addedAt": "2026-12-24",
+  "categories": [
+    [
+      "AI 社交媒体自动化",
+      "AI social-media automation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-27",
+  "id": "resource-7b48f1df2314caa872ff71ec56039b50c1b30e39ace14981d672c9563e040365",
+  "identity": "github:1186027332",
+  "name": "makerprism/feedmansion-ai-agents",
+  "repository": "https://github.com/makerprism/feedmansion-ai-agents",
+  "repositoryId": "1186027332",
+  "site": "https://github.com/makerprism/feedmansion-ai-agents",
+  "sourceSignature": "50baf0dfdb494cb016188fcc3075ff24ec123a3d9796fcc04b1552b52c54210c",
+  "summary": [
+    "FeedMansion 通过 MCP 连接 Claude、Cursor、ChatGPT 和其他 AI 代理，使其能够创建社交内容、安排发布时间并通过 FeedMansion 发布。发布需要连接 FeedMansion 服务，并可能触发外部公开发布。",
+    "FeedMansion connects to Claude, Cursor, ChatGPT, and other AI agents via MCP so they can create social content, schedule it, and post it through FeedMansion. Posting requires a connected FeedMansion service and can trigger external publication."
+  ],
+  "tested": false,
+  "type": "tools",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=14&per_page=30&q=topic%3Aai-automation+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=15&per_page=30&q=topic%3Aai-automation+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-24"
+}
