@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "语音转录",
+      "Speech transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-8f9865f7847f99ef1fd0e408abf98ec2e26ba2da3b76a93a0f264c2d894bb70b",
+  "identity": "hf:nvidia/nvidia-nemotron-3.5-transcribe-30b-a4b",
+  "name": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+  "site": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+  "sourceSignature": "c5a39b0d667afe3a57bcbb42c7185fe01989b3cc3c06d60779929dfdfe13c8a7",
+  "summary": [
+    "使用 vLLM 部署 NVIDIA Nemotron 3.5 Transcribe 转录语音；模型卡还列出了多语言和多说话人语音识别评测。生成词级时间戳需要 V1 模型运行器。",
+    "Serve NVIDIA’s Nemotron 3.5 Transcribe with vLLM to transcribe speech; its model card also lists multilingual and multispeaker ASR evaluations. Word timestamps require the V1 model runner."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTEzMzI0LCJfaWQiOnsiJGd0IjoiNmE2YTM5N2VjNTdiNDM2MzJjNjQ0ZWI4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTEzMzI0fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNOMkR4QUlhQ1NFQUFBQUF3S3I3UUJvT1dneHFhamwreFh0RFl5eGtUcmdpRGxvTWFtbzVmc1Y3UTJNc1pFNjQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzM4NzYsIl9pZCI6eyIkZ3QiOiI2OWRjMzdlYzNiNDI5N2I5NTlmMWJmOTMifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo3Mzg3Nn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTHJCb2dJYUNTRUFBQUFBUUFueVFCb09XZ3hwM0Rmc08wS1h1Vm54djVNaURsb01hZHczN0R0Q2w3bFo4YitUIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzMxMjUsIl9pZCI6eyIkZ3QiOiI2YTYzMDAxOWE2YzkzN2I3ZWNjNWY0YTEifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo3MzEyNX19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTEhRdkFJYUNTRUFBQUFBVU5yeFFCb09XZ3hxWXdBWnBzazN0K3pGOUtFaURsb01hbU1BR2FiSk43ZnN4ZlNoIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-25"
+}

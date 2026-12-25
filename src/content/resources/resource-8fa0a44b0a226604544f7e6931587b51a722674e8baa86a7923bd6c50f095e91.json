@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-25",
+  "categories": [
+    [
+      "语音转录",
+      "Speech transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-8fa0a44b0a226604544f7e6931587b51a722674e8baa86a7923bd6c50f095e91",
+  "identity": "hf:handy-computer/cohere-transcribe-arabic-07-2026-gguf",
+  "name": "handy-computer/cohere-transcribe-arabic-07-2026-gguf",
+  "site": "https://huggingface.co/handy-computer/cohere-transcribe-arabic-07-2026-gguf",
+  "sourceSignature": "81aceb98bc025dd2224f194c35a6bb3e2860843aad76449e287ec130d7953799",
+  "summary": [
+    "使用 transcribe.cpp 运行量化版 Cohere Transcribe Arabic 模型，识别阿拉伯语和英语语音。发布者称，该模型不支持自动语言检测、时间戳或说话人分离，混合语言音频的表现也可能不稳定。",
+    "Use this quantized Cohere Transcribe Arabic model with transcribe.cpp for Arabic and English speech recognition. The publisher says it lacks automatic language detection, timestamps and speaker diarization, and may perform inconsistently on mixed-language audio."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzU2MjQ4LCJfaWQiOnsiJGd0IjoiNjY1MGM3YmY3NDczZjNjMjU3ZWI2ZWEzIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MzU2MjQ4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNMbm5wUUlhQ1NFQUFBQUFZTDRWUVJvT1dneG1VTWUvZEhQendsZnJicU1pRGxvTVpsREh2M1J6ODhKWDYyNmoifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Mzc0MTI1LCJfaWQiOnsiJGd0IjoiNjZmYmMwZjAyNGZlNzE1ZmE5MTY2YWQ5In19LHsiZG93bmxvYWRzIjp7IiRsdCI6Mzc0MTI1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEszQUlhQ1NFQUFBQUF0TlVXUVJvT1dneG0rOER3SlA1eFg2a1dhdGtpRGxvTVp2dkE4Q1QrY1YrcEZtcloifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzgxNTU4LCJfaWQiOnsiJGd0IjoiNjkxZTJhYWZmMDdlZGY1ZmZmNTcwYWEyIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MzgxNTU4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLUEF0Z0lhQ1NFQUFBQUEyRWtYUVJvT1dneHBIaXF2OEg3ZlgvOVhDcUlpRGxvTWFSNHFyL0IrMzEvL1Z3cWkifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/handy-computer/cohere-transcribe-arabic-07-2026-gguf/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-25"
+}
