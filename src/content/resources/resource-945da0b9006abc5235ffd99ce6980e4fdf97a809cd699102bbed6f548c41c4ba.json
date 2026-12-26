@@ -1,0 +1,33 @@
+{
+  "addedAt": "2026-12-26",
+  "categories": [
+    [
+      "图像转三维生成",
+      "Image-to-3D generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-945da0b9006abc5235ffd99ce6980e4fdf97a809cd699102bbed6f548c41c4ba",
+  "identity": "hf:mousebar01/pixal3d.cpp-gguf",
+  "name": "mousebar01/Pixal3D.cpp-GGUF",
+  "site": "https://huggingface.co/mousebar01/Pixal3D.cpp-GGUF",
+  "sourceSignature": "0deccd82708049450b1b6d260050f30684aace2bb4ec2e37d73dfa734191c6cc",
+  "summary": [
+    "可使用 Pixal3D.cpp 的 `run-image` 命令和这些 GGUF 权重从图像生成三维内容。发布者列出的额外依赖包括 DINOv3 GGUF、NAF GGUF 和 MoGe-2；最终支持的级联目标为 1024³，512³ 仅为中间阶段。",
+    "Use the Pixal3D.cpp `run-image` command with these GGUF checkpoints to generate 3D output from an image. The publisher lists DINOv3 GGUF, NAF GGUF, and MoGe-2 as additional dependencies; 1024³ is the final supported cascade target, while 512³ is an intermediate stage."
+  ],
+  "tags": [
+    "image-to-3d"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjE2MSwiX2lkIjp7IiRndCI6IjZhYzY0YmJmNWJlOTg1ZGVkYjgxMTJjMyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjIxNjF9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ1BqZjFRSWFDU0VBQUFBQUFPS2dRQm9PV2d4cXhrdS9XK21GM3R1QkVzTWlEbG9NYXNaTHYxdnBoZDdiZ1JMRCJ9&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjE5MCwiX2lkIjp7IiRndCI6IjZhYzY0YmJmNWJlOTg1ZGVkYjgxMTJjMyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjIxOTB9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ1A3aXNBSWFDU0VBQUFBQUFCeWhRQm9PV2d4cXhrdS9XK21GM3R1QkVzTWlEbG9NYXNaTHYxdnBoZDdiZ1JMRCJ9&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjU1NiwiX2lkIjp7IiRndCI6IjY2NzUzMTUxYjM4ODJmZDU4N2JiNjU3YSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjI1NTZ9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0xQZnFBSWFDU0VBQUFBQUFQaWpRQm9PV2d4bWRURlJzNGd2MVllN1pYb2lEbG9NWm5VeFViT0lMOVdIdTJWNiJ9&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjkyMCwiX2lkIjp7IiRndCI6IjZhZjYxNjQ1NTZhYTVlZWFiNGY3NjdlNyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjI5MjB9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ00reTNRSWFDU0VBQUFBQUFOQ21RQm9PV2d4cTloWkZWcXBlNnJUM1orY2lEbG9NYXZZV1JWYXFYdXEwOTJmbiJ9&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzU3NSwiX2lkIjp7IiRndCI6IjZiMWJiZDk0ZTMwOTliMDdmOWE1NzBhNyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjM1NzV9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0wrVjNRSWFDU0VBQUFBQUFPNnJRQm9PV2d4ckc3MlU0d21iQi9tbGNLY2lEbG9NYXh1OWxPTUptd2Y1cFhDbiJ9&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/mousebar01/Pixal3D.cpp-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-26"
+}
