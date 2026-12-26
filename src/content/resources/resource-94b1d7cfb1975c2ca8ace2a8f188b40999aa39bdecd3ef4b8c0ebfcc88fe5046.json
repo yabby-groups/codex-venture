@@ -1,0 +1,33 @@
+{
+  "addedAt": "2026-12-26",
+  "categories": [
+    [
+      "多视图三维重建",
+      "Multi-view 3D reconstruction"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-94b1d7cfb1975c2ca8ace2a8f188b40999aa39bdecd3ef4b8c0ebfcc88fe5046",
+  "identity": "hf:edisoneh/infinisplat-v2",
+  "name": "Edisoneh/InfiniSplat-v2",
+  "site": "https://huggingface.co/Edisoneh/InfiniSplat-v2",
+  "sourceSignature": "6bb02cdc79002acaa48903bdee8bb8331c96aac7a01d3738f92c4d9306fc8450",
+  "summary": [
+    "使用前馈模型从多个视角重建三维高斯场景；发布方提供演示和示例图像。使用受 Project Registration License v1.0 约束，请查阅其条款。",
+    "Reconstruct a 3D Gaussian scene from multiple views using a feed-forward model; the publisher provides a demo and example images. Use is subject to the Project Registration License v1.0; consult its terms."
+  ],
+  "tags": [
+    "image-to-3d"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Edisoneh/InfiniSplat-v2/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjE2MSwiX2lkIjp7IiRndCI6IjZhYzY0YmJmNWJlOTg1ZGVkYjgxMTJjMyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjIxNjF9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ1BqZjFRSWFDU0VBQUFBQUFPS2dRQm9PV2d4cXhrdS9XK21GM3R1QkVzTWlEbG9NYXNaTHYxdnBoZDdiZ1JMRCJ9&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjE5MCwiX2lkIjp7IiRndCI6IjZhYzY0YmJmNWJlOTg1ZGVkYjgxMTJjMyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjIxOTB9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ1A3aXNBSWFDU0VBQUFBQUFCeWhRQm9PV2d4cXhrdS9XK21GM3R1QkVzTWlEbG9NYXNaTHYxdnBoZDdiZ1JMRCJ9&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzEzLCJfaWQiOnsiJGd0IjoiNmIyMTNjYmQzZWYyYTQ1OWEwY2I5NWNiIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MzEzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNOblE1UUVhQ1NFQUFBQUFBSkJ6UUJvT1dneHJJVHk5UHZLa1dhRExsY3NpRGxvTWF5RTh2VDd5cEZtZ3k1WEwifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTU2LCJfaWQiOnsiJGd0IjoiNmE0M2IyNzAzZWFkMDkwYjE0ZTY3YTU3In19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTU2fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNJTzM4UUVhQ1NFQUFBQUFBR0NCUUJvT1dneHFRN0p3UHEwSkN4VG1lbGNpRGxvTWFrT3ljRDZ0Q1FzVTVucFgifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzI1LCJfaWQiOnsiJGd0IjoiNmE5NWJiZGEwZGM3MzA2Njc4NDNmNDAwIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NzI1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNUG8xd0lhQ1NFQUFBQUFBS2lHUUJvT1dneHFsYnZhRGNjd1puaEQ5QUFpRGxvTWFwVzcyZzNITUdaNFEvUUEifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-26"
+}
