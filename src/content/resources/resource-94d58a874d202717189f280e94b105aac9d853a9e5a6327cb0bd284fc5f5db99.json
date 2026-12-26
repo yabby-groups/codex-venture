@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-26",
+  "categories": [
+    [
+      "语音合成",
+      "Speech synthesis"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-94d58a874d202717189f280e94b105aac9d853a9e5a6327cb0bd284fc5f5db99",
+  "identity": "hf:remsky/kokoro-inno-clone-tuner",
+  "name": "remsky/kokoro-inno-clone-tuner",
+  "site": "https://huggingface.co/remsky/kokoro-inno-clone-tuner",
+  "sourceSignature": "852816568808e23c1b20da942d4c5ba34edf6cc6c30c94e321b9bee5660972d7",
+  "summary": [
+    "通过 Kokoro-FastAPI v0.9.0 或更高版本使用这个 Kokoro-82M 适配器，进行带说话人匹配的英语文本转语音。发布者说明，为保持稳定性可能牺牲部分声音身份特征和质感，节奏匹配也只能尽力实现。",
+    "Use this Kokoro-82M adapter through Kokoro-FastAPI v0.9.0 or later for English text-to-speech with speaker matching. The publisher notes that speaker identity and texture may be traded for stability, and rhythm matching is best effort."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MCwiX2lkIjp7IiRndCI6IjZhYzdlOTRjMDZmYmI2Y2FiYzkyNDk4MCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjB9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NDQsIl9pZCI6eyIkZ3QiOiI2YWZiNDY2OGY1OTY5NTg0YzhlYWU5NmQifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo0NH19LHsiZG93bmxvYWRzIjpudWxsfV19&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/remsky/kokoro-inno-clone-tuner/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-26"
+}
