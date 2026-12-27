@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-27",
+  "categories": [
+    [
+      "英文文本生成与微调",
+      "English text generation and fine-tuning"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-95a088ecf16c57e66a46be0c1497d4e4f41988e8f1b07012690fec1578960225",
+  "identity": "hf:openai-community/gpt2",
+  "name": "openai-community/gpt2",
+  "site": "https://huggingface.co/openai-community/gpt2",
+  "sourceSignature": "b6f359110abf86694c8ac4540b98cfa5c3eb6514902d7f6f3982ec2d24b0334c",
+  "summary": [
+    "使用这个预训练英文因果语言模型作为文本生成或下游任务微调的起点。模型卡指出，其训练数据包含未经筛选的互联网内容，可能反映偏见。",
+    "Use this pretrained English causal language model as a starting point for text generation or fine-tuning on a downstream task. The model card says its training data includes unfiltered internet content that may reflect bias."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTMxOSwiX2lkIjp7IiRndCI6IjY4NmIzYjkyOThiNGRhZTVmZDE4OTZhZSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjEzMTl9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzIzMSwiX2lkIjp7IiRndCI6IjY3YzMyYWExOWVkZjEwYTVhNTJkOGQxNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjMyMzF9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/openai-community/gpt2/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-27"
+}
