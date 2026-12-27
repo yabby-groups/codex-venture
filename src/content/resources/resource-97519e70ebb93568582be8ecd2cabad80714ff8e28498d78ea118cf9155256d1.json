@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-27",
+  "categories": [
+    [
+      "越南语语音识别",
+      "Vietnamese speech recognition"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-97519e70ebb93568582be8ecd2cabad80714ff8e28498d78ea118cf9155256d1",
+  "identity": "hf:nguyenvulebinh/wav2vec2-base-vi-vlsp2020",
+  "name": "nguyenvulebinh/wav2vec2-base-vi-vlsp2020",
+  "site": "https://huggingface.co/nguyenvulebinh/wav2vec2-base-vi-vlsp2020",
+  "sourceSignature": "fe883a66ebcf9d5e235d807ebcba1e4f86ce8fa3be25847ec0d61ce7c2993e73",
+  "summary": [
+    "使用此 wav2vec2 模型进行越南语自动语音识别。模型卡链接了使用 16 kHz 音频的 Colab 示例，并报告在不使用语言模型时，VLSP T1 测试集上的词错误率为 8.66%。模型参数仅限非商业用途。",
+    "Use this wav2vec2 model for Vietnamese automatic speech recognition. The model card links a Colab example using 16 kHz audio and reports 8.66% word error rate on the VLSP T1 test set without a language model. Its parameters are for non-commercial use only."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTA3Mjk3LCJfaWQiOnsiJGd0IjoiNjY4MmE0MWE2NGM5ZTI2NjY0ZDMwNTdlIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTA3Mjk3fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNKQ1ozZ0lhQ1NFQUFBQUFFREw2UUJvT1dneG1ncVFhWk1uaVptVFRCWDRpRGxvTVpvS2tHbVRKNG1aazB3VisifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTAyNDg4LCJfaWQiOnsiJGd0IjoiNjhhMGYxNTUxODE2NGNlN2NiYzU0ZWY1In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTAyNDg4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNN2NyZ0lhQ1NFQUFBQUFnQVg1UUJvT1dneG9vUEZWR0JaTTU4dkZUdlVpRGxvTWFLRHhWUmdXVE9mTHhVNzEifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTEzMzI0LCJfaWQiOnsiJGd0IjoiNmE2YTM5N2VjNTdiNDM2MzJjNjQ0ZWI4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTEzMzI0fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNOMkR4QUlhQ1NFQUFBQUF3S3I3UUJvT1dneHFhamwreFh0RFl5eGtUcmdpRGxvTWFtbzVmc1Y3UTJNc1pFNjQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/nguyenvulebinh/wav2vec2-base-vi-vlsp2020/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-27"
+}
