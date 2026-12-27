@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-27",
+  "categories": [
+    [
+      "文本改写",
+      "Text rewriting"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-9646023bc2bc77bf36a1651f5529e2f861174601837e8a20acd1dc88feb2f009",
+  "identity": "hf:jialinyyzz/humanizer",
+  "name": "jialinyyzz/humanizer",
+  "site": "https://huggingface.co/jialinyyzz/humanizer",
+  "sourceSignature": "dc89f00b01f85374949a1121d336dcdf70d896528b08e906e9330cfb52c24bc2",
+  "summary": [
+    "使用 llama.cpp 和所提供的提示词格式，通过这款基于 Gemma 的模型改写英文或中文草稿。发布者指出，改写可能改变事实细节，应核对姓名、日期和数字；中文结果也落后于英文。",
+    "Rewrite English or Chinese drafts with this Gemma-based model using llama.cpp and the supplied prompt format. The publisher reports that rewrites can change factual details, so check names, dates, and numbers; its Chinese results lag behind English."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTc1ODA4LCJfaWQiOnsiJGd0IjoiNjZlOWE4NGVjNDNkZWVkOWZmNTdjMzk4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTc1ODA4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNJVEYyQUlhQ1NFQUFBQUFnSkloUVJvT1dneG02YWhPeEQzdTJmOVh3NWdpRGxvTVp1bW9Uc1E5N3RuL1Y4T1kifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTk3NDM1LCJfaWQiOnsiJGd0IjoiNjk4ZDZkYTRlN2UyMDk3ZDAzZTRkYmJhIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6NTk3NDM1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLcjh0UUlhQ1NFQUFBQUFkanNpUVJvT1dneHBqVzJrNStJSmZRUGsyN29pRGxvTWFZMXRwT2ZpQ1gwRDVOdTYifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NjI5MDU2LCJfaWQiOnsiJGd0IjoiNjgwZjM0NWQ0MDI4MDY1MDFkOWE1MjE2In19LHsiZG93bmxvYWRzIjp7IiRsdCI6NjI5MDU2fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNPaUJzUUlhQ1NFQUFBQUFnRElqUVJvT1dneG9EelJkUUNnR1VCMmFVaFlpRGxvTWFBODBYVUFvQmxBZG1sSVcifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/jialinyyzz/humanizer/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-27"
+}
