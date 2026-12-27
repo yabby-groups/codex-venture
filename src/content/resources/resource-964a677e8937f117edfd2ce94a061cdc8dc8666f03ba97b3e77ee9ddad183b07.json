@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-27",
+  "categories": [
+    [
+      "文本转语音生成",
+      "Text-to-speech generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-964a677e8937f117edfd2ce94a061cdc8dc8666f03ba97b3e77ee9ddad183b07",
+  "identity": "hf:audio-cpp/vibevoice-7b-gguf",
+  "name": "audio-cpp/VibeVoice-7B-GGUF",
+  "site": "https://huggingface.co/audio-cpp/VibeVoice-7B-GGUF",
+  "sourceSignature": "d7166fdf5f9657bec385111374ff26ba43b8248879bb8d6b2dce708e9ee8046c",
+  "summary": [
+    "通过 audio.cpp 命令行或服务器使用 GGUF 模型，生成英语或中文的长篇多说话人语音。据发布方介绍，原生 WebUI 选项需等待软件包发布。",
+    "Generate long-form, multi-speaker English or Chinese speech with the GGUF model through the audio.cpp CLI or server. The publisher says the native WebUI option depends on a future package release."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NDc3MzgsIl9pZCI6eyIkZ3QiOiI2OWZhOWY1MGRhOTJhZGEzMmZjNDI1ZWYifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo0NzczOH19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSUNuc0FJYUNTRUFBQUFBUUUvblFCb09XZ3hwK3A5UTJwS3RveS9FSmU4aURsb01hZnFmVU5xU3JhTXZ4Q1h2In0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzUxOTMsIl9pZCI6eyIkZ3QiOiI2YTE0NDM0YTczZmY2NjI4OGVjZjRmMzEifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo3NTE5M319LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTHJUb2dJYUNTRUFBQUFBa0Z2eVFCb09XZ3hxRkVOS2MvOW1LSTdQVHpFaURsb01haFJEU25QL1ppaU96MDh4In0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODM1NDYsIl9pZCI6eyIkZ3QiOiI2YWFjYWIzZTIyMjUyODEyMDIxMjkyYzEifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo4MzU0Nn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDUGlId1FJYUNTRUFBQUFBb0dYMFFCb09XZ3hxcktzK0lpVW9FZ0lTa3NFaURsb01hcXlyUGlJbEtCSUNFcExCIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/audio-cpp/VibeVoice-7B-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-27"
+}
