@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-28",
+  "categories": [
+    [
+      "文生图",
+      "Text-to-image generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-9972b1c1ce6f06ddf5f8b2110e98fc137ace7a7001635c6270b3ae741fc3baf4",
+  "identity": "hf:unsloth/qwen-image-2.1-turbo-fp8",
+  "name": "unsloth/Qwen-Image-2.1-Turbo-FP8",
+  "site": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-FP8",
+  "sourceSignature": "7a4d8bb75447a68e66d0eca8bd386cc947b74e8fd910f821a2b73b837ee21164",
+  "summary": [
+    "使用 FP8 量化版 Qwen-Image-2.1-Turbo 根据文字生成图像。发布方的配置要求包括兼容 CUDA 的 PyTorch 构建版本和最新版 Diffusers 源码。",
+    "Generate images from text with an FP8-quantized version of Qwen-Image-2.1-Turbo. The publisher's setup requires a CUDA-compatible PyTorch build and the latest Diffusers source."
+  ],
+  "tags": [
+    "text-to-image"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6Mzg4NjUwLCJfaWQiOnsiJGd0IjoiNjZhYWE5MDhmYzM1ZTA3OWE5NDE0NzBkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6Mzg4NjUwfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNUHJ5UUlhQ1NFQUFBQUFxTGdYUVJvT1dneG1xcWtJL0RYZ2VhbEJSdzBpRGxvTVpxcXBDUHcxNEhtcFFVY04ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NDI3NTc2LCJfaWQiOnsiJGd0IjoiNjMwMGUwZjU4YTRkYjZlOTA1Mjk1M2E4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6NDI3NTc2fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNV0gwd0lhQ1NFQUFBQUE0QmdhUVJvT1dneGpBT0QxaWsyMjZRVXBVNmdpRGxvTVl3RGc5WXBOdHVrRktWT28ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-image&sort=downloads",
+    "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-FP8/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-28"
+}
