@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-28",
+  "categories": [
+    [
+      "文本转语音生成",
+      "Text-to-speech generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-99c961c9c0e63763ea015f369015b28e14420cf93c0350f882cbd459a3e984f3",
+  "identity": "hf:pentacoxian-dev/drama3-small-gguf",
+  "name": "pentacoxian-dev/drama3-small-GGUF",
+  "site": "https://huggingface.co/pentacoxian-dev/drama3-small-GGUF",
+  "sourceSignature": "e374ba4b4e061a9cf879aec73e817258be5072c259ab003360c70bf995a91ece",
+  "summary": [
+    "使用量化版 Drama 3 模型生成英语或日语语音。发布方要求构建修补版 audio.cpp；所需修改未包含在上游 audio.cpp 或 llama.cpp 中。其 12 GB 显存建议仅为估算，并未在 12 GB 显卡上测试；较长的离线输出需要更多显存。",
+    "Generate English or Japanese speech with a quantized Drama 3 model. The publisher directs users to build a patched audio.cpp; the required changes are absent from upstream audio.cpp and llama.cpp. Its 12 GB VRAM guidance is an estimate, not a test on a 12 GB card, and longer offline outputs need more memory."
+  ],
+  "tags": [
+    "text-to-speech"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTkyNDIzLCJfaWQiOnsiJGd0IjoiNjdkZDg2NDA0N2JiNmM4YWIzNjg2MjUxIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTkyNDIzfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNQ0pxQUlhQ1NFQUFBQUFPSDBIUVJvT1dneG4zWVpBUjd0c2lyTm9ZbEVpRGxvTVo5MkdRRWU3YklxemFHSlIifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODM1NDYsIl9pZCI6eyIkZ3QiOiI2YWFjYWIzZTIyMjUyODEyMDIxMjkyYzEifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo4MzU0Nn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDUGlId1FJYUNTRUFBQUFBb0dYMFFCb09XZ3hxcktzK0lpVW9FZ0lTa3NFaURsb01hcXlyUGlJbEtCSUNFcExCIn0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODQ5NzYsIl9pZCI6eyIkZ3QiOiI2OWI4Y2Q3NTkzNjFkMjVjYzU1MGUyZmMifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo4NDk3Nn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDTmlQdEFJYUNTRUFBQUFBQUwvMFFCb09XZ3hwdU0xMWsySFNYTVZRNHZ3aURsb01hYmpOZFpOaDBsekZVT0w4In0%3D&direction=-1&full=true&limit=30&pipeline_tag=text-to-speech&sort=downloads",
+    "https://huggingface.co/pentacoxian-dev/drama3-small-GGUF/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-28"
+}
