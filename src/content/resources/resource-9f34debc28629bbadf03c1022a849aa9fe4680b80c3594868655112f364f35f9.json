@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-29",
+  "categories": [
+    [
+      "可配置文本生成",
+      "Configurable text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-9f34debc28629bbadf03c1022a849aa9fe4680b80c3594868655112f364f35f9",
+  "identity": "hf:qwen/qwen3-14b",
+  "name": "Qwen/Qwen3-14B",
+  "site": "https://huggingface.co/Qwen/Qwen3-14B",
+  "sourceSignature": "766fb84bb122755b921186d562025b66291754532f44d6ed6ebe82629561652c",
+  "summary": [
+    "使用 Qwen3-14B 生成文本，并通过 /think 和 /no_think 在对话轮次间切换思考模式。发布方称这一软切换需要设置 enable_thinking=True，模型会遵循最近一次切换指令。",
+    "Use Qwen3-14B for text generation and switch thinking modes between conversation turns with /think and /no_think. The publisher says this soft switch requires enable_thinking=True and follows the most recent instruction."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Qwen/Qwen3-14B/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTMxOSwiX2lkIjp7IiRndCI6IjY4NmIzYjkyOThiNGRhZTVmZDE4OTZhZSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjEzMTl9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzIzMSwiX2lkIjp7IiRndCI6IjY3YzMyYWExOWVkZjEwYTVhNTJkOGQxNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjMyMzF9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-29"
+}
