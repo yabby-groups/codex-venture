@@ -1,0 +1,32 @@
+{
+  "addedAt": "2026-12-29",
+  "categories": [
+    [
+      "视频生成模型",
+      "Video generation models"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-9fc2645a004ebf26bf71eb0bc12dd097746be7755cd56f85640c47038c826ac9",
+  "identity": "hf:agosh/ltx-2.5-comfy-gguf",
+  "name": "agosh/LTX-2.5-Comfy-GGUF",
+  "site": "https://huggingface.co/agosh/LTX-2.5-Comfy-GGUF",
+  "sourceSignature": "9c69a26b4e5c876b96731371b4258fa8b6663335cd8a05694f9175e536d20559",
+  "summary": [
+    "在 ComfyUI 工作流中使用这些 LTX-2.5 的 GGUF 量化版本生成视频。发布者指出，生成时除模型权重外，VAE、文本编码器等组件还需要额外 4–8 GB 显存。",
+    "Use these GGUF quantizations of LTX-2.5 to generate video in a ComfyUI workflow. The publisher notes that generation requires an additional 4–8 GB of VRAM beyond the model weights for components such as the VAE and text encoders."
+  ],
+  "tags": [
+    "text-to-video"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/agosh/LTX-2.5-Comfy-GGUF/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTMwNiwiX2lkIjp7IiRndCI6IjY5ZTk2Y2Y1ZjgyZDU4OWQzMjYyMzhlYSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjUzMDZ9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0xidXdRSWFDU0VBQUFBQUFMcTBRQm9PV2d4cDZXejErQzFZblRKaU9Pb2lEbG9NYWVsczlmZ3RXSjB5WWpqcSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTc3OCwiX2lkIjp7IiRndCI6IjY5NDk1MzNlMzMzM2ZlODU5MjRjNzFiYyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjU3Nzh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0tQdnRnSWFDU0VBQUFBQUFKSzJRQm9PV2d4cFNWTStNelAraFpKTWNid2lEbG9NYVVsVFBqTXovb1dTVEhHOCJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NTcxOCwiX2lkIjp7IiRndCI6IjZhN2I2YWExYWY5NTc0ZGJjYjU3ODk5NCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjU3MTh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ05EbXhRSWFDU0VBQUFBQUFGYTJRQm9PV2d4cWUycWhyNVYwMjh0WGlaUWlEbG9NYW50cW9hK1ZkTnZMVjRtVSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzQ5MiwiX2lkIjp7IiRndCI6IjZhN2U1ZTRlNmQ0N2NiNGUyMTJiY2E5OCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjc0OTJ9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ09PQ3hRSWFDU0VBQUFBQUFFUzlRQm9PV2d4cWZsNU9iVWZMVGlFcnlwZ2lEbG9NYW41ZVRtMUh5MDRoSzhxWSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-to-video&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-29"
+}
