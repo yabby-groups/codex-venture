@@ -1,0 +1,30 @@
+{
+  "addedAt": "2026-12-29",
+  "categories": [
+    [
+      "视觉问答",
+      "Visual question answering"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-9ec3f2d1ee64b6522bee2f7b4c1f6a77dc1b6f3b3314ff54ca21347e99131f06",
+  "identity": "hf:qwen/qwen2-vl-2b-instruct",
+  "name": "Qwen/Qwen2-VL-2B-Instruct",
+  "site": "https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct",
+  "sourceSignature": "2ec3cd3fca855636150e47d081168c54e7b52a34c1ea30436168582cce963438",
+  "summary": [
+    "使用 Qwen2-VL-2B-Instruct 和 Transformers 处理器对图像或本地视频进行问答。发布方建议从源码安装 Transformers；该模型无法理解视频中的音频。",
+    "Use Qwen2-VL-2B-Instruct with a Transformers processor to ask questions about images or local videos. The publisher recommends installing Transformers from source; the model does not understand audio in videos."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTE5MzkzMCwiX2lkIjp7IiRndCI6IjZhY2JkZDRiMGZkZDM1NzVhNjFjYzcxNyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjExOTM5MzB9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0w3MXlRSWFDU0VBQUFBQXlqY3lRUm9PV2d4cXk5MUxEOTAxZGFZY3h4Y2lEbG9NYXN2ZFN3L2ROWFdtSE1jWCJ9&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTMxNzc4MCwiX2lkIjp7IiRndCI6IjZhOTFkNThiZWQzMjc2NzFlMTY5OTAwOCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjEzMTc3ODB9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0lPazNRSWFDU0VBQUFBQWxCczBRUm9PV2d4cWtkV0w3VEoyY2VGcGtBZ2lEbG9NYXBIVmkrMHlkbkhoYVpBSSJ9&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads"
+  ],
+  "verifiedAt": "2026-12-29"
+}
