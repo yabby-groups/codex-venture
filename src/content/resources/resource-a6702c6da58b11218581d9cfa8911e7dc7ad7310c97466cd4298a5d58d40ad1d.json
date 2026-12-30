@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-30",
+  "categories": [
+    [
+      "量化文本生成",
+      "Quantized text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-a6702c6da58b11218581d9cfa8911e7dc7ad7310c97466cd4298a5d58d40ad1d",
+  "identity": "hf:hugging-quants/gemma-2-9b-it-awq-int4",
+  "name": "hugging-quants/gemma-2-9b-it-AWQ-INT4",
+  "site": "https://huggingface.co/hugging-quants/gemma-2-9b-it-AWQ-INT4",
+  "sourceSignature": "f32bc986e85bd191868bbec2c622ae54e6b17ba0582e9a0cd4a225de48a2804a",
+  "summary": [
+    "使用 Transformers、AutoAWQ 或 Text Generation Inference 运行 AWQ INT4 量化版 Gemma 2 9B Instruct 模型，进行文本生成。模型发布方称，仅加载检查点就需要约 6 GiB 显存；KV 缓存和 CUDA 图还需要额外显存。",
+    "Run the AWQ INT4-quantized Gemma 2 9B Instruct model for text generation using Transformers, AutoAWQ, or Text Generation Inference. The model publisher says loading the checkpoint alone needs about 6 GiB of VRAM; KV cache and CUDA graphs require additional memory."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTAyODg5MCwiX2lkIjp7IiRndCI6IjZhOWQ0YTkzZjk4OGNkODE1ZjBiMDMyYyJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjEwMjg4OTB9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0kycjF3SWFDU0VBQUFBQU5HWXZRUm9PV2d4cW5VcVQrWWpOZ1Y4TEF5d2lEbG9NYXAxS2svbUl6WUZmQ3dNcyJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTE0OTU4NCwiX2lkIjp7IiRndCI6IjY3MjM4OGY2ZTExMzNjZmY3OTc2NjMxOCJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjExNDk1ODR9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ0o3NnhnSWFDU0VBQUFBQWtJb3hRUm9PV2d4bkk0ajI0Uk04LzNsMll4Z2lEbG9NWnlPSTl1RVRQUDk1ZG1NWSJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTExNjYxNiwiX2lkIjp7IiRndCI6IjY5NmRjZWZhMzU3YTQwNzA3NTRiMDI3ZSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjExMTY2MTZ9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ1Bid3lRSWFDU0VBQUFBQXlBa3hRUm9PV2d4cGJjNzZOWHBBY0hWTEFuNGlEbG9NYVczTytqVjZRSEIxU3dKKyJ9&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/hugging-quants/gemma-2-9b-it-AWQ-INT4/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-30"
+}
