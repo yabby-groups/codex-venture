@@ -1,0 +1,36 @@
+{
+  "addedAt": "2026-12-31",
+  "categories": [
+    [
+      "AI 编程辅助",
+      "AI coding assistance"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-800b9877e9f9e99b26c519fc2cb54ad0227cfbe61b902f56db65679548af2872",
+  "identity": "openvsx:dlne.dlne-code-assistant",
+  "install": "https://open-vsx.org/extension/dlne/dlne-code-assistant",
+  "name": "DLNE Coding Assistant: Free AI Agent",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/dlne/dlne-code-assistant",
+  "sourceSignature": "2517698efe01349d2b9a592b52a0dc9e74e72d37259564e915317470744f317c",
+  "summary": [
+    "通过 Open VSX 扩展使用由用户共享 GPU 驱动的编程辅助和代码补全。发布者称，无需账户或 API 密钥即可使用 100 次对话；其运行依赖共享 GPU。",
+    "Use the Open VSX extension for coding assistance and autocomplete powered by GPUs shared by its users. The publisher says it offers 100 chats without an account or API key; its operation depends on shared GPUs."
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=0&query=coding+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=1125&query=language+model&size=25",
+    "https://open-vsx.org/api/-/search?offset=1150&query=language+model&size=25",
+    "https://open-vsx.org/api/-/search?offset=1225&query=language+model&size=25",
+    "https://open-vsx.org/api/-/search?offset=25&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=300&query=Copilot&size=25",
+    "https://open-vsx.org/api/-/search?offset=325&query=Copilot&size=25"
+  ],
+  "verifiedAt": "2026-12-31",
+  "version": "1.10.1"
+}

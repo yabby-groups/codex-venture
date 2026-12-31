@@ -1,0 +1,35 @@
+{
+  "addedAt": "2026-12-31",
+  "categories": [
+    [
+      "本地 AI 编程辅助",
+      "Local AI coding assistance"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-20266d55476b482526d266980fc75dd1a177b9d51f42f1308eb0b73d54bd7ee0",
+  "identity": "openvsx:smartorch.smartorch",
+  "install": "https://open-vsx.org/extension/smartorch/smartorch",
+  "name": "SmartOrch — Local AI Assistant",
+  "platforms": [
+    "Open VSX"
+  ],
+  "site": "https://open-vsx.org/extension/smartorch/smartorch",
+  "sourceSignature": "15122fe05a0bdb968e66a8f026ad868c089c4b904c5ba7cf1b66acec464d65e5",
+  "summary": [
+    "通过 Open VSX 扩展配合 Ollama 进行编程对话和代码补全，也可让代理修改代码并运行测试。发布者称，除非启用云服务提供商，否则处理都在本机进行。",
+    "Use the Open VSX extension with Ollama for coding chat and autocomplete, or let its agent edit code and run tests. The publisher says processing stays on your machine unless you enable a cloud provider."
+  ],
+  "tested": false,
+  "type": "plugins",
+  "verificationSources": [
+    "https://open-vsx.org/api/-/search?offset=0&query=AI+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=100&query=coding+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=125&query=coding+assistant&size=25",
+    "https://open-vsx.org/api/-/search?offset=300&query=Copilot&size=25",
+    "https://open-vsx.org/api/-/search?offset=325&query=Copilot&size=25",
+    "https://open-vsx.org/api/-/search?offset=350&query=Copilot&size=25"
+  ],
+  "verifiedAt": "2026-12-31",
+  "version": "3.1.2"
+}

@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-31",
+  "categories": [
+    [
+      "阿联酋阿拉伯语语音识别",
+      "Emirati Arabic speech recognition"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-aa2aa7512de997c3428c48974f3c285431610e33853d09cba7ca1e0f0b3a2880",
+  "identity": "hf:vadimbelsky/qwen3-asr-arabic-uae",
+  "name": "vadimbelsky/qwen3-asr-arabic-uae",
+  "site": "https://huggingface.co/vadimbelsky/qwen3-asr-arabic-uae",
+  "sourceSignature": "4bf4476663c946bb223a7168b0261c91f0ba1e343b18649748aab59b0260c82c",
+  "summary": [
+    "使用 Qwen3ASRModel 加载此微调模型，识别阿联酋阿拉伯语语音。发布者报告其词错误率低于基础模型，但指出训练使用合成语音、侧重短语音片段，且可能无法泛化到其他阿拉伯语方言。",
+    "Load this fine-tuned model with Qwen3ASRModel for Emirati Arabic speech recognition. The publisher reports lower word error than the base model, but says training used synthetic speech, focused on short utterances, and may not generalize to other Arabic dialects."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTAyNDg4LCJfaWQiOnsiJGd0IjoiNjhhMGYxNTUxODE2NGNlN2NiYzU0ZWY1In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTAyNDg4fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNN2NyZ0lhQ1NFQUFBQUFnQVg1UUJvT1dneG9vUEZWR0JaTTU4dkZUdlVpRGxvTWFLRHhWUmdXVE9mTHhVNzEifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTEzMzI0LCJfaWQiOnsiJGd0IjoiNmE2YTM5N2VjNTdiNDM2MzJjNjQ0ZWI4In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTEzMzI0fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNOMkR4QUlhQ1NFQUFBQUF3S3I3UUJvT1dneHFhamwreFh0RFl5eGtUcmdpRGxvTWFtbzVmc1Y3UTJNc1pFNjQifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTc2NzMyLCJfaWQiOnsiJGd0IjoiNjMzMTRkNmQ0OWE5NTYzOTE1NDRjOTRkIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTc2NzMyfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNNK1cwQUlhQ1NFQUFBQUE0SklGUVJvT1dneGpNVTF0U2FsV09SVkV5VTBpRGxvTVl6Rk5iVW1wVmprVlJNbE4ifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/vadimbelsky/qwen3-asr-arabic-uae/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-31"
+}
