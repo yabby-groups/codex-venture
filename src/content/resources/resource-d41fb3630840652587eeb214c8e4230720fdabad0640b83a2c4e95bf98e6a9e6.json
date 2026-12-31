@@ -1,0 +1,29 @@
+{
+  "addedAt": "2026-12-31",
+  "categories": [
+    [
+      "质量测试工作流",
+      "QA test workflows"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-30",
+  "id": "resource-d41fb3630840652587eeb214c8e4230720fdabad0640b83a2c4e95bf98e6a9e6",
+  "identity": "github:1379651851",
+  "name": "absjabed/ai-qa-harness",
+  "repository": "https://github.com/absjabed/ai-qa-harness",
+  "repositoryId": "1379651851",
+  "site": "https://github.com/absjabed/ai-qa-harness",
+  "sourceSignature": "60db26f3e4017e88e7470c046c92e51e17a70e8d1377585b0e84a6abaf242f6a",
+  "summary": [
+    "通过 PROJECT-PROFILE.md 为项目配置这个 Playwright 和 TypeScript 质量测试框架。其九智能体工作流涵盖测试规划、生成与审查、执行、失败修复、Jira 缺陷提交及发布报告；该框架面向 Claude Code。",
+    "Configure this Playwright and TypeScript QA harness for a project through PROJECT-PROFILE.md. Its nine-agent workflow covers test planning, generation and review, execution, failure repair, Jira defect filing, and release reporting; it is designed for Claude Code."
+  ],
+  "tested": false,
+  "type": "workflows",
+  "verificationSources": [
+    "https://api.github.com/search/repositories?page=30&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=32&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars",
+    "https://api.github.com/search/repositories?page=33&per_page=30&q=topic%3Aai-workflow+archived%3Afalse+fork%3Afalse&sort=stars"
+  ],
+  "verifiedAt": "2026-12-31"
+}
