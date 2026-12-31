@@ -1,0 +1,32 @@
+{
+  "addedAt": "2026-12-31",
+  "categories": [
+    [
+      "图像转三维重建",
+      "Image-to-3D reconstruction"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-ab7030091da902599d1c74ff4cd69a8ec99b90828a0b3fadc331c2503888f666",
+  "identity": "hf:facebook/shaper",
+  "name": "facebook/ShapeR",
+  "site": "https://huggingface.co/facebook/ShapeR",
+  "sourceSignature": "a8301b88114e5cfd09c7b0655049dbe935d86d3239958100cfdf0229b3f2800e",
+  "summary": [
+    "ShapeR 使用预处理得到的物体点、图像、位姿和描述，从图像序列重建物体网格；其以物体为中心的方法可组合出具有度量尺度的场景重建。发布方提供了仓库安装说明和推理脚本。使用前需要预处理和额外依赖；模型仅限非商业用途，部分检查点另有许可条款。",
+    "ShapeR reconstructs object meshes from an image sequence using preprocessed object points, images, poses, and captions; its object-centric approach can assemble a metric scene reconstruction. The publisher provides repository installation instructions and an inference script. Preprocessing and additional dependencies are required, and the model is licensed for noncommercial use; some checkpoints have separate terms."
+  ],
+  "tags": [
+    "image-to-3d"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTY3LCJfaWQiOnsiJGd0IjoiNmIxYTgxMDExNmE0ODQ1N2MxZmIxODE0In19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTY3fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNPYm9zd0VhQ1NFQUFBQUFBT0JrUUJvT1dneHJHb0VCRnFTRVY4SDdHQlFpRGxvTWF4cUJBUmFraEZmQit4Z1UifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTYwLCJfaWQiOnsiJGd0IjoiNmIwZjE3YjJiMzQwNWQ0ZDYwOTIxZGJhIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MTYwfX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNJNjlzUUlhQ1NFQUFBQUFBQUJrUUJvT1dneHJEeGV5czBCZFRXQ1NIYm9pRGxvTWF3OFhzck5BWFUxZ2toMjYifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjE5LCJfaWQiOnsiJGd0IjoiNmE2N2ZkMzljNzAxMTJlMjNlNjQwM2VlIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjE5fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNQaVB1QUlhQ1NFQUFBQUFBR0JyUUJvT1dneHFaLzA1eHdFUzRqNWtBKzRpRGxvTWFtZjlPY2NCRXVJK1pBUHUifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjM1LCJfaWQiOnsiJGd0IjoiNjk0MjY5M2RkMmUxYmMyYWU1NWZiMDNjIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6MjM1fX0seyJkb3dubG9hZHMiOm51bGx9XSwic2VhcmNoU2VxdWVuY2VUb2tlbiI6IkNLNkJwZ0lhQ1NFQUFBQUFBR0J0UUJvT1dneHBRbWs5MHVHOEt1VmZzRHdpRGxvTWFVSnBQZExodkNybFg3QTgifQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=image-to-3d&sort=downloads",
+    "https://huggingface.co/facebook/ShapeR/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-31"
+}
