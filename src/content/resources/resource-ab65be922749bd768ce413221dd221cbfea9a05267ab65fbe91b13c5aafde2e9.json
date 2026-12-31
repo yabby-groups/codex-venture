@@ -1,0 +1,31 @@
+{
+  "addedAt": "2026-12-31",
+  "categories": [
+    [
+      "文本生成",
+      "Text generation"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-ab65be922749bd768ce413221dd221cbfea9a05267ab65fbe91b13c5aafde2e9",
+  "identity": "hf:nvidia/qwen3.6-35b-a3b-nvfp4",
+  "name": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+  "site": "https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4",
+  "sourceSignature": "0d3f9e76a731b6414146d8dd9751fa326a51e5c1e334963c4d5a32c73c5ad3a2",
+  "summary": [
+    "使用文档所示的 vLLM nightly Docker 镜像和 ModelOpt 量化方式部署 NVIDIA 的 NVFP4 Qwen3.6-35B-A3B 检查点，用于文本生成。NVIDIA 提醒，回答可能不准确，或包含有毒及带偏见的内容。",
+    "Serve NVIDIA’s NVFP4 Qwen3.6-35B-A3B checkpoint for text generation with the documented vLLM nightly Docker image and ModelOpt quantization. NVIDIA cautions that responses may be inaccurate or contain toxic or biased content."
+  ],
+  "tags": [
+    "text-generation"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MTMxOSwiX2lkIjp7IiRndCI6IjY4NmIzYjkyOThiNGRhZTVmZDE4OTZhZSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjEzMTl9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MzIzMSwiX2lkIjp7IiRndCI6IjY3YzMyYWExOWVkZjEwYTVhNTJkOGQxNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjMyMzF9fSx7ImRvd25sb2FkcyI6bnVsbH1dfQ%3D%3D&direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=text-generation&sort=downloads",
+    "https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4/raw/main/README.md"
+  ],
+  "verifiedAt": "2026-12-31"
+}
