@@ -1,0 +1,30 @@
+{
+  "addedAt": "2027-01-01",
+  "categories": [
+    [
+      "视觉问答",
+      "Visual question answering"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-af23bbacc6644f407aeb442398f1d7768c88ab01ae84fbbc0a0ac37767955bb4",
+  "identity": "hf:qwen/qwen2.5-vl-7b-instruct",
+  "name": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "site": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+  "sourceSignature": "dbea65c71848e940b6032bd09c9c977fabf817b355274d14612d8bb751b8bc94",
+  "summary": [
+    "使用 Qwen2.5-VL-7B-Instruct 和 Transformers 处理图文任务，图片可通过本地文件、网址或 base64 提供。模型卡建议从源码安装 Transformers 并安装 Accelerate；视频输入仅支持本地文件。",
+    "Use Qwen2.5-VL-7B-Instruct with Transformers for image-text tasks, with images supplied as local files, URLs, or base64. The model card recommends installing Transformers from source with Accelerate; video inputs are limited to local files."
+  ],
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/raw/main/README.md",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6ODg0LCJfaWQiOnsiJGd0IjoiNjlkOWRjMjY0NDA3MmRkNDZlZjVmYzcwIn19LHsiZG93bmxvYWRzIjp7IiRsdCI6ODg0fX0seyJkb3dubG9hZHMiOm51bGx9XX0%3D&direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=image-text-to-text&sort=downloads"
+  ],
+  "verifiedAt": "2027-01-01"
+}
