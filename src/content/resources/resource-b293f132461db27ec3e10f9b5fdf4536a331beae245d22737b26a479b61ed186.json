@@ -1,0 +1,31 @@
+{
+  "addedAt": "2027-01-02",
+  "categories": [
+    [
+      "语音转写",
+      "Speech transcription"
+    ]
+  ],
+  "firstDiscoveredAt": "2026-11-25",
+  "id": "resource-b293f132461db27ec3e10f9b5fdf4536a331beae245d22737b26a479b61ed186",
+  "identity": "hf:openai/whisper-large-v3-turbo",
+  "name": "openai/whisper-large-v3-turbo",
+  "site": "https://huggingface.co/openai/whisper-large-v3-turbo",
+  "sourceSignature": "77b80d8ac9f886d3426b265e81eca6397a048d755377b00585b2992f565f0813",
+  "summary": [
+    "使用 Hugging Face Transformers 运行 Whisper large-v3-turbo 转写语音；发布方称其对口音、背景噪声和专业术语具有较好的稳健性。输出可能包含音频中未说出的内容，准确率也因语言和口音而异。",
+    "Transcribe speech with Whisper large-v3-turbo using Hugging Face Transformers; the publisher reports robustness to accents, background noise, and technical language. Outputs can contain words not spoken, and accuracy varies across languages and accents."
+  ],
+  "tags": [
+    "automatic-speech-recognition"
+  ],
+  "tested": false,
+  "type": "models",
+  "verificationSources": [
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjcsIl9pZCI6eyIkZ3QiOiI2ODU4OGIzM2JlY2M0NjU0OTYwZGYzNDMifX0seyJkb3dubG9hZHMiOnsiJGx0IjoyN319LHsiZG93bmxvYWRzIjpudWxsfV19&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NzYsIl9pZCI6eyIkZ3QiOiI2MzdiNmM4NDViZDY0Y2NkYjE0NGVhNTcifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo3Nn19LHsiZG93bmxvYWRzIjpudWxsfV19&direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/api/models?direction=-1&full=true&limit=30&pipeline_tag=automatic-speech-recognition&sort=downloads",
+    "https://huggingface.co/openai/whisper-large-v3-turbo/raw/main/README.md"
+  ],
+  "verifiedAt": "2027-01-02"
+}
